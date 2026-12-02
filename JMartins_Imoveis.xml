@@ -5956,6 +5956,42 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1389</url>
   </listing>
   <listing>
+    <home_listing_id>1394L-MEU</home_listing_id>
+    <name>Loja / Salão / Ponto Comercial para alugar - Planalto Paraíso</name>
+    <title>Loja / Salão / Ponto Comercial para alugar - Planalto Paraíso</title>
+    <availability>for_rent</availability>
+    <description>Ótima oportunidade para instalar ou expandir o seu negócio em uma das regiões mais estratégicas e movimentadas de São Carlos! Este ponto comercial de 65m² no bairro Planalto Paraíso oferece um espaço amplo, versátil e pronto para receber diversos tipos de atividades, como lojas, escritórios, clínicas, barbearias, estúdios ou prestação de serviços. Destaques do imóvel: Área útil: 65m² bem distribuídos, facilitando a adaptação do layout ao seu segmento. Visibilidade: Fachada com ótimo potencial para identificação visual e fácil acesso para clientes. Localização: Situado no Planalto Paraíso, bairro com forte fluxo local, próximo a comércios, serviços e vias de acesso rápido. Agende uma visita e venha conhecer o espaço ideal para o seu negócio decolar!</description>
+    <address format="simple">
+      <component name="addr1">Rua Joaquim Augusto Ribeiro de Souza 1464</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13562100</component>
+    </address>
+    <neighborhood>Planalto Paraíso</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvMTdiZWZjZGMtMWRkNWVjN2NmMjMyMTRiOGNjMTkxNjg3ZWE1MmExMzYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvOWU4ZGUwMzQtNDZiYzI0OWRmMjRhMGY3NjNiNTc1YjJhZjg5YzI0NWQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvMWYyNTE2NzUtNjUxYmViZDAzMTEzNzY4NTMzNGY1ZDkyYjcwNzRiZmIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvN2QyNGM5ZmMtYTdlOWM1YjIyZTYyY2M3NmU5ODcwYWE3YjBiYWM1ZWEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvMzFhZmFiMDEtMWQ2ZjNlOTNiZjg4NTI3ZTQ0MTQyODUwOGMzNGIzOTgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvMDdmNGFkOTYtMmNkZDkzYWQyNDg2NTZlN2FlZDQzMjI4YTFkMzRiNzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvYTg5NWM1ZjYtNzUwMzNkYWNhMWU4M2Y2NDJmZWM2ZDg2Y2Y5YjQ1MTcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvMWNlZWNlMmYtNzRiZDJmYWJmOTcxZGYyMjVhYzg1NWFjMzA2Zjc3NWQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvYjkyOGFiZDItMDkxMDllZDU1NDg1ZWU2ZTY0ZTMyNzM5OWNjMzUxNjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvZTFlNmFlODgtNzBkN2MwZDEyZTNmZmRhMmFmOTMxMzIwYjU4MGUwZmYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvNTZhOGI3OWUtNWJiYzQ2OTg2ZTRjOTZjMDU3NzEzMDNkY2M4MDM1ZjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tODM1N0U2ODdERDYxNDlGNEFGMTc4QkMzMUJGRkNCQUUtZm90b3MvMDUyZjc5ZTktYWZiM2M1MzRmYzUwZGUyY2Q1MGZjNjEzNmUxMDAwYTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_rent_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>3</num_baths>
+    <price>1889 BRL</price>
+    <property_type>other</property_type>
+    <custom_label_0>65m²</custom_label_0>
+    <custom_label_1>Planalto Paraíso</custom_label_1>
+    <custom_label_2>Rua Joaquim Augusto Ribeiro de Souza 1464</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1394</url>
+  </listing>
+  <listing>
     <home_listing_id>1163V-MEU</home_listing_id>
     <name>Casa 3 quartos para Venda Centro, São Carlos</name>
     <title>Casa 3 quartos para Venda Centro, São Carlos</title>
@@ -10549,6 +10585,32 @@
     <custom_label_1>Centro</custom_label_1>
     <custom_label_2>Rua Marechal Deodoro 2115</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1307</url>
+  </listing>
+  <listing>
+    <home_listing_id>1395V-MEU</home_listing_id>
+    <name>Casa Comercial para Venda Vila Carmem, São Carlos</name>
+    <title>Casa Comercial para Venda Vila Carmem, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente casa comercial disponível para venda na Vila Carmem, em São Carlos/SP. Uma opção versátil, bem estruturada e estrategicamente posicionada, ideal para empresas, clínicas, consultórios, escritórios ou investidores que buscam visibilidade, praticidade e fácil acesso no dia a dia. Características do imóvel: Planta funcional com excelente distribuição de ambientes, ideal para recepção e salas de atendimento Ambientes amplos, bem iluminados e arejados Copa/cozinha de apoio e banheiros bem distribuídos Quintal e área externa com ótimo potencial de adaptação conforme a necessidade do negócio Vagas de garagem e facilidade de estacionamento na via Diferenciais da localização: Localizada na Vila Carmem, bairro tradicional e consolidado de São Carlos Acesso rápido ao Centro, à USP (Campus I) e às principais vias da cidade, como a Avenida São Carlos e a Avenida Trabalhador São-Carlense Região com excelente fluxo e proximidade a comércios, bancos, serviços e transporte público Entre em contato com a equipe da J. Martins Imóveis para consultar valores, condições de negociação e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Rua Cesar Dacorso Filho 2000</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13575331</component>
+    </address>
+    <neighborhood>Vila Carmem</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUY3NzBBMzFCODAyNEZDMUI4RDVBNkU0NzY1NTc0MjktZm90b3MvNTQ3NjZjZGItZDdlNDQ1YzIwYjJlM2U3M2ViM2I5ZDUwMjVkN2U1ZTcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUY3NzBBMzFCODAyNEZDMUI4RDVBNkU0NzY1NTc0MjktZm90b3MvZjA5OWQzNGYtNjg4YWJiNzY4MjFjZTcwYTFmODRmNmUwMjY5OWM5MWQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>5</num_beds>
+    <num_baths>4</num_baths>
+    <price>521300 BRL</price>
+    <property_type>other</property_type>
+    <custom_label_0>207m²</custom_label_0>
+    <custom_label_1>Vila Carmem</custom_label_1>
+    <custom_label_2>Rua Cesar Dacorso Filho 2000</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1395</url>
   </listing>
   <listing>
     <home_listing_id>1317V-MEU</home_listing_id>
