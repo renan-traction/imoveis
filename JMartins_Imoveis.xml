@@ -2566,6 +2566,42 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1283</url>
   </listing>
   <listing>
+    <home_listing_id>1399V-MEU</home_listing_id>
+    <name>Conjunto Comercial 2 quartos para Venda Centro, São Carlos</name>
+    <title>Conjunto Comercial 2 quartos para Venda Centro, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente conjunto comercial com 2 salas disponível para venda no Centro, em São Carlos/SP. Uma opção funcional, versátil e estrategicamente posicionada, ideal para escritórios, consultórios, clínicas ou investidores que buscam praticidade e fácil acesso no coração comercial da cidade. Características do imóvel: 2 salas amplas, bem iluminadas e arejadas, ideais para atendimento ou estações de trabalho Espaço funcional para recepção e sala de espera Copa de apoio e banheiros bem distribuídos Planta versátil, permitindo fácil adaptação conforme a necessidade do negócio Diferenciais da localização: Localização privilegiada na região central de São Carlos Próximo a bancos, cartórios, órgãos públicos, clínicas, restaurantes e comércio em geral Fácil acesso às principais vias da cidade e transporte público, garantindo comodidade para clientes e colaboradores Entre em contato com a equipe da J. Martins Imóveis para consultar valores, condições de negociação e agendar sua visita. POSSUI DIREITO DE USO DE DUAS VAGAS DE GARAGEM NA FRENTE DO PRÉDIO</description>
+    <address format="simple">
+      <component name="addr1">Avenida Doutor Carlos Botelho 2200</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13560250</component>
+    </address>
+    <neighborhood>Centro</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvMzJkNGY4ZjktYmNjYzJkNGI1YTBjODQ4Y2Y0YzMwZTg4MzZhYTRiZmIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvMTViMTQ2ZTItMWQyNzk1YjNhNGFhZTVlMjU1NDUyNWY4ODIyYzcyOTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvYTQ1YTYyODQtYjc5MGQyNjllYzNhOWY5YjI2ZjBmYWY2OTNjYmU4NTMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvOTFlMTc5NWItMzMxOTAwMjdlNTBlYmE5MmEwMjM4Y2ExNGJhYmI3NDcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvZjYwOGU0ZWItNjE4OTY5NTJjZTk4OGQ3ZWY4YWQzZWU0ODU0OTVkYWQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvY2M5Yjc5ZWMtM2M3MWU4ZjdlZmI3MmMyZWI2ZGNkOTNlNmQxNTIyOGMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvZDU2ODhmYzQtNTQyZGVmYzM5NTIxM2EzMDQzNmI1YmFmNzdhNWFiZWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvODQ1YTdmMjktYzIzMGQzMDRiNGRiNjliZWFmMmFlMjZhNTY2YzAwOWEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvNmE1MjEwZGEtNjVkMzg2MjM4NTgwNjY3OWY5ZjZkN2UzMTUzMDMyYjcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvMGM3ZTcwZTMtMzBjM2VjMDIyMDNhMWU4OTQ4OWNhMjFmNTk1ZDM4ZDgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvODhmNWE0NGQtM2UwYzJmMjI1ZmRjZTMwZDA0MzIxMzBiZDViODcxY2YucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMzdCMTA4QUFBMzBDNDc0NEFCNkI2QUYyNzA5RkVBNjctZm90b3MvZTE2M2U0ZjgtMjMxZmRkYWJjNjcxZjZlODk5ZGFlMWExZTM4OTQ5ODcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>1</num_baths>
+    <price>980000 BRL</price>
+    <property_type>other</property_type>
+    <custom_label_0>125m²</custom_label_0>
+    <custom_label_1>Centro</custom_label_1>
+    <custom_label_2>Avenida Doutor Carlos Botelho 2200</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1399</url>
+  </listing>
+  <listing>
     <home_listing_id>1392L-MEU</home_listing_id>
     <name>Casa de Condomínio 5 quartos para Locação Parque Faber Castell II, São Carlos</name>
     <title>Casa de Condomínio 5 quartos para Locação Parque Faber Castell II, São Carlos</title>
@@ -2678,6 +2714,47 @@
     <custom_label_1>Parque Faber Castell I</custom_label_1>
     <custom_label_2>Avenida Parque Faber 445</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1000</url>
+  </listing>
+  <listing>
+    <home_listing_id>1398L-MEU</home_listing_id>
+    <name>Galpão para Venda Jardim Brasil, São Carlos</name>
+    <title>Galpão para Venda Jardim Brasil, São Carlos</title>
+    <availability>for_rent</availability>
+    <description>Excelente galpão disponível para venda no Jardim Brasil, em São Carlos/SP. Uma opção ampla, versátil e estrategicamente localizada, ideal para empresas, depósitos, centros de distribuição, oficinas, prestadores de serviços ou investidores que buscam estrutura funcional e facilidade logística no dia a dia. Características do imóvel: Salão amplo com ótimo pé-direito, garantindo excelente aproveitamento interno e circulação Portão de acesso amplo, facilitando a entrada de veículos utilitários e operações de carga e descarga Espaço para área administrativa / escritório de apoio Banheiros e área de apoio bem distribuídos Boa iluminação e ventilação natural Diferenciais da localização: Localizado no Jardim Brasil, bairro tradicional, valorizado e com infraestrutura completa em São Carlos Posição estratégica com acesso rápido ao Centro, à USP (Campus I) e às principais vias da cidade, como a Avenida São Carlos, Rua Marechal Deodoro e Avenida Trabalhador São-Carlense Região com grande variedade de comércios, serviços e fácil deslocamento para diferentes pontos da cidade e rodovias Entre em contato com a equipe da J. Martins Imóveis para consultar valores, metragem exata, condições de negociação e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Rua Eugênio Franco de Camargo 1400</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13569270</component>
+    </address>
+    <neighborhood>Jardim Brasil</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvNDE2OWJkY2UtNTRlM2ZhODgzMzJjYWYxYTliMjE3MWY2YWUxOGRmMjYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvZTU3N2RlMzgtMTA5OTljN2Y3NmEzZThkOThjZjIwMzk5ZDQ1M2JlNzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvYmQwMWM2MTUtNzFmY2FjMmM5YjRlZTZhOGM5NGQ5NjQ2MGYxY2RhMzEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvOGY4NjI3ZDYtZTE3ZmE2YzFmM2RjOTRmYjA2ZGUwYTU4YmZkMDQ5NDUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvNWQyNGEyZTQtNmMyZWEzNDcxNTgwY2ZhYzlmZTNlNjllNThmZDE1NTYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvM2ExMWRiZTctNDBlYzdiZGNjYmI1NTZkOWQ4Nzg5MTM2ZGQyZDhjZDcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvNGUyNmZhMmUtYjhiOTgxYTI5YTFkMGY0NjVlNDE3MTcxNDVlZjk1ZDkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvNzcyNTkzZjAtYTYxOTEyOGQ5Nzc2OTFiNWQ1ZTM3YzAwODcwNjJiNjMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvMDkxYTBiMjgtZDRiMDEwODBmOTk0YTNiYTA5MzI4MGE5ZjM4ODY5MjkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvNWY1MTI1NTItZDY2ZGMwOWU3NmVlNzQwNTI4OThmOGRhOGQ2ZGRiZjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvYzAzODZmYzktNjYxOTk1ZWMzNGExY2VhMjE4MDBiYTYxM2FiZDA5NWMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvNTc0YTY5NjktMWI4OGUwYzcyOTU2ODdmYjE1ZTQ3ZThlZWVmMmMzNDcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvNDBiNzk2OTYtNjIxMzQ5NDFjOTJlM2FkNWVkNmNmYTZlYzdhYWFhODAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvMjg3ZTFjNDctZDhiZGMzYmRjNDczYzgwOGU4YzYwNzUzZTY5Y2IzMmEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvNzQ0MjM1NjUtNDYzNDU1ODc3NDM3YWFhYzk3MTI1ZWExMWU5ZmRjY2EucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvYmEyMzMzOTEtYTg4ZWE3ZDllNDIyOTAyYWYzZjA2YWJkYmM0MjAwMDEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0JFQ0VDRTE1RDQzNDhGQTk5OENDNzU2OEVEQ0JFMTItZm90b3MvZDkzZjRkMTUtZGM0NDM3MWM0ZTRmOWFkNTY5OGEwOGZjNmIxNzExOWQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_rent_by_agent</listing_type>
+    <num_beds>0</num_beds>
+    <num_baths>2</num_baths>
+    <price>4500 BRL</price>
+    <property_type>other</property_type>
+    <custom_label_0>250m²</custom_label_0>
+    <custom_label_1>Jardim Brasil</custom_label_1>
+    <custom_label_2>Rua Eugênio Franco de Camargo 1400</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1398</url>
   </listing>
   <listing>
     <home_listing_id>1331L-MEU</home_listing_id>
@@ -8456,6 +8533,36 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1162</url>
   </listing>
   <listing>
+    <home_listing_id>1396V-MEU</home_listing_id>
+    <name>Terreno Residencial para Venda Monte das Araucárias, São Carlos</name>
+    <title>Terreno Residencial para Venda Monte das Araucárias, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente terreno residencial disponível para venda no Condomínio Monte das Araucárias, em São Carlos/SP. Uma oportunidade única para construir o projeto dos seus sonhos em um dos condomínios fechados mais valorizados e desejados da cidade, unindo exclusividade, segurança e contato com a natureza. Características do terreno: Topografia favorável, facilitando o planejamento e a execução do projeto arquitetônico Excelente posicionamento dentro do condomínio, garantindo privacidade e ótimo aproveitamento solar Ótima metragem e frente ampla, ideal para residências de alto padrão com área de lazer privativa Diferenciais do condomínio e localização: Condomínio fechado de alto padrão com portaria, controle de acesso e segurança 24 horas Infraestrutura completa de lazer com piscina, espaço gourmet, quadras esportivas, playground e áreas verdes preservadas Localização privilegiada na região do Parque Faber, próximo ao Shopping Iguatemi, universidades, supermercados, comércios, serviços e com fácil acesso às principais vias da cidade Entre em contato com a equipe da J. Martins Imóveis para consultar valores, metragem exata, condições de pagamento e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Avenida dos Sanhaços 1179</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13561390</component>
+    </address>
+    <neighborhood>Parque Faber Castell II</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQjhGOUUwNEU1QjE3NENFRDgyODlBRTgyMDFFRDJDMjgtZm90b3MvNDI2YWMwMWQtM2I3NWZlNTc5MTVhMWY5NmJlODY4ZjU4MzA4NDFhYWEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQjhGOUUwNEU1QjE3NENFRDgyODlBRTgyMDFFRDJDMjgtZm90b3MvYjE5YmVhOGMtYTNiYmY4ODE2OTQ1YzRhMTM0NzBkYTY5NGQ5Y2Q4ZmQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQjhGOUUwNEU1QjE3NENFRDgyODlBRTgyMDFFRDJDMjgtZm90b3MvYWNjOWU2MzEtOGY0NTdjNzJmNDk1YWVlNWUxM2Q2MmUwODY2NGNjN2IucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQjhGOUUwNEU1QjE3NENFRDgyODlBRTgyMDFFRDJDMjgtZm90b3MvM2MyNjMwYjItMzAwODQzNTdmNzg0MTRkNDBmODExNThmMTczNWJhZTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQjhGOUUwNEU1QjE3NENFRDgyODlBRTgyMDFFRDJDMjgtZm90b3MvNGNlYjc1MmEtN2Q0MmUwYmM4OWNmYmU1ZWRkMWExMmY4OGY4NTI1MmIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQjhGOUUwNEU1QjE3NENFRDgyODlBRTgyMDFFRDJDMjgtZm90b3MvNWIwMGM0OTUtNDczMmNmZWI4MGM4ZWUzOTFkYmQ1NWY2Y2I1ODg2ZDUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>0</num_beds>
+    <num_baths>0</num_baths>
+    <price>345000 BRL</price>
+    <property_type>land</property_type>
+    <custom_label_0>300m²</custom_label_0>
+    <custom_label_1>Parque Faber Castell II</custom_label_1>
+    <custom_label_2>Avenida dos Sanhaços 1179</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1396</url>
+  </listing>
+  <listing>
     <home_listing_id>1258V-MEU</home_listing_id>
     <name>Apartamento 3 quartos para Venda Centro, São Carlos</name>
     <title>Apartamento 3 quartos para Venda Centro, São Carlos</title>
@@ -9342,6 +9449,33 @@
     <custom_label_1>Parque Santa Felícia Jardim</custom_label_1>
     <custom_label_2>Rua Luiz Pedro Biachini 33</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1081</url>
+  </listing>
+  <listing>
+    <home_listing_id>1397V-MEU</home_listing_id>
+    <name>Terreno Residencial para Venda Jardim Mariana, Ibaté</name>
+    <title>Terreno Residencial para Venda Jardim Mariana, Ibaté</title>
+    <availability>for_sale</availability>
+    <description>Excelente terreno residencial disponível para venda no Jardim Mariana, em Ibaté/SP. Uma ótima oportunidade para construir o seu projeto residencial ou investir em uma região tranquila, estruturada e em constante valorização. Características do terreno: Topografia favorável, facilitando o planejamento e a execução da obra Excelente posicionamento e ótimo aproveitamento solar Boa metragem, ideal para projetos residenciais modernos e funcionais Diferenciais da localização: Bairro residencial tranquilo e bem estruturado em Ibaté Infraestrutura urbana completa com ruas asfaltadas e fácil circulação Proximidade a comércios locais, escolas, serviços e fácil acesso ao centro da cidade e às principais vias e rodovias da região Entre em contato com a equipe da J. Martins Imóveis para consultar valores, metragem exata, condições de pagamento e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Rua Fioravante Taglialatela 0000</component>
+      <component name="city">Ibaté</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">14817044</component>
+    </address>
+    <neighborhood>Jardim Mariana</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDVBRTMyQTQ4OTg3NEIzRUExNDhFMTVEMDFGNEE3OUEtZm90b3MvMTVhZTNmOGItNGVmOTdjMzlmYTA3Y2Y1YmQ2MWJhYTlhZmMxMTVlOGYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDVBRTMyQTQ4OTg3NEIzRUExNDhFMTVEMDFGNEE3OUEtZm90b3MvYmIxNjcwNDYtM2EyNmU3MjMyNmM0MjNlNGQyMWRkMWIwZWU2OWMwYTQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDVBRTMyQTQ4OTg3NEIzRUExNDhFMTVEMDFGNEE3OUEtZm90b3MvYWExNzFjZjQtNWMwYjZmNDQ5MzgwZjQxNWEzZDc5MDNhZGM1NTBkNzYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>0</num_beds>
+    <num_baths>0</num_baths>
+    <price>290000 BRL</price>
+    <property_type>land</property_type>
+    <custom_label_0>420m²</custom_label_0>
+    <custom_label_1>Jardim Mariana</custom_label_1>
+    <custom_label_2>Rua Fioravante Taglialatela 0000</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1397</url>
   </listing>
   <listing>
     <home_listing_id>1234V-MEU</home_listing_id>
