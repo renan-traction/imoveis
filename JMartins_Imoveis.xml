@@ -2940,50 +2940,6 @@
     <year_built>2020</year_built>
   </listing>
   <listing>
-    <home_listing_id>1366V-MEU</home_listing_id>
-    <name>Casa de Condomínio 3 quartos para Venda Swiss Park, São Carlos</name>
-    <title>Casa de Condomínio 3 quartos para Venda Swiss Park, São Carlos</title>
-    <availability>for_sale</availability>
-    <description>Casa de Alto Padrão com 3 Quartos à Venda no Residencial Swiss Park Projetada para oferecer sofisticação, conforto e máxima segurança, esta excelente residência no cobiçado condomínio Swiss Park, em São Carlos, é a oportunidade ideal para quem busca elevar a sua qualidade de vida. Com uma planta inteligente e ambientes bem distribuídos, o imóvel proporciona o cenário perfeito para o bem-estar de toda a família. Destaques do Imóvel: 3 Dormitórios: Quartos amplos, aconchegantes e bem ventilados, incluindo uma suíte master projetada para garantir total privacidade. Área Social Integrada: Salas de estar e jantar com excelente iluminação natural, criando um ambiente acolhedor e expansivo para receber convidados. Cozinha Funcional: Espaço amplo e prático, ideal para quem valoriza a organização e o conforto no dia a dia. Área Externa e Lazer Privativo: Quintal espaçoso com grande potencial para a criação de um espaço gourmet completo e momentos de descontração ao ar livre. Vagas de Garagem: Garagem com vagas cobertas e descobertas, oferecendo total comodidade para os veículos da família. Infraestrutura Exclusiva do Swiss Park: Sistema de segurança de excelência com portaria, controle rigoroso de acesso e ronda 24 horas. Amplas áreas verdes, praças bem cuidadas e paisagismo impecável em toda a extensão do residencial. Ambiente estritamente familiar, com ruas tranquilas e seguras, perfeitas para caminhadas, desporto e convívio ao ar livre. Entre em contato com os corretores da J. Martins Imóveis para agendar uma visita e conhecer todos os detalhes da sua futura casa.</description>
-    <address format="simple">
-      <component name="addr1">Passeio das Palmeiras 321</component>
-      <component name="city">São Carlos</component>
-      <component name="region">SP</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">13561353</component>
-    </address>
-    <neighborhood>Parque Faber Castell I</neighborhood>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvYjYzNDFhZjctZGI1YTA5NzE3YzcyMDFkMDM1MDY1ZmJkNGEzODVjNWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvNjg5OGZlODYtMGE0Y2ViMTRlYjg1M2FjODU2MTIxZGRkY2I1NWJhM2YucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvNjkyZTRhMWUtOTNmNmJhMDc5MzQxNjM2ODEyYzhjYjgyYThmY2U4YWQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvNmUxYWNhNjgtYTQxNWQ3Y2NlMDk3YjZkN2RiMzIyYmYzZDRlNGRiNDkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvMThjMTk5MDMtYWJjYmZmODE2Y2I2NjA3ZGUxZjEyOTBhNzIyNzhhNzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvYWU2YzU3YTktNjk3MTA5ODJiOGM5N2MxNjMzYmRhNzIwYjZmYTU4ZGMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvOWQzMGFlZDMtN2MyZmE4ODFmMzNiMzQ2NTQ0ZTcwOGIwNWM4OWExYWEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvYjhjOTZkYWMtZjcwOWJjMmFhYmU2ZjgyYzFmNjk1NTk0OGNmMWY2MGYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvMWVlOTlhZDEtMzQyYmQzYmI3MDc0NDlhNTc3NTUzODYzNWFkZjU3NWEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvZjE2YzkwYTEtNTRlMDYwY2JkNjM0M2U5ZTcwNGUzOGQwNmVkNmZjNzAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvNTY4NWZjZTItMDA2MjdiYmEyYzU2YWVjNjMzYjUzMzI2MzZkYmI0YWYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvZDIxODRhNGMtMWUzZWMyZDA1YzE1ZWNlM2Y5YzIwM2MzOGM4ZDg5NWYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvMjU4OGZkOWMtZTk0NjFlYzQwZTgzZmE1ZDQzMDRkMmY4NjY2MjFjYTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvOTMzZTdkYzMtNzhhYTY2MDMwNDdiZjU0MTJhNDE4YmZkYjQ3ZDJmNGIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvNGZkM2YwZjItYTZmZmUyNGViNDU1YTU2ZjVhNDVlNzI4YTM5YmI5ZTAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvNjlhYzU1OTItZWJjODhkYTQ3MmRmYWNlNGMxMzU4NmY3NWQwYWJjODkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvYmUzMWE4OGQtYzQwMDJhMWMzZTIyYzFmMjJiMTAyMDkxMjY3NmQ2M2EucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvMTk3MTU4MWMtZGU1YzYwY2NkZmYwNjZkNzU3YTQ4ZDI2NTYyMjQwMWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvOGQ5ZmFkMmItOTI1Njk3ZjZkODU5ODk4YTI3ZDAxMmM2ZWMzMzdmYmMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0VGOEVCRTQxNDAzNEY2N0JFNjRCMzI5MkFGOUQwMDMtZm90b3MvZmFmNmZhMTgtOGQ4NTAyN2ZiYmRjNDM3MzUxMmYxYWY3OTYwYjhlZjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>4</num_baths>
-    <price>1780000 BRL</price>
-    <property_type>condo</property_type>
-    <custom_label_0>179m²</custom_label_0>
-    <custom_label_1>Parque Faber Castell I</custom_label_1>
-    <custom_label_2>Passeio das Palmeiras 321</custom_label_2>
-    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1366</url>
-  </listing>
-  <listing>
     <home_listing_id>1274V-MEU</home_listing_id>
     <name>APARTAMENTO À VENDA NO EDIFÍCIO TORRE DI ITALIA SÃO CARLOS/SP</name>
     <title>APARTAMENTO À VENDA NO EDIFÍCIO TORRE DI ITALIA SÃO CARLOS/SP</title>
@@ -4700,6 +4656,32 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/877</url>
   </listing>
   <listing>
+    <home_listing_id>1401V-MEU</home_listing_id>
+    <name>Apartamento 2 quartos para Venda Marechal 1300, São Carlos</name>
+    <title>Apartamento 2 quartos para Venda Marechal 1300, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente apartamento com 2 dormitórios disponível para venda no Edifício Marechal 1300, no Centro de São Carlos/SP. Uma opção prática, confortável e estrategicamente localizada, ideal para famílias, estudantes ou investidores que buscam praticidade e fácil acesso a tudo no dia a dia. Características do imóvel: 2 dormitórios amplos, bem iluminados e arejados Sala aconchegante com excelente iluminação e ventilação natural Cozinha funcional e área de serviço Banheiro social Vaga de garagem Diferenciais do condomínio e localização: Prédio bem conservado, oferecendo segurança e tranquilidade aos moradores Localização privilegiada na Rua Marechal Deodoro, no coração do Centro de São Carlos A poucos minutos de supermercados, farmácias, bancos, escolas, clínicas, restaurantes e comércio em geral, com fácil acesso à USP (Campus I) e às principais avenidas da cidade Entre em contato com a equipe da J. Martins Imóveis para consultar valores, condições de financiamento e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Rua Marechal Deodoro 1300</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13560200</component>
+    </address>
+    <neighborhood>Centro</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNjU0MjRCNEQzMzE1NEJEOEJCOUEwNEZCMzQyOTVCOEEtZm90b3MvMzgxN2E2MGEtYzIwYTNjNzNmMmY3MGVlMTkyZTBhZjAxZWJlODZmOTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNjU0MjRCNEQzMzE1NEJEOEJCOUEwNEZCMzQyOTVCOEEtZm90b3MvMTkwZTZjY2MtMDhlNjc0Y2U0MTBkOTVjNTFjYzg5OTViZDYyMDQ4NjkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>2</num_baths>
+    <price>540000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>66m²</custom_label_0>
+    <custom_label_1>Centro</custom_label_1>
+    <custom_label_2>Rua Marechal Deodoro 1300</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1401</url>
+  </listing>
+  <listing>
     <home_listing_id>1323V-MEU</home_listing_id>
     <name>Cobertura com 3 suítes para Venda no Centro de São Carlos.</name>
     <title>Cobertura com 3 suítes para Venda no Centro de São Carlos.</title>
@@ -5805,50 +5787,6 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1264</url>
   </listing>
   <listing>
-    <home_listing_id>1365L-MEU</home_listing_id>
-    <name>Casa de Condomínio 3 quartos para Locação Parque Faber Castell I, São Carlos</name>
-    <title>Casa de Condomínio 3 quartos para Locação Parque Faber Castell I, São Carlos</title>
-    <availability>for_rent</availability>
-    <description>Excelente Casa de Condomínio com 3 Quartos para Locação no Swiss Park Ampla e sofisticada, esta residência localizada no exclusivo condomínio Swiss Park, em São Carlos, oferece o equilíbrio perfeito entre conforto, segurança e qualidade de vida. O imóvel foi projetado para famílias que valorizam ambientes bem distribuídos, privacidade e uma infraestrutura de alto padrão. Destaques do Imóvel: 3 Dormitórios: Ambientes amplos e com excelente iluminação natural, incluindo suíte para máximo conforto. Área Social: Salas de estar e jantar integradas, proporcionando um espaço convidativo para receber convidados. Cozinha: Layout funcional e espaçoso, facilitando a organização do dia a dia. Área Externa: Quintal privativo com potencial para área gourmet e momentos de lazer em família. Vagas de Garagem: Espaço coberto e descoberto para veículos, garantindo segurança e comodidade. Infraestrutura do Condomínio Swiss Park: Segurança e portaria 24 horas com controle de acesso rigoroso. Amplas áreas verdes, praças e paisagismo planejado. Ambiente tranquilo, familiar e com ruas arborizadas, ideal para caminhadas e atividades ao ar livre. Entre em contato com a equipe da J. Martins Imóveis para agendar uma visita e conhecer todos os detalhes deste excelente imóvel.</description>
-    <address format="simple">
-      <component name="addr1">Passeio das Palmeiras 1000</component>
-      <component name="city">São Carlos</component>
-      <component name="region">SP</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">13561353</component>
-    </address>
-    <neighborhood>Parque Faber Castell I</neighborhood>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvNDFhZDRlMTUtZjZiZWFkODI4YWRlMWY3ZTEyZmY2ZDNlNDFhNWMzYTIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvMzRjNzEwYWQtNjA4OGViYTNkNjlkMWU3ZTNmMTFlNzk3ZmEwYzFkM2EucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvNjFiNDhkZDgtN2NkNzY3MzVhYWFmOTllZmU4YThmODM4OTZmZTJlNzAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvNjAyNjI0Y2QtZWUxMWRiMDlmOGQ0ZGMzZTRkZjg3NGE0Y2E3ZGMzYjEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvOTZjMTFlMTctY2RjNDgyYTdlODA2YmEyMTc3OTRhOGI1MmJjZTRlNzkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvZjEzNmZiNDktNDZjMzdlMDk3YmEzYTI0ZTFmNTg0MzlhZWQ5N2M3YjMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvOGM1YjA0YjItZmJlZTM0YTc2MDgxNTU4ZTQyZDhkMzhiYjBkOTk4MzUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvZTFjZTY4NDItZDNkNzUwY2ZmNmFhNmQwODQyZWRlOTI3NTNjZDZjNmYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvYjQ0ZmU4MDYtYjQyYzNkZTk1YzU3YzViMjhiZDBmZTIxN2Q2N2NjNjcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvZjY2OGFhNDMtOGZlZjUxY2FkNmUyMDY2OTgyOTU0MWIwN2EzYmY1MGQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvMDYwNzI5MzYtZmEzOGQxOGRhMDAwMjFjNGFmNmQ2NDI3OTFiZTBhNjgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvNzZkYzY5YzEtZjI0OTllYzc2NzM2OTE1YmQ3YTM1YTBjOTlhN2UyMjgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvYTRmZTE2NjAtYTFkNzlmMzAyYWM2YjI1MmJiZTJmNDFlMTU5ZDQxNzUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvYjY2Y2I3MjgtMGU4MTBhMzhmMjM5MjhhYWJjNmE3MmEzYjBlMTIwYzkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvZGQwYjA5YTgtYjhjNTk4NDgzNTk3ZDg2Mzc4MzY0YjhjMWQxYzNlNTIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvMmM0YjRjM2UtOGMwM2Y3NDJiZWNhZDA2YjMyOTlmNzY2YzJmMzYxMzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvZWYyMGQ3MGYtZTYzZmMyOGE3OTIwYTA0ODg1ZjEwYTUxNWZhODE5N2IucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvM2VkMTVjZjYtNWFhNGQxYWJlMDIwODg1ZjdhZDhmNzc0YjEwODk5ZjYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvZmRiNmJiZDEtODE2ZDRiOGZmNDkwNWI0NGFhMmU5ZjQyYmRmZjE0N2MucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0YzODM1OTlBQTgxNDMxMUI2QkI4MkZEQ0RFM0IzMTAtZm90b3MvODMyOTU3NTEtNzZmNDYzZTc3Y2RmNDA5MWQwN2VjZDUyZGYzYjUzMzUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <listing_type>for_rent_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>5</num_baths>
-    <price>9000 BRL</price>
-    <property_type>condo</property_type>
-    <custom_label_0>206m²</custom_label_0>
-    <custom_label_1>Parque Faber Castell I</custom_label_1>
-    <custom_label_2>Passeio das Palmeiras 1000</custom_label_2>
-    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1365</url>
-  </listing>
-  <listing>
     <home_listing_id>1365V-MEU</home_listing_id>
     <name>Casa de Condomínio 3 quartos para Venda Parque Faber Castell I, São Carlos</name>
     <title>Casa de Condomínio 3 quartos para Venda Parque Faber Castell I, São Carlos</title>
@@ -6607,50 +6545,6 @@
     <custom_label_1>Vila Monteiro (Gleba I)</custom_label_1>
     <custom_label_2>Rua São Joaquim 885</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1310</url>
-  </listing>
-  <listing>
-    <home_listing_id>1387L-MEU</home_listing_id>
-    <name>Casa de Condomínio 3 quartos para Locação Residencial Eldorado, São Carlos</name>
-    <title>Casa de Condomínio 3 quartos para Locação Residencial Eldorado, São Carlos</title>
-    <availability>for_rent</availability>
-    <description>Excelente oportunidade de locação no Condomínio Residencial Eldorado, uma das opções mais tradicionais, arborizadas e tranquilas de São Carlos, ideal para famílias que buscam segurança e qualidade de vida. O imóvel possui uma planta funcional e bem distribuída, contando com 3 dormitórios confortáveis, ambientes sociais iluminados e arejados, além de espaços pensados para oferecer praticidade e bem-estar no dia a dia. Localizado em uma região privilegiada, ao lado do Parque Residencial Montreal e com acesso direto pela Rua Miguel Petroni, o condomínio oferece portaria e segurança 24 horas, áreas de lazer, muito contato com a natureza e facilidade de deslocamento para o centro, universidades e comércios da cidade. Localização: Condomínio Residencial Eldorado, São Carlos - SP (CEP: 13563-691). Para mais informações, valores e agendamento de visitas, entre em contato com a nossa equipe. J. Martins Imóveis - CRECI 24.790-J Av. Dr. Carlos Botelho, 1845 - Centro, São Carlos/SP</description>
-    <address format="simple">
-      <component name="addr1">Rua Miguel Petroni 4900</component>
-      <component name="city">São Carlos</component>
-      <component name="region">SP</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">13563691</component>
-    </address>
-    <neighborhood>Residencial Eldorado</neighborhood>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvNmQxNmM0ZTEtZjA1ZWY2Yzk3MTkyM2E5ZGZjMjdmNWQ2MGQ0NmFjYTIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvZTNjNjJkOTYtNmIwMmYyOGYwY2FjMzg0ODQ2M2MzZTJlNWVjMTQ0NGQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvNWYxMTg0MGEtMWEwNGFiNGY2ODlkZTJjNWFkNDZhMjYzOGZkOGMyMmUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvOWVkZWFiMTgtMGIyODlmZDViNjdmMmExMDRkOTljOTMwYzk0OWQ2MWEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvMDM5MTFlMmEtOWRlZmRjZDU2ZGYxNWNlMzEzYzQxZTdhOWVjODgyMTAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvOTk2ZWQ2YjgtZjA4OGVmNjExMmM2NWM5MjEzNTdjMjJmMTU5YjFjZmIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvZWU0NTQ2ZTItZTMxMGYzMDQzNGE2YTIxZjc5ZGVlZGVjODNlMjhkMWQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvMDgyZGNiODMtZTRiZTNlMGRjOWYwYjU1MjJmMWVjN2QzMWYzMDZiZGYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvMTQ4NzA5ZGYtY2M5NWYzZGI0YjE0NzFlZGNjYTZmMTNlY2IzZWEzZjcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvY2E1YTYzMDctYWQxNzkzNmJiMDc1ZmM5Mjg3OGM2NGFjNDhiZWFkOWYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvYzQ4ZGVhMzktMzAyYzFjMDMwZjM5NzY3MmMxMTU1YTk4NGI4ZTE1ZDUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvNGFjNDViMTEtZDVjOWFlZTkwYjU2ZGNjMDdiZDFkYTQ3MTFlNTRkMjMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvNDMzMGY1NTktY2U4MjUxZTMwMGFlNjZlOTU4ZDI3ODBmODk2OTRlMmUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvOTRjODIwOGItNDg0ZjFhODVlZWI4NDdmYjQ2Nzg1YzY4YWZlZmJiMjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvOWE0NjgyN2ItYTIxZmVhOWU4MDU4YWVmY2I5MzlkMzlhNTg5MmVkNGEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvOTdkNjkyZjEtOWNjNGJiY2MzNTRlNzZhNGE1MWY2NWU3NjdhNDExZTgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvZTg4Zjc5ZWItZGU4ZmIyMzQxZTc1ZTllNmE1M2U2NDcwMmY4NThjZTIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvYWY4OTM3MjUtMzcyNGIyOWQ2ZDZhYjlkYzhhYTczZjJiYjY3OGRlOWEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvNjVjZTY0MjctNmVmNDA5NWU4MDY5MzZiYjJhN2FmYjZhNDE5M2FlZmUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tOTI5NThFQ0I0QUE4NDRGOThGMjNCRDE4Nzc5NkQ0MzMtZm90b3MvZWMzMmViYzQtMjVlOWQyZWQ4NmViYWJhNTVjODc1NTg5YjAwN2I2NjkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <listing_type>for_rent_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>4</num_baths>
-    <price>6112 BRL</price>
-    <property_type>condo</property_type>
-    <custom_label_0>280m²</custom_label_0>
-    <custom_label_1>Residencial Eldorado</custom_label_1>
-    <custom_label_2>Rua Miguel Petroni 4900</custom_label_2>
-    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1387</url>
   </listing>
   <listing>
     <home_listing_id>1329V-MEU</home_listing_id>
@@ -8975,6 +8869,32 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/798</url>
   </listing>
   <listing>
+    <home_listing_id>1403V-MEU</home_listing_id>
+    <name>Apartamento térreo 2 quartos para Venda Centro, São Carlos</name>
+    <title>Apartamento térreo 2 quartos para Venda Centro, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente apartamento térreo com 2 dormitórios disponível para venda no Centro, em São Carlos/SP. Uma opção prática, acessível e estrategicamente localizada, ideal para famílias, estudantes, pessoas que buscam facilidade de acesso ou investidores. Características do imóvel: Unidade térrea, oferecendo comodidade e acesso prático no dia a dia, sem necessidade de escadas 2 dormitórios amplos, bem iluminados e arejados Sala aconchegante com boa iluminação e ventilação natural Cozinha funcional e área de serviço Banheiro social Vaga de garagem Diferenciais do condomínio e localização: Prédio bem conservado, oferecendo segurança e tranquilidade aos moradores Localização privilegiada na região central de São Carlos, a poucos minutos de supermercados, farmácias, bancos, escolas, clínicas, restaurantes e comércio em geral Fácil acesso à USP (Campus I), à Santa Casa e às principais vias da cidade, como a Avenida São Carlos, Rua Marechal Deodoro e Rua Episcopal Entre em contato com a equipe da J. Martins Imóveis para consultar valores, condições de financiamento e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Rua Marechal Deodoro 1300</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13560200</component>
+    </address>
+    <neighborhood>Centro</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQzhGOUE1N0UzODhCNDhDNDgwM0I0OUFGNzAyNjRBMzgtZm90b3MvY2JlNzhmNmMtYzIwYTNjNzNmMmY3MGVlMTkyZTBhZjAxZWJlODZmOTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQzhGOUE1N0UzODhCNDhDNDgwM0I0OUFGNzAyNjRBMzgtZm90b3MvY2JhMDY1MTAtMDhlNjc0Y2U0MTBkOTVjNTFjYzg5OTViZDYyMDQ4NjkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>2</num_baths>
+    <price>545000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>82m²</custom_label_0>
+    <custom_label_1>Centro</custom_label_1>
+    <custom_label_2>Rua Marechal Deodoro 1300</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1403</url>
+  </listing>
+  <listing>
     <home_listing_id>1277V-MEU</home_listing_id>
     <name>Terreno Residencial para Venda Jardim Nova Itirapina, Itirapina</name>
     <title>Terreno Residencial para Venda Jardim Nova Itirapina, Itirapina</title>
@@ -10259,6 +10179,32 @@
     <custom_label_1>Condomínio Residencial Quebec</custom_label_1>
     <custom_label_2>Avenida Professora Maria de Cresci Leopoldino 2225</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1325</url>
+  </listing>
+  <listing>
+    <home_listing_id>1402V-MEU</home_listing_id>
+    <name>Duplex c/ terraço 3 suítes para Venda Centro, São Carlos</name>
+    <title>Duplex c/ terraço 3 suítes para Venda Centro, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente apartamento duplex com terraço e 3 suítes disponível para venda no Centro, em São Carlos/SP. Uma opção exclusiva, ampla e sofisticada, ideal para famílias que buscam conforto, privacidade, espaço para receber convidados e a praticidade de morar no coração da cidade. Características do imóvel: Planta duplex bem distribuída, oferecendo excelente divisão entre as áreas social e íntima 3 suítes amplas, bem iluminadas e arejadas, garantindo conforto e privacidade Terraço privativo espaçoso, ideal para espaço gourmet, convivência e momentos de lazer Sala ampla para dois ou mais ambientes, com ótima iluminação e ventilação natural Cozinha funcional, área de serviço independente e lavabo Vagas de garagem Diferenciais do condomínio e localização: Prédio bem conservado, oferecendo segurança e tranquilidade aos moradores Localização privilegiada na região central de São Carlos, a poucos minutos de supermercados, farmácias, bancos, escolas, clínicas, restaurantes e comércio em geral Fácil acesso à USP (Campus I), à Santa Casa e às principais vias da cidade, como a Avenida São Carlos, Rua Marechal Deodoro e Rua Episcopal Entre em contato com a equipe da J. Martins Imóveis para consultar valores, metragem exata, condições de financiamento e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Rua Marechal Deodoro 1300</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13560200</component>
+    </address>
+    <neighborhood>Centro</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTZFRTBFQzAwRTIyNDM5M0I2OTYzNTdBOTQ5NTRBOTktZm90b3MvNTkwNGU4ZDYtYzIwYTNjNzNmMmY3MGVlMTkyZTBhZjAxZWJlODZmOTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTZFRTBFQzAwRTIyNDM5M0I2OTYzNTdBOTQ5NTRBOTktZm90b3MvM2M1MGU0OWEtNmM0ZDdiOTNhMDZiODE0MmU3Mzk3ODY2YTM4MjNjOTUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>3</num_beds>
+    <num_baths>4</num_baths>
+    <price>969345 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>129m²</custom_label_0>
+    <custom_label_1>Centro</custom_label_1>
+    <custom_label_2>Rua Marechal Deodoro 1300</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1402</url>
   </listing>
   <listing>
     <home_listing_id>1376L-MEU</home_listing_id>
