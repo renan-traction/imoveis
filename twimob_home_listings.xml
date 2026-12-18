@@ -2,6 +2,120 @@
 <listings>
   <title>Catálogo de Imóveis</title>
   <listing>
+    <home_listing_id>41991-V</home_listing_id>
+    <name>Apartamento Padrão contendo 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço e 1 Vaga de Garagem.</name>
+    <title>Apartamento Padrão contendo 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço e 1 Vaga de Garagem.</title>
+    <availability>for_sale</availability>
+    <description>Rua Gavião Peixoto n: 749, Araraquara - SP</description>
+    <address format="simple">
+      <component name="addr1">Rua Gavião Peixoto N:749 Bloco: 2, Apto. 202</component>
+      <component name="city">Araraquara</component>
+      <component name="region">Jardim Quitandinha</component>
+      <component name="country">Brazil</component>
+      <component name="postal_code">14801029</component>
+    </address>
+    <latitude>-21.7987900000000</latitude>
+    <longitude>-48.1946500000000</longitude>
+    <neighborhood>Jardim Quitandinha</neighborhood>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41991/6de3703c04a2b77fea1fca4e66a7a48a.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41991/0f8982fda3e435f8797c5d209e3e0271.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41991/5f8d2c2428cfbb6bc71000fc0c8b1287.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41991/171b9595b2def196352e4d1b3a059deb.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41991/3be5cf7bacda70838aa22c13f85d4fa6.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41991/4f3cd710bc12b1808556ebc1f56c78d4.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41991/c47abaa4a6b6c50f938b641f6f2295c5.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41991/35f36488060621b7bb62a205fe647d47.jpg</url></image>
+    <num_beds>2</num_beds>
+    <num_baths>1</num_baths>
+    <price>140000.00 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>À venda</custom_label_0>
+    <custom_label_1>Jardim Quitandinha</custom_label_1>
+    <url>https://www.twimobiliaria.com.br/imovel/41991</url>
+  </listing>
+  <listing>
+    <home_listing_id>41990-V</home_listing_id>
+    <name>Casa com 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço, Quintal nos Fundos com Dispensa, Sem…</name>
+    <title>Casa com 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço, Quintal nos Fundos com Dispensa, Sem…</title>
+    <availability>for_sale</availability>
+    <description>RUA ITALIA n: 809, Araraquara - SP</description>
+    <address format="simple">
+      <component name="addr1">RUA ITALIA N:809</component>
+      <component name="city">Araraquara</component>
+      <component name="region">São José</component>
+      <component name="country">Brazil</component>
+      <component name="postal_code">14800240</component>
+    </address>
+    <neighborhood>São José</neighborhood>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/7649fab59a78666954cc73f01a216c64.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/15fbcb31bde7a83e90961105ae105b6f.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/b8d4a79380c4e9bfda7c09c0fe0cf46b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/14818f0c2d7695805644bbcd40f5c3d4.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/19e35bdeb2505c05ecef05230843f2cc.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/bf66c8ce48d849a004c9773675e4b318.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/871a053d3b00baf58ced268191b7d059.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/c8d352a9a4a2ffb3819438691768ad19.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/6e88d58d591320c5783fe04fcf2d6a5f.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/8a3a0de5f6e0c4331101fd665ed141ce.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/463f0ea7042396de8129c653f965215a.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/4acdccb6eb2e9df93a55fc0360b196c3.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/69495c4fe8c6fa6f1a1190b0eb8d5459.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/5bc7da28c0b43797368a392ad64dbb19.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/8f3fa400419607ef9a2478483926aaa6.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41990/3513a19f39f785887e5325e407460e46.jpg</url></image>
+    <num_beds>2</num_beds>
+    <num_baths>1</num_baths>
+    <price>250000.00 BRL</price>
+    <property_type>house</property_type>
+    <custom_label_0>À venda</custom_label_0>
+    <custom_label_1>São José</custom_label_1>
+    <url>https://www.twimobiliaria.com.br/imovel/41990</url>
+  </listing>
+  <listing>
+    <home_listing_id>41989-V</home_listing_id>
+    <name>Casa contendo 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço 2 Vagas de Garagem. Edícula nos F…</name>
+    <title>Casa contendo 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço 2 Vagas de Garagem. Edícula nos F…</title>
+    <availability>for_sale</availability>
+    <description>Rua São Pedro n: 347, Araraquara - SP</description>
+    <address format="simple">
+      <component name="addr1">Rua São Pedro N:347</component>
+      <component name="city">Araraquara</component>
+      <component name="region">VILA SANTA MARIA</component>
+      <component name="country">Brazil</component>
+      <component name="postal_code">14810052</component>
+    </address>
+    <latitude>-21.7930000000000</latitude>
+    <longitude>-48.1615600000000</longitude>
+    <neighborhood>VILA SANTA MARIA</neighborhood>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/e7544ce6020b5d9b4bb0906427e88fa8.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/279bcaaca1ae1d0f8b7d563a689b485e.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/33731f356af67efc6a1b7ed895e7482e.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/feb302f406f52121465ee2f911159caf.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/be2867c35d6812c9c19684b208ddfcfb.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/1e23deb807f0c2a0e53b958cfcdf9990.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/95cb29e166206a55748ecaee09a0c5b3.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/c79e24b8bd216d8dd8f99f73b4180986.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/817e789b30c10c6a02cc1c868e885d3b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/592c9dbc5b41b0df1f565c75a1fa786d.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/4406090a8754a4a8a4a4d31566d6d49a.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/f5517b0874d2957fa43e68cd18a769d6.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/08d3dba6b497fc4779b381e664b4d8ca.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/28d15ff551f0837c510c24ce79618932.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/49c4962415533c28f6c6aa924b59950f.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/4e084a604230c3d93bfbe6c7bb41293d.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/78cbe73165d87128c4e9fbff1c356551.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/2fa7328f3a5b6f097e2e5140fb071747.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/f7a861d3666e0471f7ac138a33219583.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41989/909bc3ca0e38ad1046209388de75e6de.jpg</url></image>
+    <num_beds>2</num_beds>
+    <num_baths>2</num_baths>
+    <price>370000.00 BRL</price>
+    <property_type>house</property_type>
+    <custom_label_0>À venda</custom_label_0>
+    <custom_label_1>VILA SANTA MARIA</custom_label_1>
+    <url>https://www.twimobiliaria.com.br/imovel/41989</url>
+  </listing>
+  <listing>
     <home_listing_id>41988-V</home_listing_id>
     <name>Apartamento com 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço e 1 Vaga de Garagem.</name>
     <title>Apartamento com 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço e 1 Vaga de Garagem.</title>
@@ -12751,7 +12865,7 @@
     </address>
     <neighborhood>JARDIM SAO CAMILO II</neighborhood>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41561/9c1d07c83061eb975860ec6449fb5150.jpg</url></image>
-    <price>150000.00 BRL</price>
+    <price>160000.00 BRL</price>
     <property_type>land</property_type>
     <custom_label_0>À venda</custom_label_0>
     <custom_label_1>JARDIM SAO CAMILO II</custom_label_1>
@@ -13861,8 +13975,8 @@
   </listing>
   <listing>
     <home_listing_id>41523-L</home_listing_id>
-    <name>01 Salão com 02 Banheiros - 01 Cozinha - 01 Mezanino - 01 Área de Serviço - Recuo para estacionar</name>
-    <title>01 Salão com 02 Banheiros - 01 Cozinha - 01 Mezanino - 01 Área de Serviço - Recuo para estacionar</title>
+    <name>02 Salão com 02 Banheiros - 01 Cozinha - 01 Mezanino - 01 Área de Serviço - Recuo para estacionar</name>
+    <title>02 Salão com 02 Banheiros - 01 Cozinha - 01 Mezanino - 01 Área de Serviço - Recuo para estacionar</title>
     <availability>for_rent</availability>
     <description>Rua José Maria Paixão n: 528, Araraquara - SP</description>
     <address format="simple">
@@ -13887,7 +14001,7 @@
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41523/9984f4ba9d5ca128762e5799058ef6b0.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41523/39b4bba15e2538f205400e99e44c0a2e.jpg</url></image>
     <num_baths>2</num_baths>
-    <price>2750.00 BRL</price>
+    <price>5500.00 BRL</price>
     <property_type>other</property_type>
     <custom_label_0>Aluguel</custom_label_0>
     <custom_label_1>Residencial Ravena</custom_label_1>
@@ -15844,8 +15958,10 @@
     <latitude>-21.7912900000000</latitude>
     <longitude>-48.1650200000000</longitude>
     <neighborhood>Vila Xavier</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/ab46808732166067833c780bdda5723f.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/ddc6c469312e22eddde2a9dfc7ded302.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/917c4b68df93004fe9129c6fabe72a7d.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/5aa979f3b4e565a4dab5264700689c25.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/0a1e21893800df22db5d4660112a3cda.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/0e1d80e9117a2e8fe773474ca0404e8b.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/4f916635092bc1f444aa2a22a1a53cda.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/dd63c168480719524aa63e85ff4270e7.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/a363bdc1015dd15621a281d9c1117aa1.jpg</url></image>
@@ -15853,7 +15969,6 @@
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/8932592bfd3f112f8c45d5eea4dddcd3.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/ef2e17b95e6bc0e2339a0684673c5f96.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/3d8bb976541f1cfc4b1ba6e07297e43a.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/fc03bb5c9073c05fcc63e3be399d3ba7.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41435/6b3e73ec9a9dbc1a682e8025b4db5eaa.jpg</url></image>
     <num_beds>3</num_beds>
     <num_baths>2</num_baths>
@@ -15892,38 +16007,6 @@
     <price>160000.00 BRL</price>
     <property_type>apartment</property_type>
     <custom_label_0>À venda</custom_label_0>
-    <custom_label_1>Jardim Boa Vista</custom_label_1>
-    <url>https://www.twimobiliaria.com.br/imovel/41430</url>
-  </listing>
-  <listing>
-    <home_listing_id>41430-L</home_listing_id>
-    <name>Apartamento no Jardim Boa Vista, contendo 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço e 1 V…</name>
-    <title>Apartamento no Jardim Boa Vista, contendo 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço e 1 V…</title>
-    <availability>for_rent</availability>
-    <description>AVENIDA ARYEMIR GUALTIERI n: 597, Araraquara - SP</description>
-    <address format="simple">
-      <component name="addr1">AVENIDA ARYEMIR GUALTIERI N:597 Apto 2 - PISO INFERIOR</component>
-      <component name="city">Araraquara</component>
-      <component name="region">Jardim Boa Vista</component>
-      <component name="country">Brazil</component>
-      <component name="postal_code">14806451</component>
-    </address>
-    <latitude>-21.7414100000000</latitude>
-    <longitude>-48.1474100000000</longitude>
-    <neighborhood>Jardim Boa Vista</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41430/cec956af20615ffe667bc0c1e91583f5.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41430/5914ab5cdbb374e1b1bc74c6b60c380d.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41430/b3cc190badcb55473d3c23c5449d9f68.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41430/3310b95e4d302dca2f02dde7401ced25.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41430/3cc2e5dc2d7573bc25121e3e029c52dc.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41430/bb7a0b89049f588f43ed27526c51643c.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41430/9c2d64a772cdeb286b946034375366f8.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41430/841894f3007a8be3c7cde66e42570b08.jpg</url></image>
-    <num_beds>2</num_beds>
-    <num_baths>1</num_baths>
-    <price>1100.00 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>Aluguel</custom_label_0>
     <custom_label_1>Jardim Boa Vista</custom_label_1>
     <url>https://www.twimobiliaria.com.br/imovel/41430</url>
   </listing>
@@ -16002,41 +16085,6 @@
     <price>160000.00 BRL</price>
     <property_type>apartment</property_type>
     <custom_label_0>À venda</custom_label_0>
-    <custom_label_1>Jardim Boa Vista</custom_label_1>
-    <url>https://www.twimobiliaria.com.br/imovel/41427</url>
-  </listing>
-  <listing>
-    <home_listing_id>41427-L</home_listing_id>
-    <name>Apartamento no Jardim Boa vista, contendo 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço e 1 V…</name>
-    <title>Apartamento no Jardim Boa vista, contendo 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço e 1 V…</title>
-    <availability>for_rent</availability>
-    <description>AVENIDA ARYEMIR GUALTIERI n: 597, Araraquara - SP</description>
-    <address format="simple">
-      <component name="addr1">AVENIDA ARYEMIR GUALTIERI N:597 Apto 1 - Piso Inferior</component>
-      <component name="city">Araraquara</component>
-      <component name="region">Jardim Boa Vista</component>
-      <component name="country">Brazil</component>
-      <component name="postal_code">14806451</component>
-    </address>
-    <latitude>-21.7414100000000</latitude>
-    <longitude>-48.1474100000000</longitude>
-    <neighborhood>Jardim Boa Vista</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/b0fd87d541c96a63bb01858e9a1815c5.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/bc6daf7c7dedc0de8a755963c6cf6773.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/d5616911492d1fc2e1fa81a2932fd67b.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/37fcfc54aaf320bb95b23b34d7ef40f7.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/028e45f4044ba2f5e2e7459ed3db7105.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/43e525c474d05f4c19bf931cc3fdd092.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/057dc5bfca2be2af3c3d0f6e754a93af.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/cf8567fa55866b4ee644596f207113a9.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/e7f497e6adabb1bbbe415b32b777eac6.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/f9bcd0cc1b8dcd8adc9a65e64a308aad.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41427/d2ed38f4f9eebae72d546e34afe41cee.jpg</url></image>
-    <num_beds>2</num_beds>
-    <num_baths>1</num_baths>
-    <price>1100.00 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>Aluguel</custom_label_0>
     <custom_label_1>Jardim Boa Vista</custom_label_1>
     <url>https://www.twimobiliaria.com.br/imovel/41427</url>
   </listing>
@@ -16550,7 +16598,7 @@
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41408/e2b40e2c5bb2e2aca064db096854ac70.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41408/925e4cd707666d6a0d54e7264bb5b274.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41408/0373a95bccccd3ae7c00c0852334b36e.jpg</url></image>
-    <price>150000.00 BRL</price>
+    <price>160000.00 BRL</price>
     <property_type>land</property_type>
     <custom_label_0>À venda</custom_label_0>
     <custom_label_1>JARDIM SAO CAMILO II</custom_label_1>
@@ -16768,7 +16816,7 @@
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41397/fdf5184d957d5f389ba0ba6027e240de.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41397/ce19a48e669ce59f31aed76af3792524.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41397/30e71f309fb93e87c5b493fc90af558a.jpg</url></image>
-    <price>150000.00 BRL</price>
+    <price>160000.00 BRL</price>
     <property_type>land</property_type>
     <custom_label_0>À venda</custom_label_0>
     <custom_label_1>JARDIM SAO CAMILO II</custom_label_1>
@@ -18138,7 +18186,7 @@
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41351/1756e285d85c1a96efbc04f89a39362b.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/41351/c8f3fcb40c0f9536d07703e22016cfcf.jpg</url></image>
     <num_baths>1</num_baths>
-    <price>1320.00 BRL</price>
+    <price>1430.00 BRL</price>
     <property_type>other</property_type>
     <custom_label_0>Aluguel</custom_label_0>
     <custom_label_1>Centro</custom_label_1>
@@ -29399,47 +29447,6 @@
     <url>https://www.twimobiliaria.com.br/imovel/40790</url>
   </listing>
   <listing>
-    <home_listing_id>40787-V</home_listing_id>
-    <name>Casa com 2 Quartos, sendo 1 Suíte, Sala, Cozinha, Banheiro Social, Área de Serviço, Amplo Quintal e…</name>
-    <title>Casa com 2 Quartos, sendo 1 Suíte, Sala, Cozinha, Banheiro Social, Área de Serviço, Amplo Quintal e…</title>
-    <availability>for_sale</availability>
-    <description>RUA MARIA CARLOS JERONYMO n: 86, Araraquara - SP</description>
-    <address format="simple">
-      <component name="addr1">RUA MARIA CARLOS JERONYMO N:86</component>
-      <component name="city">Araraquara</component>
-      <component name="region">PARQUE GRAMADO II</component>
-      <component name="country">Brazil</component>
-      <component name="postal_code">14811169</component>
-    </address>
-    <latitude>-21.7851400000000</latitude>
-    <longitude>-48.1417100000000</longitude>
-    <neighborhood>PARQUE GRAMADO II</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/b361483e70f58bd205ec0230685ed4b2.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/b0ce0017457ef4596ea490375bfe7cd6.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/93960ec4290997ad8a7717643328ddaa.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/f4922d8f3dc3a83015413c182d511f83.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/4edeb2e897419f78aebd5c7c33f23540.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/fe28dc40213cb6e5e786a8d5440eabf3.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/060fdd9d575abd673458b892cf404f19.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/f66505c90b51ee582999779d479478b8.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/5b9ff2319035ec9a1baa32709cf85237.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/37ca57901db245c3d80891f2092c9aad.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/ed3d9da701a681d6f843fc4085f62842.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/65cb82bd307d96a0f3c5af87fa677184.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/52008b011c995758d5846e60d168f185.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/2b9b48ade17343653198d816fb0ed385.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/e9b26d1696593584d7387b6909cb5403.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/17393921ddd86c872f986a339f048099.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40787/a9397f6b5c92124bf88f89e7eadd911f.jpg</url></image>
-    <num_beds>2</num_beds>
-    <num_baths>2</num_baths>
-    <price>300000.00 BRL</price>
-    <property_type>house</property_type>
-    <custom_label_0>À venda</custom_label_0>
-    <custom_label_1>PARQUE GRAMADO II</custom_label_1>
-    <url>https://www.twimobiliaria.com.br/imovel/40787</url>
-  </listing>
-  <listing>
     <home_listing_id>40786-V</home_listing_id>
     <name>Casa com 3 Quartos, Sala, Cozinha, Banheiro. Edícula com Quarto, Sala, Banheiro.</name>
     <title>Casa com 3 Quartos, Sala, Cozinha, Banheiro. Edícula com Quarto, Sala, Banheiro.</title>
@@ -34586,11 +34593,54 @@
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40427/4a0640dd0f6b1c758ee4129285830cbb.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40427/812e70a281d7755c06f5d6ccab841eee.jpg</url></image>
     <num_baths>1</num_baths>
-    <price>3080.00 BRL</price>
+    <price>2640.00 BRL</price>
     <property_type>other</property_type>
     <custom_label_0>Aluguel</custom_label_0>
     <custom_label_1>Centro</custom_label_1>
     <url>https://www.twimobiliaria.com.br/imovel/40427</url>
+  </listing>
+  <listing>
+    <home_listing_id>40426-L</home_listing_id>
+    <name>Sala Comercial com 1 vaga de garagem no Centro Sala comercial conservada no Centro, situada próxima…</name>
+    <title>Sala Comercial com 1 vaga de garagem no Centro Sala comercial conservada no Centro, situada próxima…</title>
+    <availability>for_rent</availability>
+    <description>Imóvel para Locação no Centro</description>
+    <address format="simple">
+      <component name="addr1">Avenida Amélia Colombo Dias N:72</component>
+      <component name="city">Américo Brasiliense</component>
+      <component name="region">Centro</component>
+      <component name="country">Brazil</component>
+      <component name="postal_code">14820025</component>
+    </address>
+    <latitude>-21.7292300000000</latitude>
+    <longitude>-48.1042900000000</longitude>
+    <neighborhood>Centro</neighborhood>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/082a8ac828f96e7a183423b90a4b0cd8.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/64ed8f38c2992f66c26159fcb8bd64a9.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/c0a86246ea99213124e559618fbd95dd.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/153f712592dc03df4897acc7a1eaee85.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/3093f556f3af16db25de108e371bd5cc.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/3d19a7ed9859c9b854dba45e56989a18.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/8b014b14fdd8682f7bcc1727c97b96b1.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/1b17a55ad3f8f5ef78a4f7df8c8a0d96.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/4810ba47bc1a6678ce947fdd7682aed0.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/15257c4f194ca5a9915e90c6eaa40378.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/2baaa5cd2333c4b4de967e94610d42c7.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/aed89913f0fecb7a11521372a9097685.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/400324f7d453491aa7514bb999ab78fe.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/7d5bdf83336146e6a2b4eecd2dca07a4.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/d7b64c570df0e0554b89d384520da448.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/912dbaf736c038460c2bb4e1333dc1e1.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/4e175ae8b09670ac50177257b21c489a.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/636bd979bb0ab6dd894525a4803135cd.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/31bdb4f76e3df9cdeb2cfe9baa0adf38.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/40426/d0ee4dda875e710b5a40cdf7dc132ace.jpg</url></image>
+    <num_baths>1</num_baths>
+    <price>1980.00 BRL</price>
+    <property_type>other</property_type>
+    <custom_label_0>Aluguel</custom_label_0>
+    <custom_label_1>Centro</custom_label_1>
+    <url>https://www.twimobiliaria.com.br/imovel/40426</url>
   </listing>
   <listing>
     <home_listing_id>40421-V</home_listing_id>
@@ -59706,13 +59756,13 @@
     <address format="simple">
       <component name="addr1">AVENIDA DUQUE DE CAXIAS N:958</component>
       <component name="city">Araraquara</component>
-      <component name="region">CENTRO</component>
+      <component name="region">Centro</component>
       <component name="country">Brazil</component>
       <component name="postal_code">14801120</component>
     </address>
     <latitude>-21.7937800000000</latitude>
     <longitude>-48.1806900000000</longitude>
-    <neighborhood>CENTRO</neighborhood>
+    <neighborhood>Centro</neighborhood>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/38438/d0588072cbd7f9eee579ae854aacf492.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/38438/f4394f04eb4f122fe073045e2c034a43.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/38438/184b0ff51eecd410c1e8ba9f77f2f392.jpg</url></image>
@@ -59737,7 +59787,7 @@
     <price>3710000.00 BRL</price>
     <property_type>other</property_type>
     <custom_label_0>À venda</custom_label_0>
-    <custom_label_1>CENTRO</custom_label_1>
+    <custom_label_1>Centro</custom_label_1>
     <url>https://www.twimobiliaria.com.br/imovel/38438</url>
   </listing>
   <listing>
@@ -66308,6 +66358,45 @@
     <url>https://www.twimobiliaria.com.br/imovel/37763</url>
   </listing>
   <listing>
+    <home_listing_id>37753-V</home_listing_id>
+    <name>Apartamento com 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço e 1 Vaga de Garagem Coberta. Co…</name>
+    <title>Apartamento com 2 Quartos, Sala, Cozinha, Banheiro, Área de Serviço e 1 Vaga de Garagem Coberta. Co…</title>
+    <availability>for_sale</availability>
+    <description>Rua Aristides Fernandes n: 485, Araraquara - SP</description>
+    <address format="simple">
+      <component name="addr1">Rua Aristides Fernandes N:485 Bloco: C, Apto. 11</component>
+      <component name="city">Araraquara</component>
+      <component name="region">CAMPUS VILLE</component>
+      <component name="country">Brazil</component>
+      <component name="postal_code">14800715</component>
+    </address>
+    <neighborhood>CAMPUS VILLE</neighborhood>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/64211f683a9698148138ed198af004ce.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/df39aebd4bbe00c6f354f9f790076ff3.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/c5f01259408ea7d86945fd5889385f29.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/a35822af6d42210ee0ad077da0a2c915.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/070507713c0345e422f242855303528d.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/f422c45541dd40b06c050ebc97d268cf.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/8c176882ec5e6b171d37e8129f8c5375.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/abf7e5d5b69b0f384adcb8319996aeee.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/3185daca7f8587f48ce5123b021aa459.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/3658b87683e7b7737c3a74b24e5b399d.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/0c016ed2821c51adc7f4936f7cec6cbf.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/2fc2a9e55adda915699dd2de0e9f54b4.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/640bf3de716574b02abcad1931b2d1d3.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/be8d56e91fdb4c4d0011cdcf10a325fe.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/7e9646f33c3713646ac75598bb986972.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/eb6f7b28294fa4625395b94f40264887.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37753/ba4fd6e691a70f8c16cdb924e31b8d1e.jpg</url></image>
+    <num_beds>2</num_beds>
+    <num_baths>1</num_baths>
+    <price>130000.00 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>À venda</custom_label_0>
+    <custom_label_1>CAMPUS VILLE</custom_label_1>
+    <url>https://www.twimobiliaria.com.br/imovel/37753</url>
+  </listing>
+  <listing>
     <home_listing_id>37752-L</home_listing_id>
     <name>Apartamento com 02 Dormitórios com Armário Embutido - 01 Sala com Sacada - 01 Banheiro Social - 01…</name>
     <title>Apartamento com 02 Dormitórios com Armário Embutido - 01 Sala com Sacada - 01 Banheiro Social - 01…</title>
@@ -66471,26 +66560,26 @@
       <component name="postal_code">14801310</component>
     </address>
     <neighborhood>Centro</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/66267873f580da547f11a9a753ad2742.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/52eca8b4093e91bfdf509b996f347f91.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/4b9a5358fd8364e9fed68cbe6b218e75.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/47d6b15860c007ef0366554ed4a858f9.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/eb52e370c788b95e4e5747209726a56f.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/9dcc14299e5bf3514215435243ca6b80.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/d0816eb6889ed26d7df6349c1d96e082.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/3913716f530c57cdbc2f3adbd518a861.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/aff5a3407a9e061b63fd389a55f0fac3.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/4a93fbeb263f3a2a46153605563b8f2d.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/7c6c0b54cfc08be01c1143fa4443c2dc.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/7ef5ffb49f38a601b40ae2b196d6d80f.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/3d88c4b14c6606aef222545d28df4752.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/f1e461770091d375bce424e6337bc09a.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/3a8eb1759a4a4ac7b14cdea4d6139156.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/71fec78a841e01b0b741c28c1034f280.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/198cef836e6121c818117a9ea5e0dd42.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/a742fbd42c5f621a1711b51a4f916e97.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/5c994e865a2740f4be32fcd9d85a8216.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/f37e259517db7a1126356cc01c40b5a0.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/352ffc8b11354868623567985860c93e.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/df6913da41d45c7fb565ada409b6fcf9.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/f2dd00a78f7e427c9c87433cb13836e2.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/3138507ec6744f4eb0cba8113a9e703c.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/7377bc56b9f6887c47d5cd3b3073fb0b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/6477872b5744c03662dbd39aae83684b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/2f948fad0f35a590b0a5d1052ac8a2f7.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/35995a3b2cf83a5084df87b001308676.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/6f662cb72d0ad46db0fc82df63a83731.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/bb58d4eba0eb87c0c24877bdb0affbd8.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/024c36a77f8b1ce710e3008c8750001a.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/742900f263e5b684ff77e2374a15d78b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/077cf9997bc1aff1f163ad9fc26a9a24.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/5cb15b042ef44306d273bc759b5f1b6b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/fd1fdd512c027934edd3a849976554ca.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/5ba7c08f3c4313078e1416266e19da6e.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/6f31d77735b0f241e3e716dec1e1647c.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/8e779031fd69bde9cc686f5cc755c3b5.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/e008bcfbad3d048004fb14598e46909b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37728/bb35714f0c03449b7440f383572d690d.jpg</url></image>
     <num_beds>2</num_beds>
     <num_baths>2</num_baths>
     <price>3080.00 BRL</price>
@@ -66854,39 +66943,39 @@
     <address format="simple">
       <component name="addr1">Rua Marechal Artur da Costa e Silva N:1072</component>
       <component name="city">Araraquara</component>
-      <component name="region">JARDIM ADALGISA</component>
+      <component name="region">Jardim Adalgisa</component>
       <component name="country">Brazil</component>
       <component name="postal_code">14806165</component>
     </address>
     <latitude>-21.7511300000000</latitude>
     <longitude>-48.1611700000000</longitude>
-    <neighborhood>JARDIM ADALGISA</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/31c230fe521056ad06cd612a74d749d7.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/2652f2f6835e531b47bb90413f6476f3.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/9621c9353071b9e4db0eb9266c1b3291.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/a7fb7faa6dc36204b8a77849d3b9ecfa.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/52a8767e519ba74e1593c7648e149d33.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/7c8b96bca4bae9867c14ffb9075aa99e.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/2aa3d97551d7b3c7a6c158061792e3fb.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/b98163053d0b0516177804685e9f05a8.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/850702fa0c9d88b5d9e60dbc722a573d.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/20b16c9ee2ea2564a835a4088d07ac71.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/6bb1827da2c5cb21e3e544bbbfe45b5d.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/835792cf3dc28850bdee0876ce6f11a1.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/6ce97a96c150c77741b526b117d72da5.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/fd50e5770557134a0df6c00921f292a5.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/094a1293fb0bb64551226f97cdc2dab5.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/bc5fe5e0ba0d3ee3bca0b2fce4a1a4c0.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/1ff99277012fa01b8d240c9986a17736.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/11aa705aa9eb7c7eda0c2f9dd1f43dac.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/b2fa0590fdd0054ae812255037f1dfd7.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/b11f2bbe78dd1f202f5b1d06b8b0ed2d.jpg</url></image>
+    <neighborhood>Jardim Adalgisa</neighborhood>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/df7616ac6227ce4f2ccdef10965b8672.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/1a57c3c4e2067337a227279fb84b0f3d.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/3ee5323f47f229b507848792f8fda719.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/1461a9a9a28a2ccdab1e9f2b1ed782f5.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/c264fa36eaa4cf52df50ac815bff248c.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/a2570032a85a45da407976a7bf0b9eaa.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/b4cde004c79b9dc9ed06db81909ff1b1.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/61350eb71df4164ab135da7b893e6eb0.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/a92b5097c35e961717f04432731b8a13.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/01fa368ee6266171e5656fb952ed2263.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/272cf4f99853d76cc8316bbd75c0b2c2.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/9a0bde632e01addd30d36d159f0e4caa.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/1345bb65bc8c3dc373679933af9cccd5.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/3ca1b43a65c3cd18ad0320c368331d5f.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/1b400321681c9573ba87fb2e67997dbe.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/d94ad31a0ccd315aa7575b4d2501628c.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/216d301b454f79223cf8f115733fb848.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/d4ad65247959e72beec6504ff8e30b9a.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/ebf8098c9d5f9b4f236f1795334d35f0.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/37687/f8bcc1d405e3fd2ac4dd12f45ea6b6b3.jpg</url></image>
     <num_beds>5</num_beds>
     <num_baths>5</num_baths>
-    <price>950000.00 BRL</price>
+    <price>800000.00 BRL</price>
     <property_type>house</property_type>
     <custom_label_0>À venda</custom_label_0>
-    <custom_label_1>JARDIM ADALGISA</custom_label_1>
+    <custom_label_1>Jardim Adalgisa</custom_label_1>
     <url>https://www.twimobiliaria.com.br/imovel/37687</url>
   </listing>
   <listing>
@@ -74962,46 +75051,6 @@
     <url>https://www.twimobiliaria.com.br/imovel/36787</url>
   </listing>
   <listing>
-    <home_listing_id>36786-V</home_listing_id>
-    <name>Imóvel com 2 Dormitórios, Sala, Cozinha, Copa, 2 Banheiros, Área de Serviço e 6 Vagas de Garagem.</name>
-    <title>Imóvel com 2 Dormitórios, Sala, Cozinha, Copa, 2 Banheiros, Área de Serviço e 6 Vagas de Garagem.</title>
-    <availability>for_sale</availability>
-    <description>Avenida Manoel Marques de Jesus n: 545, Araraquara - SP</description>
-    <address format="simple">
-      <component name="addr1">Avenida Manoel Marques de Jesus N:545</component>
-      <component name="city">Araraquara</component>
-      <component name="region">JARDIM DAS ESTACOES</component>
-      <component name="country">Brazil</component>
-      <component name="postal_code">14810346</component>
-    </address>
-    <latitude>-21.7730400000000</latitude>
-    <longitude>-48.1495700000000</longitude>
-    <neighborhood>JARDIM DAS ESTACOES</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/9a5de6491e952db2378af6d45bacaa04.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/7897f033991ebbb81826d2dc0b2c7b9e.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/69a8ddf8cc8ec14d508a66d038cc7aff.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/a9c03edb26c69f809da266fff96a517c.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/7170e6371fc2d898b0622bb92d877b45.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/1acffda1be1f2c55931c4caa31db3476.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/a4cd38015ae674ed239ea3fe94d6a6ff.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/6dc47adac0843afce39de83bb6f30acd.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/81f7ecc8d8ee8983d68201025eaa55f3.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/9a3cef61bfafe95ce4f03f4a072c81e4.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/89127fbf8802f248ebcee4734c186679.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/92d8bb54db8372cac0f8ce91e2811e85.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/c97b84415c01971c05801a1d9532cd47.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/9d88a4c11d64eed80469d58255788208.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/890accc34303369a0c08d8d38c356d41.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36786/904535dc8f4b28bff28a2043aa4d50dc.jpg</url></image>
-    <num_beds>2</num_beds>
-    <num_baths>2</num_baths>
-    <price>300000.00 BRL</price>
-    <property_type>house</property_type>
-    <custom_label_0>À venda</custom_label_0>
-    <custom_label_1>JARDIM DAS ESTACOES</custom_label_1>
-    <url>https://www.twimobiliaria.com.br/imovel/36786</url>
-  </listing>
-  <listing>
     <home_listing_id>36785-V</home_listing_id>
     <name>02 DORMITORIOS - SALA - COZINHA CONJUGADA COM AREA DE SEVIÇO - BANHEIRO SOCIAL - 01 VAGA DE GARAGEM…</name>
     <title>02 DORMITORIOS - SALA - COZINHA CONJUGADA COM AREA DE SEVIÇO - BANHEIRO SOCIAL - 01 VAGA DE GARAGEM…</title>
@@ -77689,45 +77738,6 @@
     <custom_label_0>À venda</custom_label_0>
     <custom_label_1>CENTRO</custom_label_1>
     <url>https://www.twimobiliaria.com.br/imovel/36522</url>
-  </listing>
-  <listing>
-    <home_listing_id>36517-V</home_listing_id>
-    <name>Imóvel com 3 Dormitórios, sendo 1 Suíte, Sala, Copa, Cozinha, Banheiro Social, Lavanderia, Área de…</name>
-    <title>Imóvel com 3 Dormitórios, sendo 1 Suíte, Sala, Copa, Cozinha, Banheiro Social, Lavanderia, Área de…</title>
-    <availability>for_sale</availability>
-    <description>Rua dos Libanezes n: 1003, Araraquara - SP</description>
-    <address format="simple">
-      <component name="addr1">Rua dos Libanezes N:1003</component>
-      <component name="city">Araraquara</component>
-      <component name="region">Jardim do Carmo</component>
-      <component name="country">Brazil</component>
-      <component name="postal_code">14800165</component>
-    </address>
-    <latitude>-21.8091500000000</latitude>
-    <longitude>-48.1830400000000</longitude>
-    <neighborhood>Jardim do Carmo</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/50152003f782ee0d7eb3adf44a919e27.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/ae7d0cedbbc2984d32597940c8431420.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/732a7c494bf876164fc52173d7e6f441.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/baf231cda669eff4609bb6510fe2b52d.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/15237fd23b1be96d04766b1e11cae490.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/6880df0f9872120f4403979e6b865d24.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/c0b741918df22294d9fe088d6cc05f4b.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/b0ccb6cfd0744a0ccbce31d866251f37.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/bbd2e366a9b3d9fe9cbcdb2d92134ba7.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/6f50ae39d26f8b1e1b55f8150f5338c0.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/0bce616cea27f51b74d879365476b00f.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/9db61a833264cf73fa9214c96cf5a1fd.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/e7a512e2b2548bbcb07be53a625044f0.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/e58b4c2070a62909d88d71dce1917774.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/36517/f7b9b9a70ae1b2fbd6c8a4f6b98e56aa.jpg</url></image>
-    <num_beds>3</num_beds>
-    <num_baths>2</num_baths>
-    <price>350000.00 BRL</price>
-    <property_type>house</property_type>
-    <custom_label_0>À venda</custom_label_0>
-    <custom_label_1>Jardim do Carmo</custom_label_1>
-    <url>https://www.twimobiliaria.com.br/imovel/36517</url>
   </listing>
   <listing>
     <home_listing_id>36512-L</home_listing_id>
@@ -84753,26 +84763,26 @@
       <component name="postal_code">14811066</component>
     </address>
     <neighborhood>Jardim Silvânia (Vila Xavier)</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/6dee3de1f52819ddb2390288287bbbc4.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/f806035cc221011b9c26bb5923689117.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/3762e68dc6e34f45476142895f24c68a.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/78c7ea3409bd86c76a9f0497de804587.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/4e44f68cbbfa5c128882763eae774564.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/8bd903b56f46180ac8259c28d86f2ae9.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/ea47735fdb114e8e3129abc3cc1f948f.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/65cd5aa56470ad820f53d7eabcb0b168.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/a2862913182b5c5bd0c08964cdc247a8.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/af1b5824cf5364baa29d2f8eccc09df6.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/dc615b1fe1fc62df55dbe9f53f4846ca.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/bc8975802f8d38ef6a766e267b5b81d.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/58e0cc85037df880bd83f9b82935c2ac.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/235e3e777d69997ccaa1c7b46a3d39fb.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/2ace6f46958021084157cb5c255485e3.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/d4d5d4be3872a5f7336066e1a8fbed15.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/41bad0c03b68f2ef1036037b1e830d72.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/bfc0dc37f240007f3094b9d3854c4ba5.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/c909becbc14c187719db27af65a818e4.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/7e22282348f27686c99b967ff9797f3b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/535d397629df46980146b012c6de7976.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/8b0e1c6cb0826ba890956c34310799af.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/e24224bbe156bd5c969f7380d2c02640.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/10ad3d141b79c4fa96f20a1f78fbd5d2.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/d216f55c293416dc836c88c7a953b316.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/f17681fff1a352374b44770e2933fce8.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/caa8de76af8c510326c7f205cbd3844a.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/bfbda262fd82903fc56808d888962772.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/eb558333009aa9fcf573672a1df2fc07.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/4e7c3bbe1e0b683bdba3a83f6c2b53b9.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/77aeefe96b489f4ff6b1f8c6a13ad7f2.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/eda81bb5cf94fdac34cfc991243d6407.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/0e73399f1834d75de7e1bdb6b1df27e0.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/f79751dc4e8dd53d49e82b2ac0626795.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/5eff85a7f4eae8da52715dd4e0d6301d.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/13a66deb9cddb5282d8d966391bb8983.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/5a376f998584f175b2731a08632395ce.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/e22d91e23299db4e0ea65d151660f9bf.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/4b1f774643967c5728cc6aea215a0791.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/35612/d66045c40f052882aa4d015db14621bf.jpg</url></image>
     <num_beds>3</num_beds>
     <num_baths>3</num_baths>
     <price>2310.00 BRL</price>
@@ -98250,8 +98260,8 @@
   </listing>
   <listing>
     <home_listing_id>33051-V</home_listing_id>
-    <name>Barracão com cobertura metálica, Pé direito alto e estrutura para prateleiras - AT.300 m² - AC.300…</name>
-    <title>Barracão com cobertura metálica, Pé direito alto e estrutura para prateleiras - AT.300 m² - AC.300…</title>
+    <name>Barracão Comercial 300 m² com Vaga de Garagem no Condomínio São José - São José Barracão comercial…</name>
+    <title>Barracão Comercial 300 m² com Vaga de Garagem no Condomínio São José - São José Barracão comercial…</title>
     <availability>for_sale</availability>
     <description>Avenida Antonio de Pádua Corrêa n: 897, Araraquara - SP</description>
     <address format="simple">
@@ -98264,14 +98274,73 @@
     <latitude>-21.8059076000000</latitude>
     <longitude>-48.1812960000000</longitude>
     <neighborhood>São José</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/dcb8806cd22b48f3df3e9627efa9ae5c.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/874fbe2ca102f8ab308f18454b169216.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/51e823ed9aa11ba7444d05cd0e47fdad.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/ab18ae41eab0cd4036fd99d900f56aee.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/45308f0a65a65d3ffd9c3ee1adaae775.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/5f8db9736e0a4d5f77861e5963de8e0b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/6d5707e5454c038a39184ca8b665e7f5.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/3580723d49fa093ddbff9facd8b5f656.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/8f6433d44ef1307f3de597e54ada2d4c.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/d1be2e2c0fa57be88dec509e39671d55.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/e8629a5cb1b22ece046bb2ef59d0e220.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/5c5bba33c34932f9d2015f0fcc92db3c.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/367d41e33ad33952680bf7991e34d75b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/1fd0972bf5482f196adf54937b46cbde.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/3d8fb8f61607fe1b6fbe841329a8d13b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/c9b2d8919860cdf92bea0e58403bad48.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/0322be864c7d32b16a1e31d01dd027b5.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/d5754c3daf45e3c940b4a2a0679a4d65.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/0e859e703b304d2805572be2eb45579e.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/600f252ade8b5ecc04aaae9d1d8397bc.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/0ba9b68a9ad1a2702f5740bf490f40a8.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/d9bb81409bab4658a6cb347044928c32.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/d86dda5f5a0bb20030c4505b1a6ff542.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/98fb6e97213973fdec0951c98414e0cf.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/ce53d1025fa1f2e973e7e4ddffe7f0a8.jpg</url></image>
+    <num_baths>1</num_baths>
     <price>480000.00 BRL</price>
     <property_type>other</property_type>
     <custom_label_0>À venda</custom_label_0>
+    <custom_label_1>São José</custom_label_1>
+    <url>https://www.twimobiliaria.com.br/imovel/33051</url>
+  </listing>
+  <listing>
+    <home_listing_id>33051-L</home_listing_id>
+    <name>Barracão Comercial 300 m² com Vaga de Garagem no Condomínio São José - São José Barracão comercial…</name>
+    <title>Barracão Comercial 300 m² com Vaga de Garagem no Condomínio São José - São José Barracão comercial…</title>
+    <availability>for_rent</availability>
+    <description>Avenida Antonio de Pádua Corrêa n: 897, Araraquara - SP</description>
+    <address format="simple">
+      <component name="addr1">Avenida Antonio de Pádua Corrêa N:897</component>
+      <component name="city">Araraquara</component>
+      <component name="region">São José</component>
+      <component name="country">Brazil</component>
+      <component name="postal_code">14800500</component>
+    </address>
+    <latitude>-21.8059076000000</latitude>
+    <longitude>-48.1812960000000</longitude>
+    <neighborhood>São José</neighborhood>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/5f8db9736e0a4d5f77861e5963de8e0b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/6d5707e5454c038a39184ca8b665e7f5.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/3580723d49fa093ddbff9facd8b5f656.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/8f6433d44ef1307f3de597e54ada2d4c.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/d1be2e2c0fa57be88dec509e39671d55.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/e8629a5cb1b22ece046bb2ef59d0e220.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/5c5bba33c34932f9d2015f0fcc92db3c.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/367d41e33ad33952680bf7991e34d75b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/1fd0972bf5482f196adf54937b46cbde.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/3d8fb8f61607fe1b6fbe841329a8d13b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/c9b2d8919860cdf92bea0e58403bad48.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/0322be864c7d32b16a1e31d01dd027b5.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/d5754c3daf45e3c940b4a2a0679a4d65.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/0e859e703b304d2805572be2eb45579e.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/600f252ade8b5ecc04aaae9d1d8397bc.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/0ba9b68a9ad1a2702f5740bf490f40a8.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/d9bb81409bab4658a6cb347044928c32.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/d86dda5f5a0bb20030c4505b1a6ff542.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/98fb6e97213973fdec0951c98414e0cf.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/33051/ce53d1025fa1f2e973e7e4ddffe7f0a8.jpg</url></image>
+    <num_baths>1</num_baths>
+    <price>5830.00 BRL</price>
+    <property_type>other</property_type>
+    <custom_label_0>Aluguel</custom_label_0>
     <custom_label_1>São José</custom_label_1>
     <url>https://www.twimobiliaria.com.br/imovel/33051</url>
   </listing>
@@ -103786,24 +103855,24 @@
     <neighborhood>SELMI DEI</neighborhood>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/9ee46e6e9dba36975182500882ad38c0.jpg</url></image>
     <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/0b2f1421f665dfea8d83aa6d610bbc08.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/129546409a34f2645de4c752fe3f82c1.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/e9efde11d7e90b28c8b034321cdf698d.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/37c269b4645d4aacc80f75380b4ae241.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/840425b9278778f57ef0d85985b07026.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/195b53ac196cbe47c6785776ced54f9d.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/2eb0cb054e83984f0e2e40150c073e7f.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/1ad925f282477101bf8051902f91ed8c.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/41a1a15d4d7c110ca51e869a7a71fba4.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/56f615638eb0ba0ab7e50628422097ed.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/39570b66dbfa2f5c8740f509269146a4.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/c9b2f85a65310a4cd859ad98f6416da4.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/ce25bcb6784921e2ff4f3c4e6a2bf988.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/f4cc6a7e2bbe5f48474e76d5b10279e1.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/127e50d8635d8627935dea1dc1e56802.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/0527acff16f163b3e9db07735231a0c7.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/ea52e758b90444aeb240e04899d892fb.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/c271bb41bc431a288ef49dd79e9959b0.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/13270a52f7fad766b9aff6025e1adc7c.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/b7d140163776628a1a6d09b8a8faced7.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/2549cda835e46fe32961efa3225fecbc.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/c213bc0303134e0550fedfe40eecdb6b.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/75eb465fabe4705f18150b8b5587aa7d.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/88b67cda2703dd8a14b4e880732e6217.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/29dd36659a0a9156396be24b24ab62b9.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/725606a3407ffadb489169a28bc1c300.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/f0cfc56dcd73f7828b3899484ba4f92a.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/9764d1c41028c4f2266a8548b86b6e64.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/94c852169352fe83051c095df720d9b3.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/36644b9050ce64b9fd5bcbf38198ed7d.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/f5a86d1b689cc5c8abedba6893c9c105.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/946ca57dea65dbbb820432a5026c0e43.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/d783b51373103c8866a1b81cbde2b658.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/36df506d813977564644ce90e897593e.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/a892a7922cc9ec9314da5443a29ac40e.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/cb78ed60705d349e19f2564a0a539256.jpg</url></image>
+    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/28960/6996e9e98912b084e75828d5432c05a5.jpg</url></image>
     <num_beds>2</num_beds>
     <num_baths>1</num_baths>
     <price>1210.00 BRL</price>
@@ -107579,48 +107648,6 @@
     <custom_label_0>Aluguel</custom_label_0>
     <custom_label_1>Centro</custom_label_1>
     <url>https://www.twimobiliaria.com.br/imovel/23981</url>
-  </listing>
-  <listing>
-    <home_listing_id>23867-L</home_listing_id>
-    <name>03 DORMITORIOS COM ARMARIO EMBUTIDO SENDO 01 SUITE E 02 COM SACADA - ESCRITORIO - SALA PRINCIPAL -…</name>
-    <title>03 DORMITORIOS COM ARMARIO EMBUTIDO SENDO 01 SUITE E 02 COM SACADA - ESCRITORIO - SALA PRINCIPAL -…</title>
-    <availability>for_rent</availability>
-    <description>Rua Sargento Assad Feres n: 108, Araraquara - SP</description>
-    <address format="simple">
-      <component name="addr1">Rua Sargento Assad Feres N:108</component>
-      <component name="city">Araraquara</component>
-      <component name="region">Centro</component>
-      <component name="country">Brazil</component>
-      <component name="postal_code">14801189</component>
-    </address>
-    <neighborhood>Centro</neighborhood>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/d8168d31aa9b8d5e5038b12e5a37cf89.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/1b6b32fba32d277a861b365339a8b347.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/66a8e880d122fa7a530073f65bdff549.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/efc253302950dc15a5223bed8e2ba83f.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/3c3186437a66ab0ab15c30425e8799d7.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/27667f8b53a402d453c503a859279d51.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/fa42875038b76c7254a4211212793925.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/a2255d40ccc9429e94a340b652ed90f4.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/1c7508d25a6c91ac351fbde9a5a1d15e.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/12df4360c3145f17cdb7503c94cbeabf.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/04a0ee5367ed56a9fa981a28c60f4618.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/32ba7ebf66a456f3914d8b23abc61fb6.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/793b060210e7a99754a89f9a1f952993.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/6af9c66b2906dff32349ae20e4d22cb9.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/384be94e26b12fabc62f7f4e5aaf8377.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/dbfff0a29adb6e28098b9539fd78d83f.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/10db9e82cde21618bbdf733411d48c18.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/e29a41357cd61a45df7b02405044073c.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/9fb62cfe05035ab6a17ec9372a16a968.jpg</url></image>
-    <image><url>https://s3.amazonaws.com/msys-imob-tedde/imovel/fotos/23867/3d54db93888ef717d2b1059ba78b967a.jpg</url></image>
-    <num_beds>3</num_beds>
-    <num_baths>2</num_baths>
-    <price>2420.00 BRL</price>
-    <property_type>house</property_type>
-    <custom_label_0>Aluguel</custom_label_0>
-    <custom_label_1>Centro</custom_label_1>
-    <url>https://www.twimobiliaria.com.br/imovel/23867</url>
   </listing>
   <listing>
     <home_listing_id>23765-V</home_listing_id>
