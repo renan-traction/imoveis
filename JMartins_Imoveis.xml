@@ -652,6 +652,50 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1257</url>
   </listing>
   <listing>
+    <home_listing_id>1408L-MEU</home_listing_id>
+    <name>Apartamento 2 quartos para Locação Cidade Jardim, São Carlos</name>
+    <title>Apartamento 2 quartos para Locação Cidade Jardim, São Carlos</title>
+    <availability>for_rent</availability>
+    <description>xcelente apartamento com 2 dormitórios disponível para locação no Edifício Loomi, em São Carlos/SP. Uma opção moderna, prática e funcional, ideal para estudantes, profissionais, casais ou pequenas famílias que buscam conforto, segurança e comodidade no dia a dia. Características do imóvel: 2 dormitórios bem distribuídos, iluminados e arejados Sala aconchegante com boa iluminação e ventilação natural Cozinha funcional integrada à área de serviço Banheiro social Vaga de garagem Diferenciais do condomínio e localização: Empreendimento moderno com portaria, controle de acesso e segurança Estrutura de condomínio planejada para oferecer praticidade e bem-estar aos moradores Localização estratégica em São Carlos, com fácil acesso às universidades, supermercados, farmácias, restaurantes, comércios e às principais vias da cidade IPTU POR CONTA DO PROPRIETÁRIO Entre em contato com a equipe da J. Martins Imóveis para consultar valores, condições de locação e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Rua dos Cravos 61</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13566536</component>
+    </address>
+    <neighborhood>Cidade Jardim</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvYzEwYWQyN2YtM2FjNTc4YTdlYWMzMmVhOWM5OTZmOWMwNjY5MDNkNjMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvMzE5MzZjNGYtM2FjNTc4YTdlYWMzMmVhOWM5OTZmOWMwNjY5MDNkNjMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvMTliZDFiYWQtY2QzN2YxOWY4YjNlNGUyYmJjYzczMjVjM2I2MTFkNjgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvNWQyOTk5ZTAtZjBmODNkZDdlYThiMzYzNGU2MjJmMWZkNzc1YTlhZTMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvMzFjZjhiYmYtYTQyYWE0MGY0N2VlMzAzNTQ3ZTRjZGMxNmQ2MDE1YjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvMTdiZTQwMTctZDM4MTExM2Q5M2ExNWJiNjY5NDdjYTk5ZmNiZTZmYTYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvMDJkYjljMGMtZjkwNzRmZjFkYWVlNmYzMjRjMTFlYmY0MDcxYjk2YzEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvYzhkY2Q4M2YtMmIzYWZjMWE5MmVhNDg5NTcwNDkzYTI0YTliNjBlZTMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvYmExNmIxM2EtNmM0NTU0Y2M4NjE1NzY2NzJmM2MxMmVlMTVkMGQ5YzEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvODY5NGQ4MTEtYWZjMTAyOWQzOWIzMDg3MzY1YjUwMzRlNGQ3NTFmMmUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvODBhOWVhZmEtYzk5NjAwYWVlNTdjY2QxZTUyZmRjZTk4YzlhMTJiYmUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvODNmMDYzZDUtNjMxYzVhMDQ2ZjlkNjBhZjg0MzJlOGVkZjZjZDRlNGUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvZTRiYWZlMmEtZTNkMGE0ZjFiZDcyODRmNDcyNzVkYTI1YWFmOTU5NWQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvYmE4N2IxYWYtNzZjZmNjMzIyYTQ1NzlhMTg1ODk4OWY4MTdkZThlNWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvZTc1YjY5NjgtZmY4MjM5ODhmMjgwNjdmZjdjODBhMGNiZmZkNWQ0ODQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvNmI0ZTcwZjYtOWM4N2ExMDhlMTZkOWE3ZWE2NmZlYmYzODMwMWU2ZTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvNGQwYTIwODAtZWIwYzY0ZDY4NDg1OTI1YzUyZTg3YzQ4ZDljZjk0MTUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvOTU0ZTA0NjItMzc2ZmY4ZmU1MmU2YjBlOTdkZjZlMjNiYzE4YjIzNmIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvMDZlMmJhOGUtNWQ5ZjlhZmFlMmFmOGEyZTNmNWIxM2Q4OWE3OWJkY2IucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMEVCQUMyMTNDNjUxNDE1ODgxMzY2RDQ4QUZFOEI0MkEtZm90b3MvMzk0NDNiNGMtNmM1Yjg0ZjJhMmViZmQ3MjcwZTU4ZTA3YzQzZTRiZTcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_rent_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>2</num_baths>
+    <price>2390 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>48m²</custom_label_0>
+    <custom_label_1>Cidade Jardim</custom_label_1>
+    <custom_label_2>Rua dos Cravos 61</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1408</url>
+  </listing>
+  <listing>
     <home_listing_id>1154V-MEU</home_listing_id>
     <name>Apartamento 3 quartos para Venda Centro, São Carlos</name>
     <title>Apartamento 3 quartos para Venda Centro, São Carlos</title>
@@ -806,50 +850,6 @@
     <custom_label_1>Centro</custom_label_1>
     <custom_label_2>Rua Padre Teixeira - Centro 3222</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/652</url>
-  </listing>
-  <listing>
-    <home_listing_id>1312L-MEU</home_listing_id>
-    <name>APARTAMENTO PARA LOCAÇÃO NO LOOMI CIDADE JARDIM SÃO CARLOS</name>
-    <title>APARTAMENTO PARA LOCAÇÃO NO LOOMI CIDADE JARDIM SÃO CARLOS</title>
-    <availability>for_rent</availability>
-    <description>Edifício diferenciado com ótima localização no Cidade Jardim Uma excelente opção para quem busca praticidade, conforto e uma estrutura de condomínio completa em São Carlos. Apartamento com 47 m² - 2 dormitórios, sendo 1 suíte - Sala - Cozinha - Banheiro social - Área de serviço - Sacada com churrasqueira - 1 vaga de garagem coberta CONDOMÍNIO LOOMI CIDADE JARDIM Um dos grandes diferenciais é a estrutura de lazer e convivência localizada na cobertura: - Piscina com borda infinita - Espaço fitness - Salão de festas - Espaço gourmet - Churrasqueira - Coworking - Área de descanso / lounge - Playground - Elevadores - Estacionamento coberto - Portaria e controle de acesso Tudo isso em um condomínio moderno, pensado para proporcionar mais praticidade e qualidade de vida no dia a dia. Agende sua visita e venha conhecer! (16) 99798-3334. R. dos Cravos, 61 - Cidade Jardim. JMartins Imóveis CRECI 24.790J</description>
-    <address format="simple">
-      <component name="addr1">Rua dos Cravos 61</component>
-      <component name="city">São Carlos</component>
-      <component name="region">SP</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">13566536</component>
-    </address>
-    <neighborhood>Cidade Jardim</neighborhood>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvNTUyYzY3NzgtYmZkMGI5MDBmYzU1NDJjNGQ0ZmVhNTQwMDNmMDQxNDUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvZDkwMDA5YTItNTIzNThhY2QyYzdkOGRhMTA0ZDZjNDM4OTI4ZWJjMmQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvMmY5NmFlMDQtZDNiYWIyNDdiNWVkM2NlMzcwNzZkNTc2M2M4OTFjNmUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvMzYzNjFiYzgtZTI3OWM3NTE4NzE3YTdiMmQwMmYyMzVlMzI5ZWZkZGIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvZTk0YWZiM2ItZTE1NzQ3MmNjMmVkYTY2MmVhMTIzMjI2ZGI5ZmE2M2QucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvYzM0NTlkNmUtZTg3Y2M5NjAyMzQwNzlhYTc3ZTJhYmI3MDBhZjc2ZGIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvMTcyNWYzMWQtZDFiOTA0MTYxZTMxMzA2YjcxYWE4NDkzNDhlNjNhM2MucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvNTU1Y2Y3YjgtNTI3ZjUyZDUyNjNmYjNjZDJhNWY3ZTJhZWZjZDA2M2MucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvOTlkNDc2MmQtYzZlYjIwMzY2NWExYTZkNmJjMmFjYzQxM2QzZTZmYmQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvZTBhMTQ1OTUtZmY1MzE4MGMyZTlmNmNjY2I0MDAwMDBmOTkxMmE1MTgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvMjk4YzM2MjgtZjcyZjA0ZTE4MjliNjBiZTIyMzcxZjVlMTkwZjA4NjkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvZmExMTUyZGQtNDRmNjUwYTBiNTQxYzIzMGNhZjZjNmYxYjg5NjFmZTcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvOTBmNThjNjEtOTVmY2I2MTQ2ZDRiNjRlYWIwOTljMGMzNjE0ODZhNWQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvZmMxNmYxNzItODg0NjBmZDBmMDk0ZDc0ZTNkMGI2OTVjOWRjMTdkOGYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvNWQ0NTAxN2MtNDlhZGM3MGJlZTExOTViYTY1OTQ1ZTgwODA1YTMxMzkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvMmFlNjU2NzMtYzJiNDQ4MTg2OWQ0ZWRiNGE2MzY0MTc2N2JhMjYzM2QucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvYmM0MWI0NWQtN2I0OTJkYTM3NDIwODFjNGI0N2FmYTk2ZGYxZmZmMzUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvY2NlOWI3YjMtODlkM2M4NGViMDc5NGRlYzU0M2QxYTUwOTAxZTkyYjkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvOTAwOThkOTgtODA0NzJhMzZkYjVlMWZhMTNiMDAzNTc2NGI2ZWUzYjcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tMTA0NzAzMUE0QTIxNEIwQThEMjhBMkI1MkNGRjg1MEItZm90b3MvNzcxYmJlZjctMjZhNGMwY2Y2MTk1ZThkMzgwZmExYTVhMDBkYmFhY2MucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <listing_type>for_rent_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>2</num_baths>
-    <price>2200 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>47m²</custom_label_0>
-    <custom_label_1>Cidade Jardim</custom_label_1>
-    <custom_label_2>Rua dos Cravos 61</custom_label_2>
-    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1312</url>
   </listing>
   <listing>
     <home_listing_id>1363V-MEU</home_listing_id>
@@ -2800,6 +2800,41 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1331</url>
   </listing>
   <listing>
+    <home_listing_id>1409L-MEU</home_listing_id>
+    <name>Apartamento 2 quartos para Locação Distrito Industrial Miguel Abdelnur, São Carlos</name>
+    <title>Apartamento 2 quartos para Locação Distrito Industrial Miguel Abdelnur, São Carlos</title>
+    <availability>for_rent</availability>
+    <description>Excelente apartamento com 2 dormitórios disponível para locação no Condomínio Mont Royal, em São Carlos/SP. Uma opção prática, acolhedora e bem localizada, ideal para estudantes, profissionais, casais ou pequenas famílias que buscam conforto, segurança e comodidade no dia a dia. Características do imóvel: 2 dormitórios bem distribuídos, iluminados e arejados Sala aconchegante para dois ambientes com boa iluminação e ventilação natural Cozinha funcional e área de serviço Banheiro social Vaga de garagem Diferenciais do condomínio e localização: Condomínio bem estruturado, oferecendo portaria, controle de acesso e tranquilidade aos moradores Área de convivência e infraestrutura pensadas para o bem-estar no dia a dia Localização estratégica em São Carlos, próximo a supermercados, padarias, farmácias, comércios e serviços, com fácil acesso ao Centro, às universidades e às principais vias da cidade IPTU POR CONTA DO PROPRIETÁRIO Entre em contato com a equipe da J. Martins Imóveis para consultar valores, condições de locação e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Avenida Doutor Heitor José Reali 1031</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13571385</component>
+    </address>
+    <neighborhood>Distrito Industrial Miguel Abdelnur</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvYjZiZGY1MDMtMGZmNjQ3ODA1NDFmOTIyYTU0N2FkYzJhMWQ2MTM1YWMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvMjA4MzJhNzgtMWRlNTMzZGM4ZTdjZmNmZGNmYTQwOTE2ZTVhODhjNzUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvZmY5ODE3NTAtYzg1ZDhkMzhkNDMzMjJkZmMxYWY5MzU2ZmMwNzQzZmMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvNTcyMzM3OTgtMjRmZTA0YmY2YzZlM2JlYWFjOWViY2NmMmEwYmYxYmEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvZTc3NTQyYjUtNThlMjM0YmI4NmFjMTFlOTE0NThhMWIxOTM0NzdkNWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvZGMzNDIwNzYtYTA3NmIxYmU3MmE3YjRhM2NjNzljMTQ3ZGE2ZjZiOTgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvZDRlNDQwNjQtMTAwMDIzNWY5MzUxNWU0NmNmZTVkODg2YThkODFkZTEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvZjY4OWRlOTctYzdkZTdmZTUyYzg1MmZlYzc2NjM3ZGNiNmZlYWI2ODIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvMmZkN2QyZGItOTQxZjhlMTMyZDgyNjBlMzczMTc0OWM2Y2Q1MmE2MDkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvMWRkY2Q1YzgtYTczN2VmOTRiZDA2Y2NmMDRkYWEyN2FiODc3MTU1OTIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tM0NCMzgwQTI5QjFDNEQ0NjhDRjQyQzM0NzdCMzhGNkMtZm90b3MvZDNhM2ZkN2YtZjQxYmY4OGRmMjE2NmJmZjA0OWRhZDkzNTE2OTdmMTYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_rent_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>1</num_baths>
+    <price>1700 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>58m²</custom_label_0>
+    <custom_label_1>Distrito Industrial Miguel Abdelnur</custom_label_1>
+    <custom_label_2>Avenida Doutor Heitor José Reali 1031</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1409</url>
+  </listing>
+  <listing>
     <home_listing_id>1136V-MEU</home_listing_id>
     <name>Casa 2 quartos para Venda Parque Industrial, São Carlos</name>
     <title>Casa 2 quartos para Venda Parque Industrial, São Carlos</title>
@@ -3609,6 +3644,50 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1255</url>
   </listing>
   <listing>
+    <home_listing_id>1405L-MEU</home_listing_id>
+    <name>Apartamento 2 quartos para Locação Green View, São Carlos</name>
+    <title>Apartamento 2 quartos para Locação Green View, São Carlos</title>
+    <availability>for_rent</availability>
+    <description>Excelente apartamento com 2 dormitórios disponível para locação no Condomínio Green View, no Parque Faber Castell I, em São Carlos/SP. Uma opção moderna, segura e estrategicamente localizada, ideal para famílias, estudantes ou profissionais que buscam conforto, praticidade e lazer completo no dia a dia. Características do imóvel: 2 dormitórios amplos, bem iluminados e arejados Sala aconchegante para dois ambientes com varanda e excelente iluminação natural Cozinha funcional e área de serviço Banheiro social Vaga de garagem Diferenciais do condomínio e localização: Condomínio completo com portaria, controle de acesso e segurança 24 horas Área de lazer completa com piscina, salão de festas, espaço gourmet com churrasqueira, academia e playground Localização privilegiada no Parque Faber Castell I, ao lado do Shopping Iguatemi São Carlos Fácil acesso a supermercados, farmácias, restaurantes, universidades e às principais vias da cidade Entre em contato com a equipe da J. Martins Imóveis para consultar valores, condições de locação e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Passeio das Palmeiras 520</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13561353</component>
+    </address>
+    <neighborhood>Parque Faber Castell I</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvZWM5ODY5NDctODc2YzBjMWNkNjBjYjQwYWYxMmNhNjI3NGJhNzQxNjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvMjhiMzFlM2ItNmUyN2MwNmM5Y2UxYjFjYjQxMTIwMDU3NDY3ZTExMGMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvZWJmNmNhNGEtYmU3YmI3ZWFmMzdhODVkYzA0MDhkNDAwZTQzMjIzYzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvMzBmODBjNTAtYjQ4NGU0YWRmZjI2ZTY0NmE2MTZmMTFmNzljZjBhZTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvYTRlMDY1ZWItZjU5ODc2ZTBhNjc3Zjk5OWY4OTEyOTRmZWU0ZDBhZjIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvMzg5YThmYjAtMWYwOTQ5NmFhNDkxMmJmM2E2ODlmNmFhOWU0ZTQ5M2MucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvYjczZGE5NTktNzY0ZTM4MTQ2MzQ5Yjk2YmY4ZDQxYjJjZjAxMWM2MjMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvNGYyYzI5ZmMtMTZjMGUxNGM1ZGY4MDkyMjcyOTcxZDI3NmE1YzM3MWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvMzAxMjNhYjEtOWNkZTQxMDE5ZmQ4MGUzNjFmODBlZTgyNzJkOGE5MzAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvYzhhYzgyYzMtYjM0YjA5NDllY2MzZjdjZDQzNDkwMmRmNDQ1ZTBhMWUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvOTExNjE3YjYtZmZiZjViNzNkZjBhOGNmOWE4OGFiNmI2YzRmZmM3YjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvNjMyZWY1NTYtZTNkNTU2MTYzZjM4ZTQ5NzdhYjA5NDI0OGUxMTk1ZmUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvM2JhNTM3OTAtMjg5ZmY0NzE4NDcxNmVmNjA4MzY2ZjBjODdmYjYxOTAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvZmFjNjViYjQtODliYTE4MjgyZTQ3ZDBjZDc0ZGJkOGExMDdiNzllNmYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvMTE3M2U1ZmMtODc2YzBjMWNkNjBjYjQwYWYxMmNhNjI3NGJhNzQxNjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvZmJmMTNiOWMtNmUyN2MwNmM5Y2UxYjFjYjQxMTIwMDU3NDY3ZTExMGMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvM2I5NzBkOGQtYmU3YmI3ZWFmMzdhODVkYzA0MDhkNDAwZTQzMjIzYzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvOWYyZTQzMDYtYjQ4NGU0YWRmZjI2ZTY0NmE2MTZmMTFmNzljZjBhZTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvOTZiZTYxODQtZjU5ODc2ZTBhNjc3Zjk5OWY4OTEyOTRmZWU0ZDBhZjIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEJCQUQzRTRGMTJGNDM1RjgwMzE5REU5NTkwNTEzOTMtZm90b3MvNjU5Zjc2MjEtMWYwOTQ5NmFhNDkxMmJmM2E2ODlmNmFhOWU0ZTQ5M2MucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_rent_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>2</num_baths>
+    <price>2000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>60m²</custom_label_0>
+    <custom_label_1>Parque Faber Castell I</custom_label_1>
+    <custom_label_2>Passeio das Palmeiras 520</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1405</url>
+  </listing>
+  <listing>
     <home_listing_id>1138V-MEU</home_listing_id>
     <name>Casa para Venda Jardim Ricetti, São Carlos</name>
     <title>Casa para Venda Jardim Ricetti, São Carlos</title>
@@ -3721,6 +3800,34 @@
     <custom_label_1>Parque Faber Castell I</custom_label_1>
     <custom_label_2>Passeio das Palmeiras 521</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/774</url>
+  </listing>
+  <listing>
+    <home_listing_id>1412V-MEU</home_listing_id>
+    <name>Casa de Condomínio 3 quartos para Venda Villeneuve, São Carlos</name>
+    <title>Casa de Condomínio 3 quartos para Venda Villeneuve, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente casa em condomínio fechado com 3 dormitórios disponível para venda no Residencial Villeneuve, em São Carlos/SP. Uma opção moderna, prática e acolhedora, ideal para famílias que buscam segurança, lazer completo e qualidade de vida em uma das regiões mais promissoras e valorizadas da cidade. Características do imóvel: 3 dormitórios amplos, bem iluminados e arejados Sala espaçosa para dois ou mais ambientes, com ótima iluminação e ventilação natural Cozinha funcional e área de serviço bem posicionada Banheiros bem distribuídos entre as áreas social e íntima Área externa com excelente potencial para convivência, espaço gourmet e lazer privativo Vagas de garagem Diferenciais do condomínio e localização: Portaria, controle de acesso e segurança 24 horas Infraestrutura completa de lazer e esportes: piscina principal com raia de 25 m, piscina infantil, academia equipada, quadra de tênis, quadra poliesportiva e campo gramado Áreas de convivência com espaço gourmet, salão de jogos, playground e espaços para caminhada Localização estratégica na região do Loteamento Santa Maria do Leme, próxima ao complexo Damha, com fácil acesso às principais vias, escolas, restaurantes e serviços Entre em contato com a equipe da J. Martins Imóveis para consultar valores, metragem exata, condições de financiamento e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Avenida Agenor Galdino do Prado 300</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13565428</component>
+    </address>
+    <neighborhood>Loteamento Santa Maria do Leme</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEZBRDE3MDY0RkMyNEM2OEFBOTUxNEY0MDA4ODZGMDktZm90b3MvYmE2YTE5ZTAtYmU2NmQ4MTMxZDUzOTJkNGY2MDVhNTllM2FlNzY1ZWUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEZBRDE3MDY0RkMyNEM2OEFBOTUxNEY0MDA4ODZGMDktZm90b3MvMDNkYWYyMzMtYmUxYjczNTdjMDM3NTNiMWY0MDlmZDZjZWEyMDE1MjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEZBRDE3MDY0RkMyNEM2OEFBOTUxNEY0MDA4ODZGMDktZm90b3MvZDY0ZGJkNzYtMGQ5OTAxNTI3NDY1MWNhZmE4NGY0MGQ3NTE4ODFkYzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNEZBRDE3MDY0RkMyNEM2OEFBOTUxNEY0MDA4ODZGMDktZm90b3MvOWJiYWZlNWUtNWE2NGUxMWNmMzA3MjZkZDg0ZTE2YTA2YzljY2U0NTUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>3</num_beds>
+    <num_baths>2</num_baths>
+    <price>1300000 BRL</price>
+    <property_type>condo</property_type>
+    <custom_label_0>160m²</custom_label_0>
+    <custom_label_1>Loteamento Santa Maria do Leme</custom_label_1>
+    <custom_label_2>Avenida Agenor Galdino do Prado 300</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1412</url>
   </listing>
   <listing>
     <home_listing_id>1386V-MEU</home_listing_id>
@@ -4138,6 +4245,43 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1304</url>
   </listing>
   <listing>
+    <home_listing_id>1407V-MEU</home_listing_id>
+    <name>Casa de Condomínio 3 quartos para Venda Monte das Araucarias, São Carlos</name>
+    <title>Casa de Condomínio 3 quartos para Venda Monte das Araucarias, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente casa em condomínio fechado com 3 dormitórios disponível para venda no Condomínio Monte das Araucárias, em São Carlos/SP. Uma opção moderna, ampla e sofisticada, ideal para famílias que buscam conforto, segurança, privacidade e lazer completo em uma das regiões mais valorizadas da cidade. Características do imóvel: 3 dormitórios amplos, bem iluminados e arejados, oferecendo conforto e privacidade para toda a família Sala espaçosa para dois ou mais ambientes, com excelente iluminação e ventilação natural Cozinha funcional e área de serviço Banheiros bem distribuídos Quintal e área externa com ótimo espaço para convivência e lazer privativo Vagas de garagem Diferenciais do condomínio e localização: Condomínio fechado de alto padrão com portaria, controle de acesso e segurança 24 horas Infraestrutura completa de lazer com piscina, espaço gourmet, quadras esportivas, playground e áreas verdes preservadas Localização privilegiada na região do Parque Faber, próximo ao Shopping Iguatemi, universidades, supermercados, comércios, serviços e com fácil acesso às principais vias da cidade Entre em contato com a equipe da J. Martins Imóveis para consultar valores, metragem exata, condições de financiamento e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Avenida dos Sanhaços 1179</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13561390</component>
+    </address>
+    <neighborhood>Parque Faber Castell II</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvOTk2YWRlMjMtMDlkNjEzZmZkNTQzYmRmYjU5MDY3N2QwYmVkNjMxNTgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvMDRjOTE2MWMtN2ZkMzdlNTFiOTc5MmQwZmNmYzExMWEzOTJiNTE5MmEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvMzVhZmZlZGMtMDFiZDM1ZDhjYTUyOTE1MGUwNzFhN2E4YzQ3ZGE4NmEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvMmQ4NzlhYzYtNjdmYWMzMTRjMDkyNGMzMWQ2OWY1MDQxNDI0MGRiMDkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvN2U4MjNlM2UtNWExMzFlOWJiMDdkMWY0MjRmNGQ3YzU5YjIxNmUyYTIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvYWE4NjBlNjMtYjg5NzI3YjE5NjhhYjdiMTllNGJkNmU3ZDg0MTA0M2EucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvOTBjYzY3NTgtN2E5NzZkOTgwNzIxYTFjMTlhMDA2ODVjZGFhOWM1ODIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvNzcxZjE5N2MtNWNiY2Y2ODM3MzYwZjI3ZjFhZWY4ZGE1OGNhMjhlODcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvNTE1MGI5YTYtYzc4ZmZlMTdiYWFjOThmNzQ1MjcwMTgwMDEzNDljZWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvZDI5YjkyOTUtZDBhZGIxZjYyZGIxN2JmYmZjYzU5YmE0MTU0Yzg3M2EucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvMzBjZjExN2UtMjdmMTgxMzcyOTI5YWFmNmFmZjRjZDdlNDU2MTE2ODcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvZjU2NThlYjgtMWRiYTU0NTg2NGVkOGM4MjFlMzI2NDVmMTU5MmFlMzQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTQ5RTU5NTQ4QjVGNEJERjgzNUM1RTE0QTZGMUNCQkItZm90b3MvNmUwMDYxZjktYzdhMDdlNjgzNjI3MmY3NDdhMDhjZGFlN2ZhM2YxYjMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>3</num_beds>
+    <num_baths>3</num_baths>
+    <price>1650000 BRL</price>
+    <property_type>condo</property_type>
+    <custom_label_0>211m²</custom_label_0>
+    <custom_label_1>Parque Faber Castell II</custom_label_1>
+    <custom_label_2>Avenida dos Sanhaços 1179</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1407</url>
+  </listing>
+  <listing>
     <home_listing_id>1327V-MEU</home_listing_id>
     <name>TERRENO AMPLO À VENDA NO PARQUE SANTA MARTA SÃO CARLOS/SP</name>
     <title>TERRENO AMPLO À VENDA NO PARQUE SANTA MARTA SÃO CARLOS/SP</title>
@@ -4265,6 +4409,42 @@
     <custom_label_1>Jardim Paraíso</custom_label_1>
     <custom_label_2>Rua Doutor Serafim Vieira de Almeida 795</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1284</url>
+  </listing>
+  <listing>
+    <home_listing_id>1411V-MEU</home_listing_id>
+    <name>Casa de Condomínio 3 quartos para Venda Condomínio Eco-Esportivo Damha IV, São Carlos</name>
+    <title>Casa de Condomínio 3 quartos para Venda Condomínio Eco-Esportivo Damha IV, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente casa térrea em condomínio fechado com 3 dormitórios disponível para venda no Condomínio Damha IV, em São Carlos/SP. Uma opção ampla, prática e sofisticada, ideal para famílias que buscam conforto, acessibilidade no dia a dia, privacidade e qualidade de vida em contato com a natureza. Características do imóvel: Planta térrea bem distribuída, oferecendo praticidade, integração entre os ambientes e conforto sem a necessidade de escadas 4 dormitórios amplos, bem iluminados e arejados Sala espaçosa para dois ou mais ambientes, com excelente iluminação e ventilação natural Cozinha funcional e área de serviço bem posicionada Banheiros bem distribuídos entre as áreas social e íntima Área externa com amplo potencial para convivência, espaço gourmet e lazer privativo Vagas de garagem Diferenciais do condomínio e localização: Condomínio fechado de alto padrão com portaria, controle de acesso e segurança 24 horas Conceito eco-esportivo voltado ao bem-estar, com áreas verdes preservadas, ruas tranquilas e arborizadas, espaços para caminhada e infraestrutura de esportes e lazer Localizado no complexo Damha em São Carlos, uma das regiões mais valorizadas e desejadas da cidade Ambiente reservado e sossegado, com fácil acesso às rodovias, ao Parque Tecnológico, às universidades e à área urbana da cidade Entre em contato com a equipe da J. Martins Imóveis para consultar valores, metragem exata, condições de financiamento e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Avenida Miguel Damha 1601</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13565360</component>
+    </address>
+    <neighborhood>Condomínio Eco-Esportivo Damha IV</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvMTllZTY5MjktMjlmZWNjN2YyOTQxNGFiZjIxZDhiOWYyNzBmZmVjNDQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvOTQ3NGVjNDctNjM2YTU2OGFiZjkxMjQ5MTEyMmE1ODQ4MmE1ZGRlNWMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvNGZlZjgwNWQtYjU1N2E4Nzc3NzhmOGUwY2I4NDFhYTUxMGMxYTdlNGMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvNWQ1ZGM2OWYtMDA3YTIyZWJkZTA4NWU2NWE3NGI2ZTk2ZDRkNWJjOWMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvNjc4MTlkNmQtZTcyMDlkN2NhZDlhOTliOTcyMGJiMWI5MDc4MGM4NGUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvNDAxMjBlODktZDBiZGVjZjQ2ZDc3ZmI4MTRmMjkwMjYwYzFlMTQ4YzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvYzI5ZTQ2ZjktY2YyM2Q2OThiOGY1ZTNmMTU4OWI5Y2E5MTdmMDE3ZDkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvYmNkYzZkNGQtOTYwMzBkMWJkZDEzZjBmZTNkYWIzZjAxZWY1YzRjM2MucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvMjBjMmVhZDYtZjI1OWRhYWM1YWQyZWNhNzIzOWUyNGZhMzM2YWRhNzAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvM2MzMDdiNDEtZmNiYjlkOGFiYzg4ZTg1MmU4OTliYTMwYzI4YWRiYjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvMTk5OGY1YWYtMDAxMWRhYWJhNmJmMmU3YmNmN2IxY2E5ZWVmZTgxYTIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNTg5N0VERTQxNjQ0NEI0NUFBQzE1RjM5NDZCOUM4RTgtZm90b3MvOGJlZDk0YjEtZDNhN2EwNGUwY2VhZjNmY2ZjZjUzYTc3NmNjNzIyYzkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>3</num_beds>
+    <num_baths>5</num_baths>
+    <price>1980000 BRL</price>
+    <property_type>condo</property_type>
+    <custom_label_0>210m²</custom_label_0>
+    <custom_label_1>Condomínio Eco-Esportivo Damha IV</custom_label_1>
+    <custom_label_2>Avenida Miguel Damha 1601</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1411</url>
   </listing>
   <listing>
     <home_listing_id>1083V-MEU</home_listing_id>
@@ -5785,6 +5965,46 @@
     <custom_label_1>Damha I São Carlos</custom_label_1>
     <custom_label_2>Avenida Miguel Damha 1000</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1264</url>
+  </listing>
+  <listing>
+    <home_listing_id>1415V-MEU</home_listing_id>
+    <name>Casa de Condomínio 4 quartos para Venda Residencial Villeneuve, São Carlos</name>
+    <title>Casa de Condomínio 4 quartos para Venda Residencial Villeneuve, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente casa à venda no Condomínio Residencial Villeneuve, em São Carlos. Com 4 dormitórios, o imóvel é ideal para famílias que buscam conforto, privacidade e qualidade de vida. Localizado em um condomínio residencial valorizado, que proporciona tranquilidade, segurança e bem-estar, com fácil acesso aos principais pontos da cidade. Uma excelente oportunidade para quem deseja morar com exclusividade em São Carlos. Entre em contato com a JMartins Imóveis e agende sua visita. CRECI 24.790-J.</description>
+    <address format="simple">
+      <component name="addr1">Avenida Agenor Galdino do Prado 300</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13565428</component>
+    </address>
+    <neighborhood>Loteamento Santa Maria do Leme</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvM2YzYTc1ZDYtYmFlMjI2ODYyNTc4NDBhODAyZTMxNGQwZjgzYjQ1NTcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvYTUyNzM4NDctOWVlODRlOTc0MTc5ZjRlYTkyYTE1NjI5MDA5ODExMjIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvYzdmZjIxZmItZmM3NWJiNjlmNzkzOTU5YjU1OWVlMzlmNWMzNDRjNTIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvNTgyNDM1ZTQtZmU2MzZmMjFjYzBkMDI4YWNjZjI4MzQxZjA5NDJmYzQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvNjhjOWYxNGQtMjc2NDQ3MjI2OWU3MTVkZmU3NWRlMjEyZDM0NDc1ZWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvNjJmOGEyMTQtOTRmYjhlOTkzZjc1NTQyM2YzNGUxYWYyMzY1MzI3MjYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvN2FiZDI3NDUtZThmOWM4YTA2YTU2ODA4MmUzNDExZTZiYjQwZGI1NWQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvNjhkM2RhZmQtM2UyNGQ0NDgwNWExYzk1NGU3YjIxZDJmMDA4N2VlZjMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvOGJmNWY5MzctMDA3NjFhYTU5MGZkOWVhZDVmMGI2M2E5NTJmZDgwMjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvM2E1MmJjZWQtNDQzNjUwODBmYzQ0NjI3M2IwYTgwMTEyY2VmZDM0ZmIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvMGQxYjRiNjQtODAwNjE3ZjIwMjVhMzliYjliYWQyYmI1YTJlNDA3MWEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvZWQ0NjAxYTAtZTZjOGNlZTdlNzFkOGU0OWYwN2Y3ZTNlNmZjZWEwY2YucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvOTI2OTZhNjktNzgwNTc0Yzc4ODhjODllZGRhYTIwY2E3YzIxZTgwM2QucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvNmY5YjZjNmQtYWM5MjM3Nzk3MWQzMDAzODY2ZDcyMmUyOWFmZWVkNDcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvYzFmMGYyMWUtYjNmYWRjNDcyNzkxZGY1ZGMxYjE0MjNjZjgxNTNlNjgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tN0VDOTBDNDg0RTNBNDIwNTkwOEEwM0M3RTg1MjNDRjQtZm90b3MvZjhjMzY1YjktMzMzMjc0MDY1ZjFhNTBlMDI4MjExOWM0MGQ3NDVmNjEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>4</num_beds>
+    <num_baths>3</num_baths>
+    <price>1350000 BRL</price>
+    <property_type>condo</property_type>
+    <custom_label_0>200m²</custom_label_0>
+    <custom_label_1>Loteamento Santa Maria do Leme</custom_label_1>
+    <custom_label_2>Avenida Agenor Galdino do Prado 300</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1415</url>
   </listing>
   <listing>
     <home_listing_id>1365V-MEU</home_listing_id>
@@ -7317,43 +7537,6 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1055</url>
   </listing>
   <listing>
-    <home_listing_id>1291V-MEU</home_listing_id>
-    <name>Casa de Condomínio 3 quartos para Venda Residencial Villeneuve, São Carlos</name>
-    <title>Casa de Condomínio 3 quartos para Venda Residencial Villeneuve, São Carlos</title>
-    <availability>for_sale</availability>
-    <description>Casa em condomínio fechado no Residencial Villeneuve, São Carlos/SP. Imóvel com 3 quartos sendo 1 suíte, 2 banheiros, área construída de 166m² em terreno de 240m². Possui 2 vagas de garagem. O condomínio oferece completa infraestrutura de lazer com piscina, academia, bicicletário, quadra de futebol, quadra de tênis, salão de festas e administração.</description>
-    <address format="simple">
-      <component name="addr1">Avenida Agenor Galdino do Prado 300</component>
-      <component name="city">São Carlos</component>
-      <component name="region">SP</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">13565428</component>
-    </address>
-    <neighborhood>Residencial Villeneuve</neighborhood>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvZmM4YzMyM2QtOWFlODQxNmE4OWIyZmVhYzBjNWZmZWYxZmU0ODdjODEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvOGNhZDk3MmUtYTk0MDliNDY3MTUzNzhiNGE3NmIxN2U3ZGRiMGZlM2YuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvMWJlZjMxMWItNWQ4NzFlMmNhMjBlN2M1ZjYxYzkwZWJlZTU5ZDFhZGMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvMmY5ZWRjN2UtN2NmZjFmZGU4MDE0Y2VjMmI1ZmM4ZTU5MDMyNTRjODkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvZDNhMDJhMjAtYjUyODYxMDUxYTViOTNiNmZkZmE2NTdlOWZhZDEwYTguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvMjBmYmM3N2MtMmQwMTIyMjBiMTE2YjY5YTgzMTgxNDVlYTNkYmYwMjYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvNWQ3ZGZmY2QtZDkyYzI3NzM1YzY4MjBjZDUzYmFhOWUwMDVhMTI0NTQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvZjViOWQ5MDctYjFjZmUzMDNkNTI5MDk5NGJiYTkxMGMwYTg2M2YyY2QuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvOGU5MWVjY2EtMjZlOTM0ZjRhZDQzMGJkYzQyN2MwZTEyYmFjODQwYzUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvYmVkNzFhMzUtZTRjN2JiNjUxOGUyMGIzNGIxY2Q3ZTgyZTYzMGI0OTEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvMTI3YTRkMmItMjFkZmQwNzQ3NWZiMWVkYTU5Yzk3NDNlZmUxNTExZDEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvZDY0ODYwMGMtMWE5M2ViNzlmZjg4NDllZGYwZWU0NTRiZGUwOTMxZGIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQTE2REYxODc3OEJFNDYyQzhCQjMyODBCNUMzQzA3QkMtZm90b3MvZTVlMjliNjItZTIxZGNmYWE1ZTMwNjc1MDMzNWM5ZTBmNDczNThiMzAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>2</num_baths>
-    <price>1200000 BRL</price>
-    <property_type>condo</property_type>
-    <custom_label_0>166m²</custom_label_0>
-    <custom_label_1>Residencial Villeneuve</custom_label_1>
-    <custom_label_2>Avenida Agenor Galdino do Prado 300</custom_label_2>
-    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1291</url>
-  </listing>
-  <listing>
     <home_listing_id>1322V-MEU</home_listing_id>
     <name>Casa de Condomínio 4 quartos para Venda Parque Tecnológico Damha I São Carlos, São Carlos</name>
     <title>Casa de Condomínio 4 quartos para Venda Parque Tecnológico Damha I São Carlos, São Carlos</title>
@@ -8505,6 +8688,49 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/550</url>
   </listing>
   <listing>
+    <home_listing_id>1414V-MEU</home_listing_id>
+    <name>Casa de Condomínio 4 quartos para Venda Parque Tecnológico Damha I São Carlos, São Carlos</name>
+    <title>Casa de Condomínio 4 quartos para Venda Parque Tecnológico Damha I São Carlos, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente casa à venda no Condomínio Damha I, em São Carlos, ideal para quem busca conforto, exclusividade e qualidade de vida. O imóvel conta com 4 dormitórios e oferece uma proposta de moradia em um dos condomínios mais valorizados da cidade, cercado por natureza, com segurança 24 horas, infraestrutura de lazer e ampla área verde. Uma excelente oportunidade para viver com tranquilidade, privacidade e segurança em uma localização privilegiada. Entre em contato com a JMartins Imóveis e agende sua visita. CRECI 24.790-J.</description>
+    <address format="simple">
+      <component name="addr1">Avenida Miguel Damha 1000</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13565251</component>
+    </address>
+    <neighborhood>Parque Tecnológico Damha I São Carlos</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvNzZjMWQ5Y2UtMTQ1M2ViYjMyNDM3ZWFkMTdiYzc1NDBmYWJiZDZiYzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvNTkzMjUzYTktNGY4MjQwNjAwODdlYzk5MTI3NWY4ODRmNjlkZjk4ODcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvOGUzMmQ1MzYtYThiYzc1Y2YzMzIwZGVkMmY5OGY5ZGYyZDMyODUzZDgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvNDY5ZjIzZTctZDAyYWNhMGVjMzYyN2ZkZTI2YWVjZWFhZGY0YTdlMzMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvYjlhNTI5NjMtYmMxYWY4M2M5ZDRkNDBiYzgwZjgzYWE0ZDY5OTc2ZmEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvODg5NmE4YjMtYjZlYjJlOGFkNGIzYThiNzU3MGUxOWJkOGQ3N2M0M2IucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvNmM1MzIzYjktOGI4OTZjZTY1NzBhNDBlN2QyMjFhZGZlMmMyNzA0NTgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvNzg1ZTIzOWMtN2RmNGFiYzVmYTlhNzA4YzI0ZjMxNTUxZDY5ZDg2ZGEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvOTYxZGNjNTUtMjZhZTk1ZmQ0YjYyOGJkMjU3NzVjN2QyMWNlZTI0ODAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvNmYwMDEyYzAtZjJkMzMyMThlODAxNzIwMzU2ZDZiMWE2ZGM5M2Y4MWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvYTVjZmE2OGEtYmJmZTVlNzMzNjUyNmM5ZmEzYzQzYzAyYzlhMmE4ZjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvNzhmZjczNGQtNzE4YmQyNzhhMGU4M2U3MzJjNGU3OWYzZjBhZDkyMGQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvNzkwZWIzMjQtNDM4MmE1MjA4ZGVlNDNiZTk1OTQzMDhkM2VhNTIzNDIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvNTE3ZjFhNWYtYTA5YjU5ZWFhNjhkNjA0YTNlMGJmYjRjZjkzZmE3ZDUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvMWI4ZWMxZTEtZTJjOGM3ZmM5OTg1ZGE4MmZmMjExYmE0YmVlODg1YjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvMzNiZWZlYTEtYjM2YjVjNjQyMzVlNDIzN2Q1ZGVmOTI4M2RiNmI0NGQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvMjhjMmZhODAtNGE1NWQ2ZTk0MGE2OGQ4MTIyNTU3MzgxM2I0Y2I4NmUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvZTE4Yjk0OTktMjA4ZTZjY2IyMmFjMzZhZWY0NjJjZTc4MDkyYjQ2YTcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tQkUzMUM4NEM2RDcyNDJERUE2MzQxOUVFMUVCMzM4MkItZm90b3MvM2U2ZDUwMGItMzViZDY3ODBjMjQ0ZTViOTk0MDFiOGE1YzIyNDZjN2YucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>4</num_beds>
+    <num_baths>6</num_baths>
+    <price>2200000 BRL</price>
+    <property_type>condo</property_type>
+    <custom_label_0>266m²</custom_label_0>
+    <custom_label_1>Parque Tecnológico Damha I São Carlos</custom_label_1>
+    <custom_label_2>Avenida Miguel Damha 1000</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1414</url>
+  </listing>
+  <listing>
     <home_listing_id>1168V-MEU</home_listing_id>
     <name>Casa 3 quartos para Venda Jardim Brasil, São Carlos</name>
     <title>Casa 3 quartos para Venda Jardim Brasil, São Carlos</title>
@@ -9281,6 +9507,38 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1068</url>
   </listing>
   <listing>
+    <home_listing_id>1406V-MEU</home_listing_id>
+    <name>Apartamento 2 quartos para Venda Romeu Santini, São Carlos</name>
+    <title>Apartamento 2 quartos para Venda Romeu Santini, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Uma excelente oportunidade para quem busca conforto, praticidade e um ótimo custo-benefício. O apartamento dispõe de 2 dormitórios, com ambientes funcionais, ideal para quem deseja conquistar o primeiro imóvel ou investir no mercado imobiliário. Localizado no bairro Romeu Santini, em São Carlos, é uma ótima opção para morar ou investir. Entre em contato e agende sua visita! JMartins Imóveis CRECI 24.790-J</description>
+    <address format="simple">
+      <component name="addr1">Rua Joaquim Ninelli Bloco 17</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13575885</component>
+    </address>
+    <neighborhood>Romeu Santini</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDJBRTk5RkNGMjcyNDRBMDkyQUJDMkQ3QzJGMUI5NUUtZm90b3MvYzdiNTc5MDktNWRkZTA1YTMwOWFjZTkzZTgzY2RkOTcyZjNhYWZjZmIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDJBRTk5RkNGMjcyNDRBMDkyQUJDMkQ3QzJGMUI5NUUtZm90b3MvNmFkMDYyODgtMGQ4OTlkZTA4MzhhMTA0NDdhYzgwNDFiNzUzZDczZTguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDJBRTk5RkNGMjcyNDRBMDkyQUJDMkQ3QzJGMUI5NUUtZm90b3MvNzAwZWZlMDEtZmFlOTkzM2JiMjM0ZWYzOGY0M2I2MjUzYTA3MzZjODIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDJBRTk5RkNGMjcyNDRBMDkyQUJDMkQ3QzJGMUI5NUUtZm90b3MvNTA4MTBkZDMtNmNjY2UwZjg5MDZkNDgxZWU0ZTYwZGU5NThjMWJkNDEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDJBRTk5RkNGMjcyNDRBMDkyQUJDMkQ3QzJGMUI5NUUtZm90b3MvOWQwNmQ2OTQtOWYyYzE0NDAzNGM5ZDlmODU4N2I3ZDU4Y2JlZjNkOTcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDJBRTk5RkNGMjcyNDRBMDkyQUJDMkQ3QzJGMUI5NUUtZm90b3MvYWZiMDQwYzEtZWMzZmM3NmE0MWY0MzNlMDgyOWE2M2VkMDg2MTczYWUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDJBRTk5RkNGMjcyNDRBMDkyQUJDMkQ3QzJGMUI5NUUtZm90b3MvM2U0NTI2ZDgtOTI2MDljMDQzNDlkMzI3YmViMTc3ZTNlMTZkYWNjYjAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRDJBRTk5RkNGMjcyNDRBMDkyQUJDMkQ3QzJGMUI5NUUtZm90b3MvYTZmYjgwYjYtNjg2ZTM4NWJlODEyZjcxZjE2ZjE5OGQ1YTI4ZWM5MzcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiaGVpZ2h0IjoxMDgwLCJmaXQiOiJpbnNpZGUifSwidG9Gb3JtYXQiOiJqcGVnIiwianBlZyI6eyJxdWFsaXR5Ijo4MCwicHJvZ3Jlc3NpdmUiOnRydWV9fX0=</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>1</num_baths>
+    <price>125000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>45m²</custom_label_0>
+    <custom_label_1>Romeu Santini</custom_label_1>
+    <custom_label_2>Rua Joaquim Ninelli Bloco 17</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1406</url>
+  </listing>
+  <listing>
     <home_listing_id>1231V-MEU</home_listing_id>
     <name>Casa de Condomínio 4 quartos para Venda Condomínio Parque Residencial Damha ll, São Carlos</name>
     <title>Casa de Condomínio 4 quartos para Venda Condomínio Parque Residencial Damha ll, São Carlos</title>
@@ -9890,6 +10148,38 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1220</url>
   </listing>
   <listing>
+    <home_listing_id>1410V-MEU</home_listing_id>
+    <name>Casa de Condomínio 05 quartos para Venda Condomínio Damha IV, São Carlos</name>
+    <title>Casa de Condomínio 05 quartos para Venda Condomínio Damha IV, São Carlos</title>
+    <availability>for_sale</availability>
+    <description>Excelente casa em condomínio fechado com 5 dormitórios disponível para venda no Condomínio Eco-Esportivo Damha IV, em São Carlos/SP. Uma opção ampla, exclusiva e sofisticada, ideal para famílias que buscam conforto, privacidade, alto padrão e qualidade de vida em contato com a natureza. Características do imóvel: 5 dormitórios amplos, bem iluminados e arejados, oferecendo espaço e conforto para toda a família e visitantes Sala espaçosa para dois ou mais ambientes, com excelente iluminação e ventilação natural Cozinha funcional e área de serviço bem distribuída Banheiros bem posicionados entre as áreas social e íntima Área externa com amplo potencial para convivência, área gourmet e lazer privativo Vagas de garagem Diferenciais do condomínio e localização: Condomínio fechado de alto padrão com portaria, controle de acesso e segurança 24 horas Conceito eco-esportivo voltado ao bem-estar, unindo áreas verdes preservadas, ruas tranquilas e arborizadas, espaços de caminhada e infraestrutura de esportes e lazer Localizado no complexo Damha em São Carlos, uma das regiões mais valorizadas e desejadas da cidade Ambiente reservado e sossegado, com fácil acesso às rodovias, ao Parque Tecnológico, às universidades e à área urbana da cidade Entre em contato com a equipe da J. Martins Imóveis para consultar valores, metragem exata, condições de financiamento e agendar sua visita.</description>
+    <address format="simple">
+      <component name="addr1">Avenida Miguel Damha 1601</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13565360</component>
+    </address>
+    <neighborhood>Condomínio Eco-Esportivo Damha IV</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTBCRDI1QzY2QTAzNDMzMkE4OTQzOTE3N0UxMTcyRTUtZm90b3MvMDBiMzQ4ZDMtZWNhZmYwZWYxMjUyYzI5NWU3OGQ1NDJhMDVkOTlmYmMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTBCRDI1QzY2QTAzNDMzMkE4OTQzOTE3N0UxMTcyRTUtZm90b3MvZmU2MTBiMDEtOWJmMWFkYTZlNTZkZjU3OTA0ZTc3M2Q3NDY2NDFmMTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTBCRDI1QzY2QTAzNDMzMkE4OTQzOTE3N0UxMTcyRTUtZm90b3MvYzRjYTRlZWQtOGQ4MzU5MTJiMTQxM2FlODE2MDcyMWUyOGMyYTQ4NzYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTBCRDI1QzY2QTAzNDMzMkE4OTQzOTE3N0UxMTcyRTUtZm90b3MvOTNkM2RmZDctZDkzMTUzMmViNDA2MDg3MThlNzk1MWIzM2VjZmM5MWUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTBCRDI1QzY2QTAzNDMzMkE4OTQzOTE3N0UxMTcyRTUtZm90b3MvNTU4MDQxNjQtMmQ0NzljMzBlMTA4NWJiYjFkNjU4ODJkZTk1YzVlZDUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTBCRDI1QzY2QTAzNDMzMkE4OTQzOTE3N0UxMTcyRTUtZm90b3MvODI1NWIxNTktZmZmNmZhZDAxMGZlODllY2U5OTg5ZWQ1MThmYTZiYjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTBCRDI1QzY2QTAzNDMzMkE4OTQzOTE3N0UxMTcyRTUtZm90b3MvMDM3NTk4MGMtM2M1NGZiNGFjM2JmZWY0ZGU0NDI3NWI2OTY2OWE5MzQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTBCRDI1QzY2QTAzNDMzMkE4OTQzOTE3N0UxMTcyRTUtZm90b3MvZjMzNDM4MTUtNzRmNTZkY2MzYmI0NzhkNmEzMDkyMzlkMDY0YTAxNGYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>5</num_beds>
+    <num_baths>6</num_baths>
+    <price>2950000 BRL</price>
+    <property_type>condo</property_type>
+    <custom_label_0>270m²</custom_label_0>
+    <custom_label_1>Condomínio Eco-Esportivo Damha IV</custom_label_1>
+    <custom_label_2>Avenida Miguel Damha 1601</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1410</url>
+  </listing>
+  <listing>
     <home_listing_id>1092V-MEU</home_listing_id>
     <name>Chácara 5 quartos para Venda Tibaia de São Fernando 2, São Carlos</name>
     <title>Chácara 5 quartos para Venda Tibaia de São Fernando 2, São Carlos</title>
@@ -10055,18 +10345,7 @@
       <component name="postal_code">13560330</component>
     </address>
     <neighborhood>Vila Monteiro (Gleba I)</neighborhood>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvMTFlMjkxYjEtM2U3ZDEzNjQzMTkzNmY5NGU1NTc2MmI3MmNjOTkxYjUuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvNjM4NzdiZjAtNGYwZWEwYmVmZDI4OGU4ZGNlNzQwZjNiZDk3OWMyYmMuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvYTlmN2NlYjEtODhhZTI1MjkwYjc5NzUwOTUyZGNjNDRjNWJjYWFjZTIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvNDNlMzBhNDItNWRkMWJhOWJhMDBlYTNlYWI4N2E5MWJlYTU5ODI0ZGMuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvZWJjNjk5ZDUtZGE3ZTA0YWYyZjg0M2IzNjc3YjdlZGY2YTg3N2QyMWIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvOTFmMDc1ZTUtOTcyZTgwNDM2YWI2ZTMwZDQ5Y2ZiMjY1Y2YxNWFhMzcuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvY2U5ODgwNTUtNzAzYmY5MGI5Y2NjMzljMGI4ZmE2YTllZjE4ODUyMTQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvZmU4MjI4ODQtMjM0ZjczMjdkYTljNWY5MzQ3Y2EwZTRmZTMyNDg1OWUuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvYmNjNGMxMGEtZjRhNjEwOGYxMDRlYWI3MDQxMTUxN2FhOGI5Yzc1NTMuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvNDcyNzc5NWYtMWIwMzUwYWU1MmRlNjFjMDc4NjRmMDlkYTk1ZmVlNGQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
     <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvMDQ5MjM3YjEtMmVjZThhODBlNzY0Y2RmYWQyYTE4ODc1Yjc4NWQzZTcuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRTIxNkJBRDA2RkIxNDNBOUJBOTc1RkUxNjk0NTkzNzItZm90b3MvNTM0YTI2YTgtZmVhYTVmMjhhODcyN2Q0YmQ0ODg3ZDEzMTJmNzcxMDcuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
     <listing_type>for_sale_by_agent</listing_type>
     <num_beds>0</num_beds>
     <num_baths>0</num_baths>
