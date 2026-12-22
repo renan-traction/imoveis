@@ -5318,6 +5318,43 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1281</url>
   </listing>
   <listing>
+    <home_listing_id>179L-MEU</home_listing_id>
+    <name>Casa 1 quarto para Locação Vila Celina, São Carlos</name>
+    <title>Casa 1 quarto para Locação Vila Celina, São Carlos</title>
+    <availability>for_rent</availability>
+    <description>Boa oportunidade para quem busca praticidade, conforto e uma localização funcional no dia a dia. Situada na Vila Celina, em São Carlos, esta casa com 1 quarto atende muito bem solteiros, estudantes ou casais que preferem um espaço compacto, acolhedor e fácil de cuidar. A região conta com infraestrutura consolidada, reunindo comércios, serviços e facilidades nas proximidades, além de oferecer bom acesso a outros pontos da cidade. Destaques do imóvel: Casa residencial com 1 quarto Localização na Vila Celina, São Carlos/SP Ideal para morar sozinho ou em casal Bairro com boa oferta de comércios e serviços locais Fale com a nossa equipe para consultar valor, condições de locação, demais detalhes do imóvel e agendar sua visita. JMartins Imóveis CRECI 24790-J Av. Dr. Carlos Botelho, 1845 Centro, São Carlos/SP</description>
+    <address format="simple">
+      <component name="addr1">Rua Arthur de Oliveira Lima 300</component>
+      <component name="city">São Carlos</component>
+      <component name="region">SP</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">13566446</component>
+    </address>
+    <neighborhood>Vila Celina</neighborhood>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvNTU4N2I3NGMtZDYxYzc5ODZmYTc4MTk2ZjdiYzFkMDY0OGYwNTYwOTUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvNDlmYWQ1N2YtNzE4YzlmMzI3YTM5MTE1MmE3ZDNkNzM2ODYzZDNjMTAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvMWU3ZWQ4ZTQtYzVlZWI5NThiYmJjYTg1ZDIxNTE5YWIyZmI2MzgwNTEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvMzBjMGU2ZWEtMTlhYmVhMTdmMWU2YTI4Njc0Y2I1NTI5N2FmODdiZmEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvYjhjNjMyOGEtNzE2ZTlhN2Q1N2U0MzdiNDU5ZDEyMzFkMmQyNmFhYWUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvNjI3ZGUxY2ItNDg4OTZlYWIyNjM5NzU1ZWQ0ZjQwN2RhZTAwMTk2OTkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvZmI0MDM1Y2YtNTA5ODkxYzJhNGQ3ZTM0ZDIzOWJmMzY0Y2JmOTI1MzEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvMWZkYTkwNTQtMzEwOTlmZGU0MmFlZDUyMTBlMWE3MzlmMzg0Y2U3NDUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvOTJmYWI1NDUtMmZkMGI2Y2I2NWM1ZTdhYWQxMjRiYzc1ZjhiZWIxZmQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvZjQyZjg2N2ItZjA4OTAzMzcwY2IwN2UxMzYzMGFjY2ZkMTg2OTUxNDUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvNGVkMzMyOWEtN2JhMGJmMzk5OTIxNjU0NjQ1MDU3NTY1MDUzZDZlZGEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvZWJhZTJhOGItMTQzZDYxM2QyM2UzZjgwNWM5ZGY0OThjOTEwZDk2OTMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tNkQ2QkREODE4OEI2NEFBNUEzQTkzMkU1RUMzNDREMDItZm90b3MvOTQ2MWQzMGItY2YyZTI2ZmQ3MzFkZGFiM2Y1ODc2Mjk0MTA3N2IyOTMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
+    <listing_type>for_rent_by_agent</listing_type>
+    <num_beds>1</num_beds>
+    <num_baths>1</num_baths>
+    <price>1000 BRL</price>
+    <property_type>house</property_type>
+    <custom_label_0>80m²</custom_label_0>
+    <custom_label_1>Vila Celina</custom_label_1>
+    <custom_label_2>Rua Arthur de Oliveira Lima 300</custom_label_2>
+    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/179</url>
+  </listing>
+  <listing>
     <home_listing_id>1339V-MEU</home_listing_id>
     <name>Apartamento 2 quartos para Venda Vila Pelicano, São Carlos</name>
     <title>Apartamento 2 quartos para Venda Vila Pelicano, São Carlos</title>
@@ -10647,50 +10684,6 @@
     <custom_label_1>Centro</custom_label_1>
     <custom_label_2>Rua Episcopal 2200</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1377</url>
-  </listing>
-  <listing>
-    <home_listing_id>1241V-MEU</home_listing_id>
-    <name>Casa 3 quartos para Venda Loteamento Habitacional São Carlos 1, São Carlos</name>
-    <title>Casa 3 quartos para Venda Loteamento Habitacional São Carlos 1, São Carlos</title>
-    <availability>for_sale</availability>
-    <description>Casa com 3 quartos para venda no Loteamento Habitacional São Carlos 1, São Carlos/SP, por R$ 330.000. Imóvel com área construída de 125m² em terreno de 120m² e 2 banheiros. São Carlos é reconhecida como importante polo tecnológico e educacional, abrigando universidades de renome como USP e UFSCar, oferecendo excelente infraestrutura urbana, qualidade de vida diferenciada e proximidade a importantes centros econômicos do interior paulista. O Loteamento Habitacional São Carlos 1 proporciona ambiente residencial organizado com boa acessibilidade aos principais serviços da cidade. Imóvel ideal para quem busca morar em uma das cidades com melhor índice de desenvolvimento humano do Brasil. Aceita financiamento e permuta.</description>
-    <address format="simple">
-      <component name="addr1">Loteamento Habitacional São Carlos 1</component>
-      <component name="city">São Carlos</component>
-      <component name="region">SP</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">13563002</component>
-    </address>
-    <neighborhood>Loteamento Habitacional São Carlos 1</neighborhood>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvMjA0ZTlmYTYtODE1ZTFiYWMyMzUyYjM5NGUwMjM3YmU3NzYxMDdjYjEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvOGI0YWUyNjctZTE2MWE1YzFlNDlkN2Y2ZTEwZTJjZDA1YzgxMzA2MTguanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvY2VlMDgwYjgtODcxODVjYWFhY2VlZjViMGM3MzhjZWVhMDNjZjVlZWEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvMDlkYWU4Y2EtZmVkMjAzOGE5YjgwZGViOTg0ZGFhOTI2OTExZDFhYTEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvZDYwYzFiMTktMmUwMWE2MmJiNzBiYTEyYjcwZDJhNzQ2MDYyNWQwZDguanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvMWI1NTA1NGEtYmQ5ZDgzNjRhMGM3OGQ2NjYyMWUxZGRhODVhMWQ0YjYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvNmJiODVhNWYtY2FmMDJmOTI0N2IzZjZlOTg1NDE5NDliZGE5YjQ0MTEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvMGFhNmNkNDctOTIxOGExZTkxNzE0YmFlMmFhOGViNGJiNWU2NWRhZWMuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvYWI0MGU2YjEtZDMwZWZjNjlhZjBkYmMyNTNjMmJkNzNjYjdmODkwNWUuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvZDc4NWY5M2MtOWFmZDkyZTIyYWVlNTdlMTdhYWY0MzczYjdlMmRhNjEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvZTI0MWY0YTUtYWQxZjUxMDhkN2I1YzU4MmM0MjEwNTA1YjRlZWEyYTguanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvNGMxNTljZDctODM3Mzk3MzM3ZWU3MDVmZWNkYWJiNDE5NWI5NmYyNWIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvMTFjOGQ5MmQtODYzZGFkNTBhNDgyZTBjMjE2NWZhMjA1NjVlMWI1ODAuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvYzNlY2QxMmQtM2MxM2IwMjViZDFlYTA3OTEyMDFkODE3MmY5ZTIwMTAuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvMDNhZTIyMGMtNTY3OTM4ZTYyYjhhZDNmMWE3NGRjOGVmMjk4MjMxZDIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvNzUwZTdhMGEtNDUxNDIzZGQ1MDRmMWYwOTQwMWNiZjdjNjJjNTY3MGEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvYzg1YzQzNDQtNjY1NjE5MjU0MzZlOGZiMTE5MThmYzVmOWFhYzQ5MmEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvODY2MTY4YzctMmE5YjJjYTdkYzU4YTRhZmNjMjQwOTVmZGNkMDMzZTMuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvMDRmYjNjYTUtMmU1MDY5MjcyYjkyYjNiODFhYmQ4N2YyZTQ4NDcxZGYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRThFNzk1RERBOEUzNEJBMDk3REExMTkyMDc1MzJFMjAtZm90b3MvOTE5NDVlMTctNmYwNjlhMjFhNjBlYjVjZWNkMmJhZmM1OGFiZDQ3ODYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>1</num_baths>
-    <price>330000 BRL</price>
-    <property_type>house</property_type>
-    <custom_label_0>120m²</custom_label_0>
-    <custom_label_1>Loteamento Habitacional São Carlos 1</custom_label_1>
-    <custom_label_2>Loteamento Habitacional São Carlos 1</custom_label_2>
-    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1241</url>
   </listing>
   <listing>
     <home_listing_id>1301L-MEU</home_listing_id>
