@@ -4088,7 +4088,7 @@
     <listing_type>for_rent_by_agent</listing_type>
     <num_beds>1</num_beds>
     <num_baths>1</num_baths>
-    <price>3000 BRL</price>
+    <price>2000 BRL</price>
     <property_type>other</property_type>
     <custom_label_0>50m²</custom_label_0>
     <custom_label_1>Centro</custom_label_1>
@@ -10932,42 +10932,6 @@
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/886</url>
   </listing>
   <listing>
-    <home_listing_id>1187V-MEU</home_listing_id>
-    <name>Apartamento 2 quartos para Venda Residencial Parque dos Girassóis, São Carlos</name>
-    <title>Apartamento 2 quartos para Venda Residencial Parque dos Girassóis, São Carlos</title>
-    <availability>for_sale</availability>
-    <description>**APARTAMENTO À VENDA - SÃO CARLOS/SP** Apartamento com 2 quartos e 1 banheiro no Residencial Parque dos Girassóis em São Carlos. O imóvel possui 47m² de área total e conta com churrasqueira e acesso à piscina. O condomínio oferece salão de festas, condomínio fechado com segurança 24h e localização privilegiada próxima às principais vias de acesso da cidade. São Carlos é reconhecida como um dos principais polos tecnológicos e educacionais do interior paulista, abrigando universidades renomadas como USP e UFSCar. A cidade oferece excelente qualidade de vida, com boa infraestrutura urbana, opções de lazer e cultura, além de proximidade com importantes centros econômicos do estado. **Valor: R$ 330.000** Aceita financiamento e permuta. Agende sua visita e conheça este excelente investimento em uma das cidades mais promissoras do interior de São Paulo.</description>
-    <address format="simple">
-      <component name="addr1">Travessa Francisco Latorre Primo 50</component>
-      <component name="city">São Carlos</component>
-      <component name="region">SP</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">13563810</component>
-    </address>
-    <neighborhood>Residencial Parati</neighborhood>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvOGEzYzNlOWMtYTFhZTZiNjk3MzI0ZDljNDIxZmRlMzJjNDlhZWUxYTIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvZWQyZTU0M2EtNmJjNDZhZTM0ZDk4YjcxY2M5MzFiMjFmYWIxYWNmYzkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvYWI2MDYwNjgtYzk1OGFiMTY3OGExNTEwNzc1NjJlN2FjYTljYTNkODQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvY2NjNjQ0MDctNzcxMzQxMDI4MDE4ZmZkYjdmYmQ5MjY1ZmI5OTZhY2MuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvMmQ4NDMwM2ItNDg1NWEzNjZiY2ZjZmE3N2FlZmJmYjE4ZDAzNWUxYWEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvYTBhM2ZmNzYtMTA0ZjI3ZjQxZjU4YzQ4NzU3MjllOTY3ZWI2ZDBjYWUuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvNWFiNzBiZGUtOWZkMjkzZjM4ZjYwZWE3MjMwMWQ1MjM4OGFmYTliNmIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvZDBjYTY5MjAtOTQyNmI4YzcxZjI3ZmQ4MTY0NWI3ODE0ZGZlMWIzZjQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvOGQyYjBkZDctNzVlN2I5ZjM2ODQ2YWM5MDdmZjQ5NmJlM2Q0MTA5YzkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvNzI0MjQ1M2MtZTViNjU0ZDdkOTIyMDY1ZTU0ZWI4MWVkMmE5MWEyZWMuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvOGQ4Zjk2N2EtMDNkYjFkZDdmOWZjMzIxZjUxNTkwYTcwMTQ3NzVhMDcuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRUREQTBFQ0YzRDUxNDBBREIxNTkxMzdCMDgwMkZBODgtZm90b3MvOTg5ZjdlN2ItNzE0MDBiMDA2OWU4MTgyNWYyYTc3MWY1YjY1YjVjZDIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>2</num_baths>
-    <price>330000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>47m²</custom_label_0>
-    <custom_label_1>Residencial Parati</custom_label_1>
-    <custom_label_2>Travessa Francisco Latorre Primo 50</custom_label_2>
-    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1187</url>
-  </listing>
-  <listing>
     <home_listing_id>1307V-MEU</home_listing_id>
     <name>Apartamento 3 quartos para Venda Centro, São Carlos</name>
     <title>Apartamento 3 quartos para Venda Centro, São Carlos</title>
@@ -11260,37 +11224,6 @@
     <custom_label_1>Parque Tecnológico Damha III São Carlos</custom_label_1>
     <custom_label_2>Avenida Miguel Damha 1900</custom_label_2>
     <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1341</url>
-  </listing>
-  <listing>
-    <home_listing_id>1173V-MEU</home_listing_id>
-    <name>Casa de Condomínio 3 quartos para Venda Residencial Samambaia, São Carlos</name>
-    <title>Casa de Condomínio 3 quartos para Venda Residencial Samambaia, São Carlos</title>
-    <availability>for_sale</availability>
-    <description>Casa em condomínio fechado no Residencial Samambaia, São Carlos/SP. Imóvel com 3 quartos, sendo 1 suíte, e 1 banheiro adicional. Área construída de 125m² em terreno de 250m². Garagem para 2 veículos. São Carlos oferece excelente qualidade de vida, com universidades renomadas, infraestrutura completa e proximidade a importantes centros urbanos. O município conta com sistema de saúde eficiente, opções de lazer diversificadas e clima agradável. Localização privilegiada em bairro residencial que combina tranquilidade e facilidade de acesso aos principais pontos da cidade. Valor de venda: R$ 830.000,00. Aceita financiamento bancário e permuta por imóvel de menor valor.</description>
-    <address format="simple">
-      <component name="addr1">Rua Francisco Falvo 131</component>
-      <component name="city">São Carlos</component>
-      <component name="region">SP</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">13565555</component>
-    </address>
-    <neighborhood>Residencial Samambaia</neighborhood>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRjkwRkQ0QTVENjA4NEY0MEIyMTE5NkQ4NjRBM0IxNUUtZm90b3MvMDMwMDk4OWItYjdkMGVjZDA2YWRiYmFiZjg2MjAwZGI0MDJiNjM2ZmQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRjkwRkQ0QTVENjA4NEY0MEIyMTE5NkQ4NjRBM0IxNUUtZm90b3MvZDg2MmNiNzktNTVlZDYzMTc1MjI1MmZkYTViMGNmZTNlMWYxYzQwYjIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRjkwRkQ0QTVENjA4NEY0MEIyMTE5NkQ4NjRBM0IxNUUtZm90b3MvODQ5ZWYwMmItYWRkOTE2NzRmNmU3MjQ2NDJlMjA4NGMyZjY3N2M4MGMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRjkwRkQ0QTVENjA4NEY0MEIyMTE5NkQ4NjRBM0IxNUUtZm90b3MvYTA2MWRmM2EtZTUzODA4YTVkOGRmNGM0NDA2MzA0MmNhY2NiMzI3NmYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRjkwRkQ0QTVENjA4NEY0MEIyMTE5NkQ4NjRBM0IxNUUtZm90b3MvNzBiNTA3M2ItODc4MjRhZWUwODBiZDljODdlZjgwN2U4NjE3MzJiOTgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRjkwRkQ0QTVENjA4NEY0MEIyMTE5NkQ4NjRBM0IxNUUtZm90b3MvYTdiMmIxZTMtODkyMDRlNmZjNWVhZDcxZWNkMTM5ZTI1MDg1MzZmMGYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <image><url>https://d3qmc6mg790as5.cloudfront.net/eyJidWNrZXQiOiJtaHN0b3JhZ2UiLCJrZXkiOiJJQUMtSU1PQi0wMjFCNkVERC9EVkktSU0tRjkwRkQ0QTVENjA4NEY0MEIyMTE5NkQ4NjRBM0IxNUUtZm90b3MvYWU5NGEzMzYtNmYyYjNkZjNlZTkxMGIzNjcwYzcxMmRmMGExNmU5NmQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxOTIwLCJoZWlnaHQiOjEwODAsImZpdCI6Imluc2lkZSJ9LCJ0b0Zvcm1hdCI6ImpwZWciLCJqcGVnIjp7InF1YWxpdHkiOjgwLCJwcm9ncmVzc2l2ZSI6dHJ1ZX19fQ==</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>3</num_baths>
-    <price>830000 BRL</price>
-    <property_type>condo</property_type>
-    <custom_label_0>125m²</custom_label_0>
-    <custom_label_1>Residencial Samambaia</custom_label_1>
-    <custom_label_2>Rua Francisco Falvo 131</custom_label_2>
-    <url>https://www.jmartinssaocarlos.com.br/imovel/codigo/1173</url>
   </listing>
   <listing>
     <home_listing_id>1219V-MEU</home_listing_id>
