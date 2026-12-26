@@ -2,6 +2,53 @@
 <listings>
   <title>Brasil Brokers - Imóveis prontos</title>
   <listing>
+    <home_listing_id>2007446</home_listing_id>
+    <name>Casa à venda 2 quartos em Del Castilho, Rio de Janeiro - rj</name>
+    <title>Casa à venda 2 quartos em Del Castilho, Rio de Janeiro - rj</title>
+    <availability>for_sale</availability>
+    <description>COD 2007446 - Localizada na Dom Helder Câmara, esta casa de vila está estrategicamente próxima ao Norte Shopping, Shopping Nova América, metrô e diversas opções de transporte, facilitando seu dia a dia. Com 2 quartos espaçosos e 3 banheiros, incluindo um terraço com vista panorâmica em frente à Catedral da Fé IURD, este imóvel de 100m² é perfeito para moradia ou investimento. Aproveite a ventilação natural, a proximidade com escolas, hospitais e vias de acesso, além da possibilidade de ter seu pet por perto. Desfrute da praticidade de estar perto de tudo que você precisa! Esta casa precisa de reforma geral, mas o preço justo compensa e oferece a oportunidade de personalizá-la ao seu gosto. Imóvel somente à vista. Não perca essa chance! Agende agora mesmo sua visita e transforme este espaço no seu lar!</description>
+    <address format="simple">
+      <component name="addr1">Avenida Dom Hélder Câmara 4341</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">20771-003</component>
+    </address>
+    <latitude>-22.881445</latitude>
+    <longitude>-43.274735</longitude>
+    <neighborhood>Del Castilho</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198214/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198215/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198216/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198217/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198218/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198219/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198220/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198221/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198222/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198223/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198224/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198225/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198226/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198227/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198228/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198229/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198230/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198231/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198232/2007446/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198233/2007446/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>3</num_baths>
+    <price>165000 BRL</price>
+    <property_type>townhouse</property_type>
+    <custom_label_0>100m²</custom_label_0>
+    <custom_label_1>Del Castilho</custom_label_1>
+    <custom_label_2>Avenida Dom Hélder Câmara 4341</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2007446</url>
+    <year_built>1940</year_built>
+  </listing>
+  <listing>
     <home_listing_id>2005668</home_listing_id>
     <name>Pontal Oceânico - MANSÃO com 600m2 área construída, 6 quartos sendo 4 suites , hidromassagens, RECR…</name>
     <title>Pontal Oceânico - MANSÃO com 600m2 área construída, 6 quartos sendo 4 suites , hidromassagens, RECR…</title>
@@ -108574,53 +108621,6 @@
     <custom_label_2>Rua Domingos Freire 97</custom_label_2>
     <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2007471</url>
     <year_built>1944</year_built>
-  </listing>
-  <listing>
-    <home_listing_id>2007446</home_listing_id>
-    <name>Casa à venda 2 quartos em Del Castilho, Rio de Janeiro - rj</name>
-    <title>Casa à venda 2 quartos em Del Castilho, Rio de Janeiro - rj</title>
-    <availability>for_sale</availability>
-    <description>COD 2007446 - Localizada na Dom Helder Câmara, esta casa de vila está estrategicamente próxima ao Norte Shopping, Shopping Nova América, metrô e diversas opções de transporte, facilitando seu dia a dia. Com 2 quartos espaçosos e 3 banheiros, incluindo um terraço com vista panorâmica em frente à Catedral da Fé IURD, este imóvel de 100m² é perfeito para moradia ou investimento. Aproveite a ventilação natural, a proximidade com escolas, hospitais e vias de acesso, além da possibilidade de ter seu pet por perto. Desfrute da praticidade de estar perto de tudo que você precisa! Esta casa precisa de reforma geral, mas o preço justo compensa e oferece a oportunidade de personalizá-la ao seu gosto. Imóvel somente à vista. Não perca essa chance! Agende agora mesmo sua visita e transforme este espaço no seu lar!</description>
-    <address format="simple">
-      <component name="addr1">Avenida Dom Hélder Câmara 4341</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">20771-003</component>
-    </address>
-    <latitude>-22.881445</latitude>
-    <longitude>-43.274735</longitude>
-    <neighborhood>Del Castilho</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198214/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198215/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198216/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198217/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198218/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198219/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198220/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198221/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198222/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198223/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198224/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198225/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198226/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198227/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198228/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198229/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198230/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198231/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198232/2007446/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1198233/2007446/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>3</num_baths>
-    <price>165000 BRL</price>
-    <property_type>townhouse</property_type>
-    <custom_label_0>100m²</custom_label_0>
-    <custom_label_1>Del Castilho</custom_label_1>
-    <custom_label_2>Avenida Dom Hélder Câmara 4341</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2007446</url>
-    <year_built>1940</year_built>
   </listing>
   <listing>
     <home_listing_id>2007364</home_listing_id>
