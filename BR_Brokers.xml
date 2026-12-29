@@ -2,6 +2,328 @@
 <listings>
   <title>Brasil Brokers - Imóveis prontos</title>
   <listing>
+    <home_listing_id>2016543</home_listing_id>
+    <name>Apartamento Impecável à Venda – Barra Olímpica - 500.000</name>
+    <title>Apartamento Impecável à Venda – Barra Olímpica - 500.000</title>
+    <availability>for_sale</availability>
+    <description>COD 2016543 - Apartamento à venda no Condomínio Liberty , na Barra Olímpica, Rio de Janeiro. Com aproximadamente 69 m², este imóvel está muito bem conservado, pronto para morar e situado em uma das regiões que mais se valorizam na cidade. Localizado no 9º andar, oferece vista livre, excelente iluminação natural e uma planta funcional. São 2 quartos, sendo 1 suíte, banheiro social, sala ampla para 2 ambientes, varanda integrada à cozinha, cozinha funcional, área de serviço e 1 vaga de garagem. O imóvel possui piso laminado em todos os ambientes, proporcionando conforto, praticidade e um acabamento moderno. O Condomínio Liberty conta com completa infraestrutura de lazer e segurança para toda a família, oferecendo mais comodidade, qualidade de vida e tranquilidade no dia a dia. A Barra Olímpica se destaca pela valorização imobiliária, localização estratégica, ampla oferta de serviços, comércio, lazer e fácil acesso a importantes vias da cidade. Agende sua visita e venha conhecer este excelente apartamento na Barra Olímpica.</description>
+    <address format="simple">
+      <component name="addr1">Avenida Olof Palme 605</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">22783-119</component>
+    </address>
+    <latitude>-22.9802429</latitude>
+    <longitude>-43.4162182</longitude>
+    <neighborhood>Barra Olímpica</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564250/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564251/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564252/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564253/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564254/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564255/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564256/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564257/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564300/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564301/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564302/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564303/2016543/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564304/2016543/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>2</num_baths>
+    <price>500000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>69m²</custom_label_0>
+    <custom_label_1>Barra Olímpica</custom_label_1>
+    <custom_label_2>Avenida Olof Palme 605</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2016543</url>
+    <year_built>2010</year_built>
+  </listing>
+  <listing>
+    <home_listing_id>1017135</home_listing_id>
+    <name>Apartamento à venda com 145,00m² e 3 quartos na quadra da praia do Leblon, Rio de Janeiro - rj</name>
+    <title>Apartamento à venda com 145,00m² e 3 quartos na quadra da praia do Leblon, Rio de Janeiro - rj</title>
+    <availability>for_sale</availability>
+    <description>COD 1017135 - Apartamento de 145m² com vaga – A Apenas 3 Minutos da Praia! Excelente oportunidade para quem busca espaço, conforto e qualidade de vida perto do mar! Com 145m² muito bem distribuídos, o apartamento oferece ambientes amplos, ótima ventilação, a poucos minutos da praia. O imóvel é composto por: Ampla sala de estar com elegante piso em madeira; 3 quartos espaçosos com armários, sendo 1 suíte; Banheiro social; Cozinha ampla e planejada; Área de serviço independente e espaçosa; Dependência completa; Ventilação livre, proporcionando ambientes mais arejados; 1 vaga de garagem; Aceita pet. Um apartamento que se destaca pela metragem generosa, planta confortável e excelente localização, a poucos minutos da praia. Ideal para quem deseja morar perto do mar sem abrir mão de espaço e praticidade! Agende sua visita e venha conhecer!</description>
+    <address format="simple">
+      <component name="addr1">Rua Carlos Gois 150</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">22440-040</component>
+    </address>
+    <latitude>-22.9848919</latitude>
+    <longitude>-43.2196976</longitude>
+    <neighborhood>Leblon</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866227/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866210/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866208/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866218/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866207/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866213/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866217/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866230/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866216/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866209/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866214/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866201/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866223/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866200/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866212/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866219/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866225/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866226/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866228/1017135/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866229/1017135/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>3</num_beds>
+    <num_baths>2</num_baths>
+    <price>5900000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>145m²</custom_label_0>
+    <custom_label_1>Leblon</custom_label_1>
+    <custom_label_2>Rua Carlos Gois 150</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/1017135</url>
+    <year_built>1970</year_built>
+  </listing>
+  <listing>
+    <home_listing_id>888909</home_listing_id>
+    <name>Apartamento à venda com 199,00m² e 4 quartos em Ipanema, Rio de Janeiro - rj</name>
+    <title>Apartamento à venda com 199,00m² e 4 quartos em Ipanema, Rio de Janeiro - rj</title>
+    <availability>for_sale</availability>
+    <description>COD 888909 - Ipanema, Redentor - excelente localização, entre Anibal de Mendonça e Henrique Dumont, prédio de alto luxo. Apartamento duplex, claro e ventilado, composto no primeiro piso de ampla sala em 3 ambientes, com acesso ao varandão, lavabo, escada de acesso ao pavimento superior, copa-cozinha planejada, área de serviço e dependência completa. No segundo piso possui 4 quartos (2 suítes com acesso à varanda) e banheiro social. 1 vaga na escritura e 1 no condomínio.</description>
+    <address format="simple">
+      <component name="addr1">Rua Redentor 325</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">22421-030</component>
+    </address>
+    <latitude>-22.9662505</latitude>
+    <longitude>-43.2297962</longitude>
+    <neighborhood>Ipanema</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699394/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699406/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699393/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699396/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699383/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699402/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699398/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699388/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699403/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699400/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699391/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699404/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699384/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699382/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699385/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699399/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699381/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699401/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699392/888909/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699387/888909/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>4</num_beds>
+    <num_baths>7</num_baths>
+    <price>4600000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>199m²</custom_label_0>
+    <custom_label_1>Ipanema</custom_label_1>
+    <custom_label_2>Rua Redentor 325</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/888909</url>
+    <year_built>1989</year_built>
+  </listing>
+  <listing>
+    <home_listing_id>2012772</home_listing_id>
+    <name>Apartamento de 3 quartos, sendo 1 suíte no Grajaú.</name>
+    <title>Apartamento de 3 quartos, sendo 1 suíte no Grajaú.</title>
+    <availability>for_sale</availability>
+    <description>COD 2012772 - Encontre o apartamento dos seus sonhos no Grajaú! Espaçoso, claro e arejado, este belíssimo apartamento de 3 quartos, sendo 1 suíte, oferece todo o conforto que você e sua família merecem. Desfrute de um amplo salão com varanda, perfeito para relaxar e receber amigos. A cozinha planejada, com bancada em granito, e os banheiros com acabamento impecável proporcionam praticidade e elegância. O porcelanato em todo o apartamento confere um toque moderno e sofisticado. Além disso, conte com área de serviço separada, dependência completa e gás encanado. O prédio, muito bem administrado, oferece elevadores, 1 vaga de garagem e diversas comodidades para o seu lazer, como salão de festas, playground e espaço infantil. Localizado próximo ao Largo do Verdun, você estará cercado de variado comércio, diversas linhas de ônibus, hospitais e escolas, facilitando o seu dia a dia. Aceita financiamento e FGTS. Não perca esta oportunidade única! Agende agora mesmo a sua visita e apaixone-se por este incrível apartamento!</description>
+    <address format="simple">
+      <component name="addr1">Rua Sá Viana 99</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">20540-260</component>
+    </address>
+    <latitude>-22.925348</latitude>
+    <longitude>-43.259175</longitude>
+    <neighborhood>Grajaú</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422959/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422960/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422961/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422963/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422956/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422958/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422957/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422955/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422951/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422952/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422954/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422953/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422949/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422950/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422946/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422947/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422948/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1423044/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1423047/2012772/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1423048/2012772/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>3</num_beds>
+    <num_baths>2</num_baths>
+    <price>499000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>97m²</custom_label_0>
+    <custom_label_1>Grajaú</custom_label_1>
+    <custom_label_2>Rua Sá Viana 99</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2012772</url>
+    <year_built>1987</year_built>
+  </listing>
+  <listing>
+    <home_listing_id>2016488</home_listing_id>
+    <name>Apartamento de 2 quartos com suíte e closet – Barra Olímpica</name>
+    <title>Apartamento de 2 quartos com suíte e closet – Barra Olímpica</title>
+    <availability>for_sale</availability>
+    <description>COD 2016488 - Excelente apartamento na Rua Aroazes, na Barra Olímpica, pronto para morar e vendido em porteira fechada, incluindo geladeira, maquina de lavar, ventilador de teto, ar-condicionado split, móveis, colchões king Size e etc. O imóvel conta com 2 quartos, sendo 1 suíte com closet, ambientes confortáveis, varanda e uma planta prática e funcional. Será vendido totalmente mobiliado e equipado, proporcionando praticidade para quem deseja mudar sem preocupações. Localizado em uma região valorizada da Barra Olímpica, com fácil acesso a comércio, serviços, transporte e às principais vias da região. Uma excelente oportunidade para morar ou investir, com conforto, praticidade e ótima localização.</description>
+    <address format="simple">
+      <component name="addr1">Rua Aroazes 205</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">22775-060</component>
+    </address>
+    <latitude>-22.971043</latitude>
+    <longitude>-43.391371</longitude>
+    <neighborhood>Barra Olímpica</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562611/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562614/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562612/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562615/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562624/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562625/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562629/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562617/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562616/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562618/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562619/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562620/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562621/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562622/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562623/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562626/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562613/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562627/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562628/2016488/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562630/2016488/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>2</num_baths>
+    <price>660000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>68m²</custom_label_0>
+    <custom_label_1>Barra Olímpica</custom_label_1>
+    <custom_label_2>Rua Aroazes 205</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2016488</url>
+    <year_built>2009</year_built>
+  </listing>
+  <listing>
+    <home_listing_id>859791</home_listing_id>
+    <name>Casa Triplex à Venda no Andaraí, Rio de Janeiro — 203 m², 3 Suítes, Terraço Gourmet e Acesso Indepe…</name>
+    <title>Casa Triplex à Venda no Andaraí, Rio de Janeiro — 203 m², 3 Suítes, Terraço Gourmet e Acesso Indepe…</title>
+    <availability>for_sale</availability>
+    <description>COD 859791 - Casa triplex moderna, pronta para morar e com 203 m² de área privativa no Andaraí, projetada com divisões inteligentes que garantem conforto, organização e privacidade. Um diferencial raro na planta é a escada lateral externa, que permite acesso direto e independente aos pavimentos superiores sem passar pela sala principal. Distribuição dos Pavimentos Térreo: Sala ampla com espaço para múltiplos ambientes de estar e jantar, lavabo e cozinha planejada funcional. Este pavimento conta também com 1 suíte — opção prática para hóspedes ou para quem prefere evitar escadas — além de uma área de serviço espaçosa com armários planejados. 1º Pavimento: Área íntima reservada com 2 suítes amplas. A suíte master dispõe de closet exclusivo e escritório privativo, criando um ambiente silencioso e adequado para home office. 2º Pavimento (Terraço): Varanda aberta com churrasqueira para momentos de lazer e convivência, atendida por um banheiro social completo que evita a circulação de convidados pela área íntima. Destaques do Imóvel Privacidade e Independência: Acesso lateral externo aos pavimentos superiores, ideal para receber visitas ou separar a rotina da casa. Planta Bem Aproveitada: 203 m² distribuídos em ambientes amplos, arejados e com ótima capacidade de armazenamento. Localização Conveniente: Situada no coração do Andaraí, próxima ao comércio local, serviços e opções de transporte, facilitando o dia a dia sem grandes deslocamentos. Ficha Técnica Tipo: Casa Triplex Bairro: Andaraí — Rio de Janeiro Área Privativa: 203 m² Quartos: 3 (sendo 3 suítes) Banheiros: 5 (3 nas suítes, 1 lavabo no térreo e 1 banheiro social no terraço) Diferenciais: Acesso lateral independente, terraço com churrasqueira, closet, escritório privativo, cozinha planejada e área de serviço com armários. Agende sua visita para conhecer pessoalmente cada pavimento deste imóvel.</description>
+    <address format="simple">
+      <component name="addr1">Rua Nísia Floresta 100</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">20541-160</component>
+    </address>
+    <latitude>-22.9238403</latitude>
+    <longitude>-43.24810360000</longitude>
+    <neighborhood>Andaraí</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396264/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396265/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396266/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396267/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396269/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396274/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396276/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396277/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396278/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396275/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396279/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396268/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396272/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396271/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396273/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396270/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396253/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396254/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396255/859791/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396258/859791/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>3</num_beds>
+    <num_baths>6</num_baths>
+    <price>1300000 BRL</price>
+    <property_type>house</property_type>
+    <custom_label_0>203m²</custom_label_0>
+    <custom_label_1>Andaraí</custom_label_1>
+    <custom_label_2>Rua Nísia Floresta 100</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/859791</url>
+    <year_built>1938</year_built>
+  </listing>
+  <listing>
+    <home_listing_id>2014257</home_listing_id>
+    <name>Casa à venda em Santa Tereza com 3 quartos, 97 m2</name>
+    <title>Casa à venda em Santa Tereza com 3 quartos, 97 m2</title>
+    <availability>for_sale</availability>
+    <description>COD 2014257 - Encontre o lar dos seus sonhos nesta charmosa casa de 97m² em Santa Teresa, Rio de Janeiro! Descubra um apartamento tipo casa, uma planta inteligente dividida em dois níveis, perfeita para o seu conforto. Desfrute de 2 quartos aconchegantes, um banheiro social impecável, cozinha com bancada em granito e fogão embutido, sala espaçosa, área de serviço no primeiro nível. Relaxe e admire a vista no terraço com uma suíte privativa no andar superior. Localizada em uma rua tranquila e arborizada na Rua Paulo de Azevedo, você estará próximo de tudo que Santa Teresa tem a oferecer. Aproveite o fácil acesso à Rua Padre Miguelinho e Rua do Oriente, e desfrute do charme histórico e turístico da região. Esta casa aceita financiamento, utilize seu FGTS e ainda estuda permuta! Não perca esta oportunidade única de morar em um dos bairros mais charmosos do Rio. Entre em contato agora mesmo e agende sua visita!</description>
+    <address format="simple">
+      <component name="addr1">Rua Paulo de Azevedo 9</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">20251-390</component>
+    </address>
+    <latitude>-22.918255</latitude>
+    <longitude>-43.191406</longitude>
+    <neighborhood>Santa Teresa</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479308/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479282/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479305/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479303/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479307/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479302/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479304/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479287/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479291/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479286/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479301/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479297/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479283/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479296/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479293/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479285/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479289/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479290/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479284/2014257/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479294/2014257/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>3</num_beds>
+    <num_baths>2</num_baths>
+    <price>367500 BRL</price>
+    <property_type>house</property_type>
+    <custom_label_0>97m²</custom_label_0>
+    <custom_label_1>Santa Teresa</custom_label_1>
+    <custom_label_2>Rua Paulo de Azevedo 9</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2014257</url>
+    <year_built>1962</year_built>
+  </listing>
+  <listing>
     <home_listing_id>2014678</home_listing_id>
     <name>Casa à venda com 118,00m² e 3 quartos em Taquara, Rio de Janeiro - RJ</name>
     <title>Casa à venda com 118,00m² e 3 quartos em Taquara, Rio de Janeiro - RJ</title>
@@ -21057,53 +21379,6 @@
     <year_built>2018</year_built>
   </listing>
   <listing>
-    <home_listing_id>2014257</home_listing_id>
-    <name>Casa à venda em Santa Tereza com 3 quartos, 97 m2</name>
-    <title>Casa à venda em Santa Tereza com 3 quartos, 97 m2</title>
-    <availability>for_sale</availability>
-    <description>COD 2014257 - Encontre o lar dos seus sonhos nesta charmosa casa de 97m² em Santa Teresa, Rio de Janeiro! Descubra um apartamento tipo casa, uma planta inteligente dividida em dois níveis, perfeita para o seu conforto. Desfrute de 2 quartos aconchegantes, um banheiro social impecável, cozinha com bancada em granito e fogão embutido, sala espaçosa, área de serviço no primeiro nível. Relaxe e admire a vista no terraço com uma suíte privativa no andar superior. Localizada em uma rua tranquila e arborizada na Rua Paulo de Azevedo, você estará próximo de tudo que Santa Teresa tem a oferecer. Aproveite o fácil acesso à Rua Padre Miguelinho e Rua do Oriente, e desfrute do charme histórico e turístico da região. Esta casa aceita financiamento, utilize seu FGTS e ainda estuda permuta! Não perca esta oportunidade única de morar em um dos bairros mais charmosos do Rio. Entre em contato agora mesmo e agende sua visita!</description>
-    <address format="simple">
-      <component name="addr1">Rua Paulo de Azevedo 9</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">20251-390</component>
-    </address>
-    <latitude>-22.918255</latitude>
-    <longitude>-43.191406</longitude>
-    <neighborhood>Santa Teresa</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479308/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479282/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479305/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479303/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479307/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479302/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479304/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479287/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479291/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479286/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479301/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479297/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479283/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479296/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479293/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479285/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479289/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479290/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479284/2014257/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1479294/2014257/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>2</num_baths>
-    <price>367500 BRL</price>
-    <property_type>house</property_type>
-    <custom_label_0>97m²</custom_label_0>
-    <custom_label_1>Santa Teresa</custom_label_1>
-    <custom_label_2>Rua Paulo de Azevedo 9</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2014257</url>
-    <year_built>1962</year_built>
-  </listing>
-  <listing>
     <home_listing_id>2010418</home_listing_id>
     <name>EXCELENTE 2 QUARTOS COM SUÍTE E VAGA | PRÉDIO COM INFRAINSTRUTUA AO LADO DO METRÔ</name>
     <title>EXCELENTE 2 QUARTOS COM SUÍTE E VAGA | PRÉDIO COM INFRAINSTRUTUA AO LADO DO METRÔ</title>
@@ -28130,53 +28405,6 @@
     <year_built>1973</year_built>
   </listing>
   <listing>
-    <home_listing_id>2016488</home_listing_id>
-    <name>Apartamento de 2 quartos com suíte e closet – Barra Olímpica</name>
-    <title>Apartamento de 2 quartos com suíte e closet – Barra Olímpica</title>
-    <availability>for_sale</availability>
-    <description>COD 2016488 - Excelente apartamento na Rua Aroazes, na Barra Olímpica, pronto para morar e vendido em porteira fechada, incluindo geladeira, maquina de lavar, ventilador de teto, ar-condicionado split, móveis, colchões king Size e etc. O imóvel conta com 2 quartos, sendo 1 suíte com closet, ambientes confortáveis, varanda e uma planta prática e funcional. Será vendido totalmente mobiliado e equipado, proporcionando praticidade para quem deseja mudar sem preocupações. Localizado em uma região valorizada da Barra Olímpica, com fácil acesso a comércio, serviços, transporte e às principais vias da região. Uma excelente oportunidade para morar ou investir, com conforto, praticidade e ótima localização.</description>
-    <address format="simple">
-      <component name="addr1">Rua Aroazes 205</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">22775-060</component>
-    </address>
-    <latitude>-22.971043</latitude>
-    <longitude>-43.391371</longitude>
-    <neighborhood>Barra Olímpica</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562611/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562614/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562612/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562615/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562624/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562625/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562629/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562617/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562616/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562618/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562619/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562620/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562621/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562622/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562623/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562626/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562613/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562627/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562628/2016488/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1562630/2016488/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>2</num_baths>
-    <price>620000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>68m²</custom_label_0>
-    <custom_label_1>Barra Olímpica</custom_label_1>
-    <custom_label_2>Rua Aroazes 205</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2016488</url>
-    <year_built>2009</year_built>
-  </listing>
-  <listing>
     <home_listing_id>2017383</home_listing_id>
     <name>Capitão Resende! Excelente apartamento 2 quartos, vaga, Aceitando Financiamento.</name>
     <title>Capitão Resende! Excelente apartamento 2 quartos, vaga, Aceitando Financiamento.</title>
@@ -32955,53 +33183,6 @@
     <year_built>1968</year_built>
   </listing>
   <listing>
-    <home_listing_id>2014599</home_listing_id>
-    <name>Apartamento de 2 Quartos no Rio Comprido, Rio de Janeiro — Térreo com Vista Livre, Dependência Comp…</name>
-    <title>Apartamento de 2 Quartos no Rio Comprido, Rio de Janeiro — Térreo com Vista Livre, Dependência Comp…</title>
-    <availability>for_sale</availability>
-    <description>COD 2014599 - Apartamento de 2 quartos amplos no Rio Comprido, na Rua Tenente Vieira Sampaio, em andar térreo (equivalente ao primeiro andar), com vista livre para a rua, boa ventilação natural e dependência completa dentro de condomínio fechado. Ambientes e Distribuição Quartos e Planta: 2 quartos amplos e dependência completa, em distribuição funcional que favorece o conforto e a organização da rotina familiar. Ventilação e Vista: Boa ventilação natural e vista livre para a rua, trazendo sensação de amplitude e arejamento aos ambientes. Condomínio e Segurança Controle de Acesso: Condomínio fechado com guarita e portaria 24 horas, oferecendo estrutura de controle e tranquilidade aos moradores. Praticidade na Entrada: Portão de entrada da vila com abertura por aplicativo, agilizando o acesso no dia a dia. Localização e Mobilidade Rua Sem Saída e Arborizada: Inserido em rua sem saída e arborizada no Rio Comprido, favorecendo um clima residencial mais calmo e reservado. Acesso e Conveniências: Facilidade de deslocamento para a Zona Sul, Centro e Tijuca, com transporte público, mercados, farmácias, escolas e comércio variado nas proximidades para resolver as demandas do cotidiano sem grandes percursos. Ficha Técnica Tipo: Apartamento Bairro: Rio Comprido — Rio de Janeiro Endereço: Rua Tenente Vieira Sampaio (rua sem saída e arborizada) Andar: Térreo (equivalente ao 1º andar) Quartos: 2 quartos amplos e dependência completa Condomínio: Condomínio fechado com guarita, portaria 24 horas e portão da vila com abertura por aplicativo Entre em contato e agende sua visita para conhecer o apartamento pessoalmente.</description>
-    <address format="simple">
-      <component name="addr1">Rua Tenente Vieira Sampaio 78</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">20250-480</component>
-    </address>
-    <latitude>-22.921328</latitude>
-    <longitude>-43.208545</longitude>
-    <neighborhood>Rio Comprido</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491576/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491577/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491578/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491579/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491587/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491590/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491591/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491603/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491606/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491594/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491607/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491595/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491597/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491596/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491600/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491601/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491604/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491598/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491599/2014599/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1491602/2014599/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>1</num_baths>
-    <price>280000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>60m²</custom_label_0>
-    <custom_label_1>Rio Comprido</custom_label_1>
-    <custom_label_2>Rua Tenente Vieira Sampaio 78</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2014599</url>
-    <year_built>1955</year_built>
-  </listing>
-  <listing>
     <home_listing_id>900290</home_listing_id>
     <name>Apartamento à venda com 149,00m² e 3 quartos em Flamengo, Rio de Janeiro - rj</name>
     <title>Apartamento à venda com 149,00m² e 3 quartos em Flamengo, Rio de Janeiro - rj</title>
@@ -33936,53 +34117,6 @@
     <custom_label_2>Rua Constante Ramos 22</custom_label_2>
     <url>https://www.brasilbrokers.com.br/prontos/-/-/-/854623</url>
     <year_built>2019</year_built>
-  </listing>
-  <listing>
-    <home_listing_id>859791</home_listing_id>
-    <name>Casa Triplex à Venda no Andaraí, Rio de Janeiro — 203 m², 3 Suítes, Terraço Gourmet e Acesso Indepe…</name>
-    <title>Casa Triplex à Venda no Andaraí, Rio de Janeiro — 203 m², 3 Suítes, Terraço Gourmet e Acesso Indepe…</title>
-    <availability>for_sale</availability>
-    <description>COD 859791 - Casa triplex moderna, pronta para morar e com 203 m² de área privativa no Andaraí, projetada com divisões inteligentes que garantem conforto, organização e privacidade. Um diferencial raro na planta é a escada lateral externa, que permite acesso direto e independente aos pavimentos superiores sem passar pela sala principal. Distribuição dos Pavimentos Térreo: Sala ampla com espaço para múltiplos ambientes de estar e jantar, lavabo e cozinha planejada funcional. Este pavimento conta também com 1 suíte — opção prática para hóspedes ou para quem prefere evitar escadas — além de uma área de serviço espaçosa com armários planejados. 1º Pavimento: Área íntima reservada com 2 suítes amplas. A suíte master dispõe de closet exclusivo e escritório privativo, criando um ambiente silencioso e adequado para home office. 2º Pavimento (Terraço): Varanda aberta com churrasqueira para momentos de lazer e convivência, atendida por um banheiro social completo que evita a circulação de convidados pela área íntima. Destaques do Imóvel Privacidade e Independência: Acesso lateral externo aos pavimentos superiores, ideal para receber visitas ou separar a rotina da casa. Planta Bem Aproveitada: 203 m² distribuídos em ambientes amplos, arejados e com ótima capacidade de armazenamento. Localização Conveniente: Situada no coração do Andaraí, próxima ao comércio local, serviços e opções de transporte, facilitando o dia a dia sem grandes deslocamentos. Ficha Técnica Tipo: Casa Triplex Bairro: Andaraí — Rio de Janeiro Área Privativa: 203 m² Quartos: 3 (sendo 3 suítes) Banheiros: 5 (3 nas suítes, 1 lavabo no térreo e 1 banheiro social no terraço) Diferenciais: Acesso lateral independente, terraço com churrasqueira, closet, escritório privativo, cozinha planejada e área de serviço com armários. Agende sua visita para conhecer pessoalmente cada pavimento deste imóvel.</description>
-    <address format="simple">
-      <component name="addr1">Rua Nísia Floresta 100</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">20541-160</component>
-    </address>
-    <latitude>-22.9238403</latitude>
-    <longitude>-43.24810360000</longitude>
-    <neighborhood>Andaraí</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396264/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396265/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396266/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396267/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396269/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396274/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396276/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396277/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396278/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396275/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396279/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396268/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396272/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396271/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396273/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396270/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396253/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396254/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396255/859791/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1396258/859791/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>6</num_baths>
-    <price>1300000 BRL</price>
-    <property_type>house</property_type>
-    <custom_label_0>203m²</custom_label_0>
-    <custom_label_1>Andaraí</custom_label_1>
-    <custom_label_2>Rua Nísia Floresta 100</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/859791</url>
-    <year_built>1938</year_built>
   </listing>
   <listing>
     <home_listing_id>1018588</home_listing_id>
@@ -55375,53 +55509,6 @@
     <year_built>1976</year_built>
   </listing>
   <listing>
-    <home_listing_id>2005820</home_listing_id>
-    <name>ótima localização no Jardim Guanabara</name>
-    <title>ótima localização no Jardim Guanabara</title>
-    <availability>for_sale</availability>
-    <description>COD 2005820 - Venha morar em uma das melhores localizações do Jardim Guanabara, a cerca de 5 minutos da praia da bica. Apartamento com sala ampla, piso charmoso todo em parquet paulista e sol da manhã. São 02 quartos com bom tamanho e também com o clássico piso em parquet paulista, banho social grande. Cozinha bem espaçosa com armários aéreos e inferiores, bancada ampla em L e azulejo até altura do teto. Área de serviço ventilada e arejada, com dependência e banheiro. Condomínio com elevador até a garagem, vaga livre e coberta, espaço interno e portão automatizado.</description>
-    <address format="simple">
-      <component name="addr1">Rua Babaçu 287</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">21931-230</component>
-    </address>
-    <latitude>-22.814592</latitude>
-    <longitude>-43.195520</longitude>
-    <neighborhood>Jardim Guanabara</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133769/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133768/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133767/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133766/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133761/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133760/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133765/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133762/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133763/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133764/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133759/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133757/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133758/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133756/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133755/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133754/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133753/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133748/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133749/2005820/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1133750/2005820/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>1</num_baths>
-    <price>450000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>77m²</custom_label_0>
-    <custom_label_1>Jardim Guanabara</custom_label_1>
-    <custom_label_2>Rua Babaçu 287</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2005820</url>
-    <year_built>1980</year_built>
-  </listing>
-  <listing>
     <home_listing_id>2013095</home_listing_id>
     <name>Cobertura Duplex à Venda na Rua da Passagem - Botafogo</name>
     <title>Cobertura Duplex à Venda na Rua da Passagem - Botafogo</title>
@@ -69024,53 +69111,6 @@
     <custom_label_2>Rua Pompeu Loureiro 83</custom_label_2>
     <url>https://www.brasilbrokers.com.br/prontos/-/-/-/911946</url>
     <year_built>1974</year_built>
-  </listing>
-  <listing>
-    <home_listing_id>888909</home_listing_id>
-    <name>Apartamento à venda com 199,00m² e 4 quartos em Ipanema, Rio de Janeiro - rj</name>
-    <title>Apartamento à venda com 199,00m² e 4 quartos em Ipanema, Rio de Janeiro - rj</title>
-    <availability>for_sale</availability>
-    <description>COD 888909 - Ipanema, Redentor - excelente localização, entre Anibal de Mendonça e Henrique Dumont, prédio de alto luxo. Apartamento duplex, claro e ventilado, composto no primeiro piso de ampla sala em 3 ambientes, com acesso ao varandão, lavabo, escada de acesso ao pavimento superior, copa-cozinha planejada, área de serviço e dependência completa. No segundo piso possui 4 quartos (2 suítes com acesso à varanda) e banheiro social. 1 vaga na escritura e 1 no condomínio.</description>
-    <address format="simple">
-      <component name="addr1">Rua Redentor 325</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">22421-030</component>
-    </address>
-    <latitude>-22.9662505</latitude>
-    <longitude>-43.2297962</longitude>
-    <neighborhood>Ipanema</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699394/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699406/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699393/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699396/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699383/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699402/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699398/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699388/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699403/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699400/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699391/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699404/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699384/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699382/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699385/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699399/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699381/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699401/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699392/888909/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/699387/888909/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>4</num_beds>
-    <num_baths>7</num_baths>
-    <price>4600000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>199m²</custom_label_0>
-    <custom_label_1>Ipanema</custom_label_1>
-    <custom_label_2>Rua Redentor 325</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/888909</url>
-    <year_built>1989</year_built>
   </listing>
   <listing>
     <home_listing_id>893869</home_listing_id>
@@ -105308,46 +105348,6 @@
     <year_built>1999</year_built>
   </listing>
   <listing>
-    <home_listing_id>2016543</home_listing_id>
-    <name>Apartamento Impecável à Venda – Barra Olímpica - 500.000</name>
-    <title>Apartamento Impecável à Venda – Barra Olímpica - 500.000</title>
-    <availability>for_sale</availability>
-    <description>COD 2016543 - Apartamento à venda no Condomínio Liberty , na Barra Olímpica, Rio de Janeiro. Com aproximadamente 69 m², este imóvel está muito bem conservado, pronto para morar e situado em uma das regiões que mais se valorizam na cidade. Localizado no 9º andar, oferece vista livre, excelente iluminação natural e uma planta funcional. São 2 quartos, sendo 1 suíte, banheiro social, sala ampla para 2 ambientes, varanda integrada à cozinha, cozinha funcional, área de serviço e 1 vaga de garagem. O imóvel possui piso laminado em todos os ambientes, proporcionando conforto, praticidade e um acabamento moderno. O Condomínio Liberty conta com completa infraestrutura de lazer e segurança para toda a família, oferecendo mais comodidade, qualidade de vida e tranquilidade no dia a dia. A Barra Olímpica se destaca pela valorização imobiliária, localização estratégica, ampla oferta de serviços, comércio, lazer e fácil acesso a importantes vias da cidade. Agende sua visita e venha conhecer este excelente apartamento na Barra Olímpica.</description>
-    <address format="simple">
-      <component name="addr1">Avenida Olof Palme 605</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">22783-119</component>
-    </address>
-    <latitude>-22.9802429</latitude>
-    <longitude>-43.4162182</longitude>
-    <neighborhood>Barra Olímpica</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564250/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564251/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564252/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564253/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564254/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564255/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564256/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564257/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564300/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564301/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564302/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564303/2016543/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1564304/2016543/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>2</num_baths>
-    <price>500000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>69m²</custom_label_0>
-    <custom_label_1>Barra Olímpica</custom_label_1>
-    <custom_label_2>Avenida Olof Palme 605</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2016543</url>
-    <year_built>2010</year_built>
-  </listing>
-  <listing>
     <home_listing_id>2016333</home_listing_id>
     <name>Apartamento à venda Condomínio Bora Bora Barra Resort Real,</name>
     <title>Apartamento à venda Condomínio Bora Bora Barra Resort Real,</title>
@@ -105989,53 +105989,6 @@
     <custom_label_2>Rua Coronel Aviador Antônio Arthur Braga 370</custom_label_2>
     <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2016097</url>
     <year_built>2010</year_built>
-  </listing>
-  <listing>
-    <home_listing_id>2016624</home_listing_id>
-    <name>Casa com 3 quartos em Vaz Lobo</name>
-    <title>Casa com 3 quartos em Vaz Lobo</title>
-    <availability>for_sale</availability>
-    <description>COD 2016624 - A casa possui dois pavimentos. No primeiro andar, conta com sala ampla, cozinha com móveis planejados, copa, área de serviço separada, lavabo e uma ótima área gourmet com churrasqueira e piscina, perfeita para momentos de lazer e confraternização. No segundo andar, são 3 quartos e banheiro social com blindex. O imóvel também possui varanda, sótão no terceiro pavimento, caixa-dágua e laje com possibilidade de ampliação. A casa aceita financiamento e demais condições de pagamento (inclusive FGTS) e o proprietário está aberto a propostas. Casa bem localizada, com espaço, independência e diversas possibilidades para você adaptar e aproveitar do seu jeito.</description>
-    <address format="simple">
-      <component name="addr1">Rua Bezerra de Menezes 105</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">21361-000</component>
-    </address>
-    <latitude>-22.8608682</latitude>
-    <longitude>-43.3267086</longitude>
-    <neighborhood>Vaz Lobo</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569527/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569483/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569482/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569481/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569528/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569526/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569480/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569484/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569485/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569486/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569487/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569488/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569489/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569490/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569491/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569492/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569493/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569494/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569495/2016624/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569496/2016624/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>2</num_baths>
-    <price>250000 BRL</price>
-    <property_type>house</property_type>
-    <custom_label_0>86m²</custom_label_0>
-    <custom_label_1>Vaz Lobo</custom_label_1>
-    <custom_label_2>Rua Bezerra de Menezes 105</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2016624</url>
-    <year_built>2009</year_built>
   </listing>
   <listing>
     <home_listing_id>2015126</home_listing_id>
@@ -149509,53 +149462,6 @@
     <year_built>1938</year_built>
   </listing>
   <listing>
-    <home_listing_id>2012772</home_listing_id>
-    <name>Apartamento de 3 quartos, sendo 1 suíte no Grajaú.</name>
-    <title>Apartamento de 3 quartos, sendo 1 suíte no Grajaú.</title>
-    <availability>for_sale</availability>
-    <description>COD 2012772 - Encontre o apartamento dos seus sonhos no Grajaú! Espaçoso, claro e arejado, este belíssimo apartamento de 3 quartos, sendo 1 suíte, oferece todo o conforto que você e sua família merecem. Desfrute de um amplo salão com varanda, perfeito para relaxar e receber amigos. A cozinha planejada, com bancada em granito, e os banheiros com acabamento impecável proporcionam praticidade e elegância. O porcelanato em todo o apartamento confere um toque moderno e sofisticado. Além disso, conte com área de serviço separada, dependência completa e gás encanado. O prédio, muito bem administrado, oferece elevadores, 1 vaga de garagem e diversas comodidades para o seu lazer, como salão de festas, playground e espaço infantil. Localizado próximo ao Largo do Verdun, você estará cercado de variado comércio, diversas linhas de ônibus, hospitais e escolas, facilitando o seu dia a dia. Aceita financiamento e FGTS. Não perca esta oportunidade única! Agende agora mesmo a sua visita e apaixone-se por este incrível apartamento!</description>
-    <address format="simple">
-      <component name="addr1">Rua Sá Viana 99</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">20540-260</component>
-    </address>
-    <latitude>-22.925348</latitude>
-    <longitude>-43.259175</longitude>
-    <neighborhood>Grajaú</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422959/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422960/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422961/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422963/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422956/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422958/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422957/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422955/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422951/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422952/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422954/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422953/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422949/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422950/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422946/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422947/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1422948/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1423044/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1423047/2012772/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1423048/2012772/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>2</num_baths>
-    <price>499000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>97m²</custom_label_0>
-    <custom_label_1>Grajaú</custom_label_1>
-    <custom_label_2>Rua Sá Viana 99</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2012772</url>
-    <year_built>1987</year_built>
-  </listing>
-  <listing>
     <home_listing_id>1009428</home_listing_id>
     <name>Apartamento à venda com 52,00m² e 2 quartos em Taquara, Rio de Janeiro - rj</name>
     <title>Apartamento à venda com 52,00m² e 2 quartos em Taquara, Rio de Janeiro - rj</title>
@@ -168333,46 +168239,6 @@
     <year_built>1980</year_built>
   </listing>
   <listing>
-    <home_listing_id>2004313</home_listing_id>
-    <name>Apartamento com 2 quartos, elevador e vaga de garagem</name>
-    <title>Apartamento com 2 quartos, elevador e vaga de garagem</title>
-    <availability>for_sale</availability>
-    <description>COD 2004313 - Descubra seu novo lar no coração do Rio de Janeiro! Viva com conforto e praticidade neste incrível apartamento no desejado bairro do Riachuelo. Com uma planta de 40m² úteis oferece uma experiência de vida otimizada para você e sua família. Desfrute de uma sala arejada que se conecta harmoniosamente à varanda privativa, agraciada com o energizante sol da manhã. Crie momentos inesquecíveis, seja relaxando tranquilamente ou recebendo convidados com estilo. O apartamento dispõe de dois quartos bem distribuídos, ambos equipados com armários embutidos, garantindo máxima organização e funcionalidade. O banheiro social, moderno e elegante, conta com box blindex para sua conveniência diária. Prepare suas refeições em uma charmosa cozinha americana, completa com armários planejados, e aproveite a área de serviço adjacente para otimizar suas tarefas. Este lar exclusivo inclui uma vaga de garagem na escritura, oferecendo comodidade e segurança. Desperte diariamente com vistas agradáveis e desfrute da abundante iluminação natural que invade todos os ambientes. O condomínio eleva sua qualidade de vida com portaria e segurança 24 horas, elevador para seu acesso facilitado e um salão de festas ideal para suas celebrações. Sua localização estratégica no Riachuelo garante fácil acesso ao transporte público, conectando você rapidamente às zonas Centro, Norte e Sul do Rio de Janeiro, um diferencial para sua rotina. Facilite a realização do seu sonho: este apartamento aceita financiamento bancário e a utilização do seu FGTS. Não perca a chance de adquirir este imóvel completo no Riachuelo. Agende sua visita hoje mesmo e comece a viver o seu melhor no Rio de Janeiro! Entre em contato agora!</description>
-    <address format="simple">
-      <component name="addr1">Rua Vítor Meireles 377</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">20950-230</component>
-    </address>
-    <latitude>-22.904144</latitude>
-    <longitude>-43.257968</longitude>
-    <neighborhood>Riachuelo</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079912/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079905/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079910/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079906/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079908/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079907/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079909/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079901/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079902/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079903/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079904/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079899/2004313/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1079900/2004313/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>1</num_baths>
-    <price>245000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>40m²</custom_label_0>
-    <custom_label_1>Riachuelo</custom_label_1>
-    <custom_label_2>Rua Vítor Meireles 377</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2004313</url>
-    <year_built>1985</year_built>
-  </listing>
-  <listing>
     <home_listing_id>815845</home_listing_id>
     <name>Casa de Condomínio à venda com 181,00m² e 3 quartos em Cachambi, Rio de Janeiro - rj</name>
     <title>Casa de Condomínio à venda com 181,00m² e 3 quartos em Cachambi, Rio de Janeiro - rj</title>
@@ -184958,51 +184824,6 @@
     <custom_label_2>Rua Tenente Franca 175</custom_label_2>
     <url>https://www.brasilbrokers.com.br/prontos/-/-/-/1020538</url>
     <year_built>1970</year_built>
-  </listing>
-  <listing>
-    <home_listing_id>2010577</home_listing_id>
-    <name>Apartamento à venda com 42,00m² e 1 quarto em Botafogo, Rio de Janeiro - RJ</name>
-    <title>Apartamento à venda com 42,00m² e 1 quarto em Botafogo, Rio de Janeiro - RJ</title>
-    <availability>for_sale</availability>
-    <description>COD 2010577 - Apartamento com sala ampla, quarto, banheiro social e cozinha. Praia de Botafogo, próximo à Voluntários da Pátria, em prédio com portaria 24 horas e reformada. Prédio com bicicletário, circuito interno e aceita pets. Documentação em dia. Aceita financiamento e fgts. Confira!</description>
-    <address format="simple">
-      <component name="addr1">Praia Botafogo 430</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">22250-040</component>
-    </address>
-    <latitude>-22.947778</latitude>
-    <longitude>-43.182491</longitude>
-    <neighborhood>Botafogo</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328963/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328964/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328961/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328962/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328955/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328956/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328957/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328958/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328959/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328960/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328965/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328966/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328967/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328968/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328969/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328970/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328971/2010577/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1328972/2010577/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>1</num_beds>
-    <num_baths>1</num_baths>
-    <price>500000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>42m²</custom_label_0>
-    <custom_label_1>Botafogo</custom_label_1>
-    <custom_label_2>Praia Botafogo 430</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2010577</url>
-    <year_built>1965</year_built>
   </listing>
   <listing>
     <home_listing_id>2015678</home_listing_id>
@@ -217236,53 +217057,6 @@
     <custom_label_2>Rua Dona Mariana 62</custom_label_2>
     <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2014126</url>
     <year_built>1969</year_built>
-  </listing>
-  <listing>
-    <home_listing_id>2014118</home_listing_id>
-    <name>Casa duplex 3 quartos em condomínio Freguesia Jacarepaguá</name>
-    <title>Casa duplex 3 quartos em condomínio Freguesia Jacarepaguá</title>
-    <availability>for_sale</availability>
-    <description>COD 2014118 - Casa em condomínio, perfeita para quem busca conforto, praticidade e qualidade de vida! No primeiro piso, o imóvel conta com uma sala ampla em dois ambientes, lavabo, cozinha quadrada que facilita a organização, além de garagem, área com churrasqueira e uma agradável área externa — ideal para momentos de lazer com a família e amigos. No segundo piso, são 3 quartos com planejados, sendo dois deles com sacada, proporcionando mais ventilação e luminosidade. Há ainda uma ampla área de serviço, atualmente utilizada como academia, oferecendo versatilidade ao espaço. Já no terceiro piso, você encontra um ambiente com vista livre, lavabo e um chuveirão, perfeito para relaxar e aproveitar bons momentos ao ar livre. Localizada em um condomínio tranquilo, com portaria 24 horas, e próxima às principais vias de acesso, garantindo segurança e mobilidade no dia a dia. Uma ótima oportunidade para quem deseja morar bem!Entre em contato e agende sua visita.</description>
-    <address format="simple">
-      <component name="addr1">Rua Teodoro Sativa 82</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">22743-600</component>
-    </address>
-    <latitude>-22.929146</latitude>
-    <longitude>-43.335057</longitude>
-    <neighborhood>Freguesia (Jacarepaguá)</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1474985/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473836/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473977/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1474272/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1475030/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473978/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473979/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473897/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473898/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473899/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1474044/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473835/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473787/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473784/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473786/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473830/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473831/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473746/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473785/2014118/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1473788/2014118/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>4</num_baths>
-    <price>790000 BRL</price>
-    <property_type>condo</property_type>
-    <custom_label_0>146m²</custom_label_0>
-    <custom_label_1>Freguesia (Jacarepaguá)</custom_label_1>
-    <custom_label_2>Rua Teodoro Sativa 82</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2014118</url>
-    <year_built>1976</year_built>
   </listing>
   <listing>
     <home_listing_id>1020841</home_listing_id>
@@ -276574,53 +276348,6 @@
     <custom_label_2>Rua Boemia 140</custom_label_2>
     <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2006253</url>
     <year_built>1980</year_built>
-  </listing>
-  <listing>
-    <home_listing_id>1017135</home_listing_id>
-    <name>Apartamento à venda com 145,00m² e 3 quartos em Leblon, Rio de Janeiro - rj</name>
-    <title>Apartamento à venda com 145,00m² e 3 quartos em Leblon, Rio de Janeiro - rj</title>
-    <availability>for_sale</availability>
-    <description>COD 1017135 - Oportunidade Única a Poucos Passos da Praia! Vista Lateral Mar - 3 Quartos - Ótima localização - Conforto e Elegância Realize o seu sonho de morar na praia, tendo o prestígio de viver nesse amplo apartamento na Rua Carlos Góis (entre a Av. Delfin Moreira e Av. General San Martin). Sua qualidade de vida vai melhorar em 100% com a vista lateral para o mar, onde em apenas 03 minutos você estará diante de toda a beleza e natureza que esse bairro do Rio de Janeiro proporciona de forma abundante para você e sua família. • 3 quartos espaçosos com armários, sendo 1 suíte; • Sala ampla com lindo piso em madeira; • Banheiro social; • Cozinha com área de serviços: separadas, grandes e planejadas; • Dependência Completa; • Fundos do apartamento com ventilação livre; • 1 vaga de garagem não demarcada</description>
-    <address format="simple">
-      <component name="addr1">Rua Carlos Gois 150</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">22440-040</component>
-    </address>
-    <latitude>-22.9848919</latitude>
-    <longitude>-43.2196976</longitude>
-    <neighborhood>Leblon</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866227/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866210/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866208/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866218/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866207/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866213/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866217/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866230/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866216/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866209/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866214/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866201/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866223/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866200/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866212/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866219/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866225/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866226/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866228/1017135/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/866229/1017135/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>3</num_beds>
-    <num_baths>4</num_baths>
-    <price>6200000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>145m²</custom_label_0>
-    <custom_label_1>Leblon</custom_label_1>
-    <custom_label_2>Rua Carlos Gois 150</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/1017135</url>
-    <year_built>1</year_built>
   </listing>
   <listing>
     <home_listing_id>1019126</home_listing_id>
