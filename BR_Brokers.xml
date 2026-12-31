@@ -2,6 +2,100 @@
 <listings>
   <title>Brasil Brokers - Imóveis prontos</title>
   <listing>
+    <home_listing_id>2015464</home_listing_id>
+    <name>Apartamento com Varanda e Dependência | Conforto, Espaço e Praticidade no Dia a Dia</name>
+    <title>Apartamento com Varanda e Dependência | Conforto, Espaço e Praticidade no Dia a Dia</title>
+    <availability>for_sale</availability>
+    <description>COD 2015464 - Apartamento de 2 quartos com 82m² à venda em Todos os Santos – Rio de Janeiro Se você procura um apartamento amplo, com excelente distribuição dos ambientes e localizado em uma região onde é possível resolver praticamente tudo a pé, esta é uma excelente oportunidade. Sobre o imóvel • 82m² de área privativa • 2 quartos confortáveis • Sala ampla integrada à varanda • Ambientes bem iluminados e arejados • Cozinha espaçosa com espaço para mesa de refeições • Banheiro social • Área de serviço ampla • Dependência que pode ser utilizada como escritório, home office, quarto de apoio ou despensa • Banheiro de serviço • Planta funcional, proporcionando conforto e praticidade para toda a família Diferenciais • Excelente aproveitamento dos espaços • Ambientes amplos e bem distribuídos • Varanda integrada à sala • Dependência versátil para diferentes necessidades • Cozinha com excelente espaço para o dia a dia Condomínio • Portaria 24 horas • Vaga de garagem marcada (sorteio anual) • Salão de festas • Parque infantil • Minimercado 24 horas Localização • Rua Padre Ildefonso Penalba – Todos os Santos • Região com excelente infraestrutura • Praticidade para realizar as atividades do dia a dia a pé Próximo de • Padarias • Farmácias • Sacolão • Pet shops • Salões de beleza • Igrejas • Escolas • Feira de rua Condições de pagamento • Aceita financiamento bancário • Possibilidade de utilização do FGTS Agende sua visita e conheça um apartamento que reúne conforto, funcionalidade, excelente localização e qualidade de vida para toda a família.</description>
+    <address format="simple">
+      <component name="addr1">Rua Padre Ildefonso Penalba 338</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">20775-020</component>
+    </address>
+    <latitude>-22.894395</latitude>
+    <longitude>-43.281076</longitude>
+    <neighborhood>Méier</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523147/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523142/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523143/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523144/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523151/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523152/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523153/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523156/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523157/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523154/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523155/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523145/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523146/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523167/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523149/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523150/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523148/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523161/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523158/2015464/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523159/2015464/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>2</num_beds>
+    <num_baths>1</num_baths>
+    <price>367000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>82m²</custom_label_0>
+    <custom_label_1>Méier</custom_label_1>
+    <custom_label_2>Rua Padre Ildefonso Penalba 338</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2015464</url>
+    <year_built>1980</year_built>
+  </listing>
+  <listing>
+    <home_listing_id>2017558</home_listing_id>
+    <name>Apartamento em Copacabana - 680m²</name>
+    <title>Apartamento em Copacabana - 680m²</title>
+    <availability>for_sale</availability>
+    <description>COD 2017558 - Edifício Machado de Assis Excelente planta, são 680 m² de frente, sol da manhã. Excelente quadra. Hall privativo, amplo living em 3 ambientes, vista mar, sala de jantar e lavabo. Sala de estar, originalmente 5 quartos, hoje sendo 1 master com closet e varanda de frente, mais 2 suítes (uma com closet) de fundos super agradável, amplo banheiro social, lavabo, espaçosa copa cozinha planejada, área de serviço com lavanderia e 3 dependências completas. Prédio com lindo e agradabilíssimo jardim interno, Fitness Center, SPA, saunas, parquinho infantil, campo de futebol, serviço de concierge, monitoramento interno e portaria com expediente 24h. 3 vagas escrituradas (box que cabem até 4 carros), quarto para motorista e estacionamento para visitantes.</description>
+    <address format="simple">
+      <component name="addr1">Avenida Atlântica 2768</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">22070-000</component>
+    </address>
+    <latitude>-22.9754849</latitude>
+    <longitude>-43.1876700</longitude>
+    <neighborhood>Copacabana</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604470/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604471/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604472/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604473/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604474/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604475/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604476/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604477/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604478/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604479/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604480/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604481/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604482/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604483/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604484/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604485/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604486/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604487/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604488/2017558/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604489/2017558/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>4</num_beds>
+    <num_baths>6</num_baths>
+    <price>10970000 BRL</price>
+    <property_type>apartment</property_type>
+    <custom_label_0>680m²</custom_label_0>
+    <custom_label_1>Copacabana</custom_label_1>
+    <custom_label_2>Avenida Atlântica 2768</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2017558</url>
+    <year_built>1970</year_built>
+  </listing>
+  <listing>
     <home_listing_id>2011731</home_listing_id>
     <name>Apartamento à venda com 66,00m² e 2 quartos em Higienópolis, Rio de Janeiro - RJ</name>
     <title>Apartamento à venda com 66,00m² e 2 quartos em Higienópolis, Rio de Janeiro - RJ</title>
@@ -5180,53 +5274,6 @@
     <year_built>1980</year_built>
   </listing>
   <listing>
-    <home_listing_id>2017558</home_listing_id>
-    <name>Apartamento em Copacabana - 680m²</name>
-    <title>Apartamento em Copacabana - 680m²</title>
-    <availability>for_sale</availability>
-    <description>COD 2017558 - Edifício Machado de Assis Excelente planta, são 680 m² de frente, sol da manhã. Excelente quadra. Hall privativo, amplo living em 3 ambientes, vista mar, sala de jantar e lavabo. Sala de estar, originalmente 5 quartos, hoje sendo 1 master com closet e varanda de frente, mais 2 suítes (uma com closet) de fundos super agradável, amplo banheiro social, lavabo, espaçosa copa cozinha planejada, área de serviço com lavanderia e 3 dependências completas. Prédio com lindo e agradabilíssimo jardim interno, Fitness Center, SPA, saunas, parquinho infantil, campo de futebol, serviço de concierge, monitoramento interno e portaria com expediente 24h. 3 vagas escrituradas (box que cabem até 4 carros), quarto para motorista e estacionamento para visitantes.</description>
-    <address format="simple">
-      <component name="addr1">Avenida Atlântica 2768</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">22070-000</component>
-    </address>
-    <latitude>-22.9754849</latitude>
-    <longitude>-43.1876700</longitude>
-    <neighborhood>Copacabana</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604470/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604471/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604472/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604473/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604474/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604475/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604476/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604477/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604478/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604479/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604480/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604481/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604482/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604483/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604484/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604485/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604486/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604487/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604488/2017558/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1604489/2017558/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>4</num_beds>
-    <num_baths>6</num_baths>
-    <price>10970000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>680m²</custom_label_0>
-    <custom_label_1>Copacabana</custom_label_1>
-    <custom_label_2>Avenida Atlântica 2768</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2017558</url>
-    <year_built>1970</year_built>
-  </listing>
-  <listing>
     <home_listing_id>2017559</home_listing_id>
     <name>Conjugadao dividido, aceita temporada, porteira fechada</name>
     <title>Conjugadao dividido, aceita temporada, porteira fechada</title>
@@ -5262,53 +5309,6 @@
     <custom_label_2>Rua Hilário de Gouveia 66</custom_label_2>
     <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2017559</url>
     <year_built>0</year_built>
-  </listing>
-  <listing>
-    <home_listing_id>2015464</home_listing_id>
-    <name>Apartamento com Varanda e Dependência | Conforto, Espaço e Praticidade no Dia a Dia</name>
-    <title>Apartamento com Varanda e Dependência | Conforto, Espaço e Praticidade no Dia a Dia</title>
-    <availability>for_sale</availability>
-    <description>COD 2015464 - Apartamento de 2 quartos com 82m² à venda em Todos os Santos – Rio de Janeiro Se você procura um apartamento amplo, com excelente distribuição dos ambientes e localizado em uma região onde é possível resolver praticamente tudo a pé, esta é uma excelente oportunidade. Sobre o imóvel • 82m² de área privativa • 2 quartos confortáveis • Sala ampla integrada à varanda • Ambientes bem iluminados e arejados • Cozinha espaçosa com espaço para mesa de refeições • Banheiro social • Área de serviço ampla • Dependência que pode ser utilizada como escritório, home office, quarto de apoio ou despensa • Banheiro de serviço • Planta funcional, proporcionando conforto e praticidade para toda a família Diferenciais • Excelente aproveitamento dos espaços • Ambientes amplos e bem distribuídos • Varanda integrada à sala • Dependência versátil para diferentes necessidades • Cozinha com excelente espaço para o dia a dia Condomínio • Portaria 24 horas • Vaga de garagem marcada (sorteio anual) • Salão de festas • Parque infantil • Minimercado 24 horas Localização • Rua Padre Ildefonso Penalba – Todos os Santos • Região com excelente infraestrutura • Praticidade para realizar as atividades do dia a dia a pé Próximo de • Padarias • Farmácias • Sacolão • Pet shops • Salões de beleza • Igrejas • Escolas • Feira de rua Condições de pagamento • Aceita financiamento bancário • Possibilidade de utilização do FGTS Agende sua visita e conheça um apartamento que reúne conforto, funcionalidade, excelente localização e qualidade de vida para toda a família.</description>
-    <address format="simple">
-      <component name="addr1">Rua Padre Ildefonso Penalba 338</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">20775-020</component>
-    </address>
-    <latitude>-22.894395</latitude>
-    <longitude>-43.281076</longitude>
-    <neighborhood>Méier</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523147/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523142/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523143/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523144/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523151/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523152/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523153/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523156/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523157/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523154/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523155/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523145/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523146/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523167/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523149/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523150/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523148/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523161/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523158/2015464/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1523159/2015464/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>1</num_baths>
-    <price>365000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>82m²</custom_label_0>
-    <custom_label_1>Méier</custom_label_1>
-    <custom_label_2>Rua Padre Ildefonso Penalba 338</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2015464</url>
-    <year_built>1980</year_built>
   </listing>
   <listing>
     <home_listing_id>2017547</home_listing_id>
@@ -16870,53 +16870,6 @@
     <custom_label_2>Rua Alves do Vale 820</custom_label_2>
     <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2016756</url>
     <year_built>1996</year_built>
-  </listing>
-  <listing>
-    <home_listing_id>2013077</home_listing_id>
-    <name>Apartamento de 97 m² com Vista para a Pedra do Grajaú, Varanda e Vaga Coberta em Vila Isabel</name>
-    <title>Apartamento de 97 m² com Vista para a Pedra do Grajaú, Varanda e Vaga Coberta em Vila Isabel</title>
-    <availability>for_sale</availability>
-    <description>COD 2013077 - Situado na Rua Luís Guimarães, uma das vias mais tranquilas e residenciais de Vila Isabel — a poucos passos da Rua Teodoro da Silva —, este amplo apartamento de 97 m² no 4º andar (fundos) entrega o que há de mais buscado na região: silêncio, excelente iluminação natural, ventilação cruzada e uma vista livre privilegiada para a serra e a Pedra do Grajaú. Distribuição e Conforto Interno Sala em dois ambientes: Espaçosa, acolhedora e com piso em madeira. Varanda com vista para o verde: Um refúgio agradável, ideal para cultivar plantas e aproveitar momentos de descanso. 2 quartos (sendo 1 suíte): Bem dimensionados e confortáveis, além de banheiro social. Copa-cozinha planejada: Ampla, equipada com armários planejados e espaço dedicado para mesa de refeições. Área de serviço e dependência completa: Planta versátil que permite reverter a dependência para um 3º quarto, escritório ou closet. Garagem: 1 vaga coberta. Segurança e Localização O edifício conta com portaria 24 horas. A localização une a paz de uma rua residencial à conveniência de ter comércio completo, supermercados, farmácias, bancos, escolas e transporte público logo ali perto, com acesso rápido à Tijuca, ao Maracanã e ao Centro. Documentação e Oportunidade Documentação impecável: Imóvel não foreiro e sem débitos de IPTU. Excelente custo-benefício: Melhor preço por metro quadrado entre os apartamentos de 97 m² da rua. Agende sua visita e venha conhecer essa vista de perto!</description>
-    <address format="simple">
-      <component name="addr1">Rua Luís Guimarães 66</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">20560-150</component>
-    </address>
-    <latitude>-22.918917</latitude>
-    <longitude>-43.258828</longitude>
-    <neighborhood>Vila Isabel</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569947/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1435716/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569971/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569972/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569973/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1435719/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569925/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569926/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569927/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569928/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569929/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569930/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569931/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569932/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569933/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1569934/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1435731/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1435733/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1435714/2013077/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1435735/2013077/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>2</num_baths>
-    <price>430000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>97m²</custom_label_0>
-    <custom_label_1>Vila Isabel</custom_label_1>
-    <custom_label_2>Rua Luís Guimarães 66</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2013077</url>
-    <year_built>1991</year_built>
   </listing>
   <listing>
     <home_listing_id>2007433</home_listing_id>
