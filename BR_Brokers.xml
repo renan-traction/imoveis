@@ -2,6 +2,53 @@
 <listings>
   <title>Brasil Brokers - Imóveis prontos</title>
   <listing>
+    <home_listing_id>2013072</home_listing_id>
+    <name>casa 4 suítes, área de lazer completa</name>
+    <title>casa 4 suítes, área de lazer completa</title>
+    <availability>for_sale</availability>
+    <description>COD 2013072 - Encontre a casa dos seus sonhos no Jardim Guanabara, Rio de Janeiro! Viva com conforto e sofisticação nesta casa espetacular com 4 suítes, incluindo uma com closet amplo. Desfrute de uma sala espaçosa em 3 ambientes, perfeita para momentos inesquecíveis. A cozinha moderna com bancada em granito te espera para criar receitas deliciosas. Relaxe na varanda privativa dos quartos e admire a vista deslumbrante. Refresque-se na piscina irresistível com cascata e aproveite a churrasqueira para celebrar com amigos e familiares. Com 250m² de área útil em um terreno de 360m², este imóvel pronto para morar oferece tudo que você e sua família precisam, incluindo lavabo e banheiro de serviço. Localizada no prestigiado Jardim Guanabara, esta casa é a combinação perfeita de luxo, lazer e praticidade. Não perca tempo! Agende sua visita agora e transforme este sonho em realidade!</description>
+    <address format="simple">
+      <component name="addr1">Rua Apereia 42</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+    <component name="country">Brazil</component>
+      <component name="postal_code">21940-000</component>
+    </address>
+    <latitude>-22.812597</latitude>
+    <longitude>-43.199897</longitude>
+    <neighborhood>Jardim Guanabara</neighborhood>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434896/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434900/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434887/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434909/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434894/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434895/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434888/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434890/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434882/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434883/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434908/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434884/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434885/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434886/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434889/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434891/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434892/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434893/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434897/2013072/1080/768/foto.jpg</url></image>
+    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434898/2013072/1080/768/foto.jpg</url></image>
+    <listing_type>for_sale_by_agent</listing_type>
+    <num_beds>4</num_beds>
+    <num_baths>5</num_baths>
+    <price>1900000 BRL</price>
+    <property_type>house</property_type>
+    <custom_label_0>250m²</custom_label_0>
+    <custom_label_1>Jardim Guanabara</custom_label_1>
+    <custom_label_2>Rua Apereia 42</custom_label_2>
+    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2013072</url>
+    <year_built>2026</year_built>
+  </listing>
+  <listing>
     <home_listing_id>2015464</home_listing_id>
     <name>Apartamento com Varanda e Dependência | Conforto, Espaço e Praticidade no Dia a Dia</name>
     <title>Apartamento com Varanda e Dependência | Conforto, Espaço e Praticidade no Dia a Dia</title>
@@ -66212,53 +66259,6 @@
     <year_built>2022</year_built>
   </listing>
   <listing>
-    <home_listing_id>2013072</home_listing_id>
-    <name>casa 4 suítes, área de lazer completa</name>
-    <title>casa 4 suítes, área de lazer completa</title>
-    <availability>for_sale</availability>
-    <description>COD 2013072 - Encontre a casa dos seus sonhos no Jardim Guanabara, Rio de Janeiro! Viva com conforto e sofisticação nesta casa espetacular com 4 suítes, incluindo uma com closet amplo. Desfrute de uma sala espaçosa em 3 ambientes, perfeita para momentos inesquecíveis. A cozinha moderna com bancada em granito te espera para criar receitas deliciosas. Relaxe na varanda privativa dos quartos e admire a vista deslumbrante. Refresque-se na piscina irresistível com cascata e aproveite a churrasqueira para celebrar com amigos e familiares. Com 250m² de área útil em um terreno de 360m², este imóvel pronto para morar oferece tudo que você e sua família precisam, incluindo lavabo e banheiro de serviço. Localizada no prestigiado Jardim Guanabara, esta casa é a combinação perfeita de luxo, lazer e praticidade. Não perca tempo! Agende sua visita agora e transforme este sonho em realidade!</description>
-    <address format="simple">
-      <component name="addr1">Rua Apereia 42</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">21940-000</component>
-    </address>
-    <latitude>-22.812597</latitude>
-    <longitude>-43.199897</longitude>
-    <neighborhood>Jardim Guanabara</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434896/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434900/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434887/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434909/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434894/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434895/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434888/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434890/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434882/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434883/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434908/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434884/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434885/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434886/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434889/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434891/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434892/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434893/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434897/2013072/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/1434898/2013072/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>4</num_beds>
-    <num_baths>5</num_baths>
-    <price>2100000 BRL</price>
-    <property_type>house</property_type>
-    <custom_label_0>250m²</custom_label_0>
-    <custom_label_1>Jardim Guanabara</custom_label_1>
-    <custom_label_2>Rua Apereia 42</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2013072</url>
-    <year_built>2026</year_built>
-  </listing>
-  <listing>
     <home_listing_id>2012060</home_listing_id>
     <name>Apartamento á venda no Bairro do Leme , 220 metros de conforto 4 quartos suite varanda</name>
     <title>Apartamento á venda no Bairro do Leme , 220 metros de conforto 4 quartos suite varanda</title>
@@ -112936,53 +112936,6 @@
     <custom_label_2>Rua Ernesto de Souza 162</custom_label_2>
     <url>https://www.brasilbrokers.com.br/prontos/-/-/-/2009828</url>
     <year_built>1952</year_built>
-  </listing>
-  <listing>
-    <home_listing_id>1004006</home_listing_id>
-    <name>Apartamento à venda com 90,00m² e 2 quartos em Pechincha, Rio de Janeiro - rj</name>
-    <title>Apartamento à venda com 90,00m² e 2 quartos em Pechincha, Rio de Janeiro - rj</title>
-    <availability>for_sale</availability>
-    <description>COD 1004006 - Excelente apartamento com 2 quartos amplos, com dependência completa, 1 belíssima sala ampla, 2 banheiros sociais , sendo 1 suite,armários modulados, cozinha grande com área de serviço e modulados, piso laminado, teto decorado, 2 vagas, salão de festa, não paga para usar, documento OK, aceitando financiamento e FGTS</description>
-    <address format="simple">
-      <component name="addr1">Rua Monsenhor Marques 270</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-    <component name="country">Brazil</component>
-      <component name="postal_code">22740-260</component>
-    </address>
-    <latitude>-22.9254108</latitude>
-    <longitude>-43.353659</longitude>
-    <neighborhood>Pechincha</neighborhood>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776084/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776073/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776070/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776086/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776088/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776072/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776092/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776085/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776071/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776087/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776075/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776089/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776074/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776077/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776078/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776091/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776090/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776069/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776080/1004006/1080/768/foto.jpg</url></image>
-    <image><url>https://bbrjcdn.crmvendas.com/imgCache/avu/prop/776076/1004006/1080/768/foto.jpg</url></image>
-    <listing_type>for_sale_by_agent</listing_type>
-    <num_beds>2</num_beds>
-    <num_baths>2</num_baths>
-    <price>320000 BRL</price>
-    <property_type>apartment</property_type>
-    <custom_label_0>102m²</custom_label_0>
-    <custom_label_1>Pechincha</custom_label_1>
-    <custom_label_2>Rua Monsenhor Marques 270</custom_label_2>
-    <url>https://www.brasilbrokers.com.br/prontos/-/-/-/1004006</url>
-    <year_built>1983</year_built>
   </listing>
   <listing>
     <home_listing_id>2016907</home_listing_id>
